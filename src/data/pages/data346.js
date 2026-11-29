@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Я не хочу никуда идти сегодня вечером, потому что я чувствую себя подавленно. Другими словами, мне просто нужно провести кое-какое время одному',
     eng: 'I don`t want to go anywhere tonight because I feel down. In other words, I just need to spend some time alone',
-    regEng: '/I (?:do not want to go anywhere tonight because I(?: am feeling|[`’\']m feeling| feel)|don[`’\']t want to go anywhere tonight because I(?: am feeling|[`’\']m feeling| feel)|want to go nowhere tonight because I(?: am feeling|[`’\']m feeling| feel)) down\\. In other words, I just need to spend some time alone/gm'
+    regEng: '/I (?:don[`’\']t want to go anywhere|do not want to go anywhere|want to go nowhere) tonight because I(?: (?:am feeling|feel)|[`’\']m feeling) down\\. In other words, I just need to spend some time alone/gm'
   },
   {
     rus: 'Что за таблетки ты принимаешь? Я принимаю обезболивающие и витамин C. У меня голова болит и я чувствую, как будто я заболеваю',

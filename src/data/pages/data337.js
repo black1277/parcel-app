@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Ты видишь того парня вон там? Кто он? Это мой друг. Кстати, ты знаешь, что он встречается с твоей сестрой?',
     eng: '- Do you see that guy over there? Who is he? - That`s my friend. By the way, do you know that he`s seeing your sister?',
-    regEng: '/(?:- Do you see that guy over there\\? Who is he\\? - That[`’\']s my friend\\. By the way, do you know that he[`’\']s|Do you see that guy over there\\? Who is he\\? (?:(?:(?:(?:That|This|It) is|(?:That|It)[`’\']s) my friend\\. By the way, do you know that|(?:(?:That|This|It) is|That[`’\']s) my friend\\. By the way, do you know) he is|(?:(?:(?:That|This|It) is|(?:That|It)[`’\']s) my friend\\. By the way, do you know that|(?:(?:That|This|It) is|That[`’\']s) my friend\\. By the way, do you know) he[`’\']s)) seeing your sister\\?/gm'
+    regEng: '/(?:- Do you see that guy over there\\? Who is he\\? - That[`’\']s my friend\\. By the way, do you know that he[`’\']s|Do you see that guy over there\\? Who is he\\? (?:It(?: is my friend\\. By the way, do you know (?:that he|he)|[`’\']s my friend\\. By the way, do you know that he)|That(?:[`’\']s| is) my friend\\. By the way, do you know (?:that he|he)|This is my friend\\. By the way, do you know (?:that he|he))(?:[`’\']s| is)) seeing your sister\\?/gm'
   },
   {
     rus: 'Что ты делаешь? Я взвешиваю ингредиенты для салата',
@@ -13,12 +13,12 @@ const data = [
   {
     rus: 'Мой сын учится за границей в этом году. Я скучаю по нему. Но он вернётся скоро! Осталось только два месяца',
     eng: 'My son is studying abroad this year. I miss him. But he`s coming back soon! There are only two months left',
-    regEng: '/My son is studying abroad this year\\. I miss him\\. But he(?: is coming back soon! There are only| is coming back soon! There are just| is soon coming back! There are only| is soon coming back! There are just|[`’\']s coming back soon! There are only|[`’\']s coming back soon! There are just|[`’\']s soon coming back! There are only|[`’\']s soon coming back! There are just) two months left/gm'
+    regEng: '/My son is studying abroad this year\\. I miss him\\. But he(?:[`’\']s| is) (?:coming back soon|soon coming back)! There are (?:just|only) two months left/gm'
   },
   {
     rus: 'Я не собираюсь помогать тебе. У меня нет времени на твои дела. Ладно, я понимаю. Но почему ты такой грубый?',
     eng: '- I`m not going to help you. I have no time for your things. - Alright, I see. But why are you being so rude?',
-    regEng: '/(?:I am not going to help you\\. I (?:do not have (?:any time for your things\\. (?:All right|Alright|Okay|OK), I (?:understand\\.|see\\.)|time for your things\\. (?:All right|Alright|Okay|OK), I (?:understand\\.|see\\.))|have no time for your things\\. Alright, I (?:understand\\.|see\\.))|I[`’\']m not going to help you\\. I (?:don[`’\']t have (?:any time for your things\\. (?:All right|Alright|Okay|OK), I (?:understand\\.|see\\.)|time for your things\\. (?:All right|Alright|Okay|OK), I (?:understand\\.|see\\.))|have no time for your things\\. Alright, I (?:understand\\.|see\\.))|- I[`’\']m not going to help you\\. I have no time for your things\\. - Alright, I see\\.) But why are you being so rude\\?/gm'
+    regEng: '/(?:I(?:[`’\']m not going to help you\\. I (?:don[`’\']t have (?:any time|time) for your things\\. (?:(?:Alright|OK|Okay)|All right)|have no time for your things\\. Alright)| am not going to help you\\. I (?:do not have (?:any time|time) for your things\\. (?:(?:Alright|OK|Okay)|All right)|have no time for your things\\. Alright)), I (?:see|understand)|- I[`’\']m not going to help you\\. I have no time for your things\\. - Alright, I see)\\. But why are you being so rude\\?/gm'
   },
   {
     rus: 'Чем занимается его тётя? Она продавец в ювелирном магазине',

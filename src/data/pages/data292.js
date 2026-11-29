@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Почему она выглядит такой расстроенной? Она чувствует себя плохо, потому что у неё болит голова. Кстати, у тебя есть какие-нибудь обезболивающие с собой?',
     eng: 'Why does she look so upset? She feels bad because her head hurts. By the way, do you have any painkillers with you?',
-    regEng: '/Why (?:is she looking so upset\\? She(?: is feeling bad because her head is hurting\\.|[`’\']s feeling bad because her head is hurting\\.| is feeling bad because her head[`’\']s hurting\\.| is feeling bad because her head is aching\\.|[`’\']s feeling bad because her head[`’\']s hurting\\.|[`’\']s feeling bad because her head is aching\\.|[`’\']s feeling bad because her head[`’\']s aching\\.| is feeling bad because her head aches\\.|[`’\']s feeling bad because her head hurts\\.|[`’\']s feeling bad because her head aches\\.)|does she look so upset\\? She feels bad because her head(?: is hurting\\.| is aching\\.|[`’\']s aching\\.| hurts\\.| aches\\.)) By the way, do you have any painkillers with you\\?/gm'
+    regEng: '/Why (?:is she looking so upset\\? She(?:[`’\']s feeling bad because her head(?: (?:is (?:aching|hurting)|(?:aches|hurts))|[`’\']s (?:aching|hurting))| is feeling bad because her head(?: (?:is (?:aching|hurting)|aches)|[`’\']s hurting))|does she look so upset\\? She feels bad because her head(?: (?:is (?:aching|hurting)|(?:aches|hurts))|[`’\']s aching))\\. By the way, do you have any painkillers with you\\?/gm'
   },
   {
     rus: 'Мне сложно концентрироваться и оставаться сфокусированным. Так что мне лучше не делать много разных вещей сразу же',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Они в очень сложных отношениях. Для них почти невозможно понять друг друга',
     eng: 'They`re in a very complicated relationship. It`s almost impossible for them to understand each other',
-    regEng: '/(?:They are in a very (?:(?:complicated relationship\\. It(?: is|[`’\']s)|difficult relationship\\. It is) almost not possible|(?:complicated|difficult) relationship\\. It(?: is|[`’\']s) almost impossible) for them to understand each other|They[`’\']re in a very (?:complicated|difficult) relationship\\. It(?: is|[`’\']s) almost (?:not possible|impossible) for them to understand each other)/gm'
+    regEng: '/They(?: are in a very (?:difficult relationship\\. It(?: is almost (?:not possible|impossible)|[`’\']s almost impossible)|complicated relationship\\. It(?:[`’\']s| is) almost (?:not possible|impossible))|[`’\']re in a very (?:complicated|difficult) relationship\\. It(?:[`’\']s| is) almost (?:not possible|impossible)) for them to understand each other/gm'
   },
   {
     rus: 'Что дети делали, когда ты пришёл? Мальчик нюхал кофе, а девочка пробовала соус',

@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Прости! Прямо сейчас у меня нет времени разговаривать с тобой. Мой автобус уезжает через три минуты',
     eng: 'Sorry! Right now I have no time to talk to you. My bus leaves in three minutes',
-    regEng: '/(?:(?:(?:(?:(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I have no) time to speak|(?:(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I have no) time to talk) with|(?:(?:(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I have no) time to speak|(?:(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! Right now I have no) time to talk) to) you\\.|(?:(?:(?:(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! I have no) time to speak|(?:(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! I have no) time to talk) with|(?:(?:(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! I have no) time to speak|(?:(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have any|(?:I(?: am|[`’\']m) sorry|Sorry)! I (?:do not|don[`’\']t) have|(?:I(?: am|[`’\']m) sorry|Sorry)! I have no) time to talk) to) you right now\\.) My bus leaves in three minutes/gm'
+    regEng: '/(?:I(?:[`’\']m| am) sorry|Sorry)! (?:I (?:don[`’\']t have (?:any time|time)|do not have (?:any time|time)|have no time) to (?:speak|talk) (?:to|with) you right now|Right now I (?:don[`’\']t have (?:any time|time)|do not have (?:any time|time)|have no time) to (?:speak|talk) (?:to|with) you)\\. My bus leaves in three minutes/gm'
   },
   {
     rus: 'Ты свободен сегодня вечером? Нет, я иду на вечеринку по случаю Дня Рождения моего брата',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Её сын не готовится к своим экзаменам. Он провалит, конечно же',
     eng: 'Her son isn`t getting ready for his exams. He`s going to fail of course',
-    regEng: '/(?:Her son(?: is not getting ready| isn[`’\']t getting ready|[`’\']s not getting ready| is not preparing| isn[`’\']t preparing|[`’\']s not preparing) for his exams\\. Of course (?:He is|he[`’\']s) going to fail|Her son(?: is not getting ready| isn[`’\']t getting ready|[`’\']s not getting ready| is not preparing| isn[`’\']t preparing|[`’\']s not preparing) for his exams\\. He(?: is|[`’\']s) going to fail of course)/gm'
+    regEng: '/Her son(?: (?:isn[`’\']t|is not)|[`’\']s not) (?:getting ready|preparing) for his exams\\. (?:Of course (?:he[`’\']s|He is) going to fail|He(?:[`’\']s| is) going to fail of course)/gm'
   }
 ]
 export default data

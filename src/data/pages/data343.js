@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Она весит лишь пятьдесят килограмм. Она слишком тощая. Ей нужно набрать немного веса',
     eng: 'She weighs only fifty kilos. She`s too skinny. She needs to gain a little weight',
-    regEng: '/She (?:(?:(?:weighs (?:only|just)|only weighs) fifty (?:kilogrammes\\. She(?: is|[`’\']s)|kilograms\\. She(?: is|[`’\']s)|kilos\\. She(?: is|[`’\']s)) too skinny\\.|(?:weighs (?:only|just)|only weighs) fifty (?:kilogrammes\\.|kilograms\\.|kilos\\.) She is too thin\\.) She needs to gain a little|(?:(?:weighs (?:only|just)|only weighs) fifty (?:kilogrammes\\. She(?: is|[`’\']s)|kilograms\\. She(?: is|[`’\']s)|kilos\\. She(?: is|[`’\']s)) too skinny\\.|(?:weighs (?:(?:only|just) fifty kilogrammes\\.|(?:only|just) fifty kilograms\\.|only fifty kilos\\.)|only weighs fifty (?:kilogrammes\\.|kilograms\\.|kilos\\.)) She is too thin\\.) She needs to gain some) weight/gm'
+    regEng: '/She (?:(?:weighs (?:just|only)|only weighs) fifty (?:kilogrammes|kilograms|kilos)\\. She(?: is too (?:skinny|thin)|[`’\']s too skinny)\\. She needs to gain a little|(?:(?:weighs (?:only|just)|only weighs) fifty (?:kilogrammes|kilograms|kilos)\\. She(?:[`’\']s| is) too skinny\\.|(?:weighs (?:only fifty (?:kilogrammes|kilograms|kilos)|just fifty (?:kilogrammes|kilograms))|only weighs fifty (?:kilogrammes|kilograms|kilos))\\. She is too thin\\.) She needs to gain some) weight/gm'
   },
   {
     rus: 'Она встречается с кем-то? Да, она встречается с парнем с работы',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Я кого-то вижу вон там. Кто это? Кажется, как будто это моя знакомая. Давай проверим',
     eng: 'I see somebody over there. Who is that? - It seems like that`s my acquaintance. Let`s check',
-    regEng: '/I see (?:somebody over there\\. Who is (?:(?:that\\? (?:(?:- )?It seems like that[`’\']s|It seems like that is)|this\\? It seems like this is|it\\? It seems like it(?: is|[`’\']s)) my acquaintance\\. Let[`’\']s|(?:that\\? It seems like that(?: is|[`’\']s)|this\\? It seems like this is|it\\? It seems like it(?: is|[`’\']s)) my acquaintance\\. Let us)|someone over there\\. Who is (?:(?:that\\? It seems like that(?: is|[`’\']s)|this\\? It seems like this is|it\\? It seems like it(?: is|[`’\']s)) my acquaintance\\. Let us|(?:that\\? It seems like that(?: is|[`’\']s)|this\\? It seems like this is|it\\? It seems like it(?: is|[`’\']s)) my acquaintance\\. Let[`’\']s)) check/gm'
+    regEng: '/I see (?:somebody over there\\. Who is (?:that\\? (?:It seems like that(?:[`’\']s| is) my acquaintance\\. Let(?:[`’\']s| us)|- It seems like that[`’\']s my acquaintance\\. Let[`’\']s)|it\\? It seems like it(?:[`’\']s| is) my acquaintance\\. Let(?:[`’\']s| us)|this\\? It seems like this is my acquaintance\\. Let(?:[`’\']s| us))|someone over there\\. Who is (?:that\\? It seems like that(?:[`’\']s| is)|it\\? It seems like it(?:[`’\']s| is)|this\\? It seems like this is) my acquaintance\\. Let(?:[`’\']s| us)) check/gm'
   }
 ]
 export default data

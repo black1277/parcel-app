@@ -23,12 +23,12 @@ const data = [
   {
     rus: 'Ты обычно много соли добавляешь в еду? Я обычно не много соли добавляю, но я кладу много сахара в сладкие блюда, потому что я сладкоежка',
     eng: 'Do you usually add much salt to food? I don`t usually add much salt, but I put a lot of sugar in sweet dishes, because I have a sweet tooth',
-    regEng: '/Do you usually add (?:a lot of salt to food\\? I (?:do not|don[`’\']t) usually add a lot of salt, but I put (?:a lot|lots)|lots of salt to food\\? I (?:do not|don[`’\']t) usually add a lot of salt, but I put (?:a lot|lots)|much salt to food\\? I (?:do not|don[`’\']t) usually add much salt, but I put (?:a lot|lots)) of sugar in sweet dishes, because I have a sweet tooth/gm'
+    regEng: '/Do you usually add (?:a lot of salt to food\\? I (?:don[`’\']t|do not) usually add a lot of|lots of salt to food\\? I (?:don[`’\']t|do not) usually add a lot of|much salt to food\\? I (?:don[`’\']t|do not) usually add much) salt, but I put (?:a lot|lots) of sugar in sweet dishes, because I have a sweet tooth/gm'
   },
   {
     rus: 'Я собираюсь пойти на прогулку. Ты присоединишься ко мне? Нет, на улице слишком холодно и идёт дождь. Я останусь внутри',
     eng: 'I`m going to go for a walk. Will you join me? - No, it`s too cold outside and it`s raining. I`ll stay inside',
-    regEng: '/(?:I am going (?:(?:to go )?for a walk\\. Will you join me\\? No, it is too cold outside and it is|(?:to go )?for a walk\\. Will you join me\\? No, it[`’\']s too cold outside and it[`’\']s) raining\\. I will stay inside|I[`’\']m going (?:(?:(?:to go )?for a walk\\. Will you join me\\? No, it is|(?:to go )?for a walk\\. Will you join me\\? No, it[`’\']s) too cold outside and it[`’\']s raining\\. I will|(?:to go for a walk\\. Will you join me\\?(?: -)?|for a walk\\. Will you join me\\?) No, it[`’\']s too cold outside and it[`’\']s raining\\. I[`’\']ll) stay inside)/gm'
+    regEng: '/(?:I am going (?:to go for|for) a walk\\. Will you join me\\? No, it(?:[`’\']s too cold outside and it[`’\']s| is too cold outside and it is) raining\\. I will stay inside|I[`’\']m going (?:(?:to go for|for) a walk\\. Will you join me\\? No, it(?:[`’\']s| is) too cold outside and it[`’\']s raining\\. I will|(?:to go for a walk\\. Will you join me\\?(?: -)?|for a walk\\. Will you join me\\?) No, it[`’\']s too cold outside and it[`’\']s raining\\. I[`’\']ll) stay inside)/gm'
   },
   {
     rus: 'Когда ты в последний раз разговаривал с тем человеком и что он сказал обо мне? Я в последний раз разговаривал с ним три дня назад, и он не сказал ничего особенного о тебе',

@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Когда ты позвонишь мне? Я позвоню тебе после того, как вернусь домой',
     eng: 'When are you going to call me? I`m going to call you after I`ve come back home',
-    regEng: '/When (?:(?:are you going to (?:phone me\\? I(?: am|[`’\']m) going to phone|call me\\? I(?: am|[`’\']m) going to call)|will you (?:phone me\\? I(?: will|[`’\']ll) phone|call me\\? I(?: will|[`’\']ll) call)) you after I have|(?:are you going to (?:phone me\\? I(?: am|[`’\']m) going to phone|call me\\? I(?: am|[`’\']m) going to call)|will you (?:phone me\\? I(?: will|[`’\']ll) phone|call me\\? I(?: will|[`’\']ll) call)) you after I[`’\']ve) come back home/gm'
+    regEng: '/When (?:are you going to (?:phone me\\? I(?:[`’\']m| am) going to phone|call me\\? I(?:[`’\']m| am) going to call)|will you (?:phone me\\? I(?:[`’\']ll| will) phone|call me\\? I(?:[`’\']ll| will) call)) you after I(?:[`’\']ve| have) come back home/gm'
   },
   {
     rus: 'Твой сын когда-нибудь бывал в Лондоне до того, как вы поехали туда в прошлом году? Нет, он никогда не бывал там ранее',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Она уже прислала тебе информацию? Да, она прислала мне информацию прямо после того, как ты попросил её об этом',
     eng: 'Has she already sent you the information? Yes, she sent me the information right after you`d asked her about it',
-    regEng: '/Has she (?:already sent you the information\\? Yes, she sent me the information right after you(?: you[`’\']d asked her about this| you[`’\']d asked her about that| had asked her about this| had asked her about that| had asked her about it|[`’\']d asked her about it)|sent you the information yet\\? Yes, she sent me the information right after you (?:you[`’\']d|had) asked her about (?:this|that|it))/gm'
+    regEng: '/Has she (?:already sent you the information\\? Yes, she sent me the information right after you(?: (?:you[`’\']d asked her about (?:that|this)|had asked her about (?:it|that|this))|[`’\']d asked her about it)|sent you the information yet\\? Yes, she sent me the information right after you (?:you[`’\']d|had) asked her about (?:this|that|it))/gm'
   },
   {
     rus: 'Он когда-нибудь бывал в Испании? Нет, он никогда не бывал в Испании, но он бывал в Италии несколько раз',
@@ -43,7 +43,7 @@ const data = [
   {
     rus: 'Когда она сделает завтрак? Она сделает завтрак после того, как примет душ',
     eng: 'When is she going to make breakfast? She`s going to make breakfast after she`s had a shower',
-    regEng: '/When (?:(?:(?:is she going to make breakfast\\? She(?: is|[`’\']s) going to|will she make breakfast\\? She(?: will|[`’\']ll)) make breakfast after she has|(?:is she going to make breakfast\\? She(?: is|[`’\']s) going to|will she make breakfast\\? She(?: will|[`’\']ll)) make breakfast after she[`’\']s) taken|(?:(?:is she going to make breakfast\\? She(?: is|[`’\']s) going to|will she make breakfast\\? She(?: will|[`’\']ll)) make breakfast after she has|(?:is she going to make breakfast\\? She(?: is|[`’\']s) going to|will she make breakfast\\? She(?: will|[`’\']ll)) make breakfast after she[`’\']s) had) a shower/gm'
+    regEng: '/When (?:is she going to make breakfast\\? She(?:[`’\']s| is) going to|will she make breakfast\\? She(?:[`’\']ll| will)) make breakfast after she(?:[`’\']s| has) (?:had|taken) a shower/gm'
   },
   {
     rus: 'Ты уже приготовил суп? Нет, я еще его не приготовил. Я начал только что',

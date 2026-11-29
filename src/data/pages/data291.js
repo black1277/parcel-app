@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Как её зовут? Какой она национальности? Её зовут Мария и она русская',
     eng: 'What`s her name? What`s her nationality? Her name is Maria and she`s Russian',
-    regEng: '/(?:(?:(?:What is her name\\? What(?: is her nationality\\? She is|[`’\']s her nationality\\? She is|[`’\']s her nationality\\? She[`’\']s) Russian and her name|What[`’\']s her name\\? What(?: is her nationality\\? She is| is her nationality\\? She[`’\']s|[`’\']s her nationality\\? She[`’\']s) Russian and her name) is|(?:What is her name\\? What(?: is her nationality\\? She is|[`’\']s her nationality\\? She is|[`’\']s her nationality\\? She[`’\']s) Russian and her|What[`’\']s her name\\? What(?: is her nationality\\? She is| is her nationality\\? She[`’\']s|[`’\']s her nationality\\? She[`’\']s) Russian and her) name[`’\']s) Maria|(?:(?:What is her name\\? What(?: is her nationality\\? Her name is|[`’\']s her nationality\\? Her name is| is her nationality\\? Her name[`’\']s|[`’\']s her nationality\\? Her name[`’\']s) Maria and she|What[`’\']s her name\\? What is her nationality\\? Her name(?: is|[`’\']s) Maria and she) is|(?:What[`’\']s her name\\? What(?: is her nationality\\? Her name is|[`’\']s her nationality\\? Her name is| is her nationality\\? Her name[`’\']s|[`’\']s her nationality\\? Her name[`’\']s) Maria and|What is her name\\? What[`’\']s her nationality\\? Her name(?: is|[`’\']s) Maria and) she[`’\']s) Russian)/gm'
+    regEng: '/(?:What(?:[`’\']s her name\\? What(?: is her nationality\\? She(?:[`’\']s| is)|[`’\']s her nationality\\? She[`’\']s)| is her name\\? What(?:[`’\']s her nationality\\? She(?:[`’\']s| is)| is her nationality\\? She is)) Russian and her name(?:[`’\']s| is) Maria|(?:What(?: is her name\\? What(?:[`’\']s| is)|[`’\']s her name\\? What is) her nationality\\? Her name(?:[`’\']s| is) Maria and she is|What(?:[`’\']s her name\\? What(?:[`’\']s| is)| is her name\\? What[`’\']s) her nationality\\? Her name(?:[`’\']s| is) Maria and she[`’\']s) Russian)/gm'
   },
   {
     rus: 'Как выглядит твой муж? Он красивый и высокий',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Какого рода фильмы ты обычно смотришь? Я обычно смотрю боевики, комедии и драмы',
     eng: 'What kind of films do you usually watch? I usually watch action films, comedies and dramas',
-    regEng: '/What (?:(?:kind of films do you (?:usually watch\\? (?:I usually watch action (?:movies|films),|Usually I watch action (?:movies|films),)|watch usually\\? (?:I usually watch action (?:movies|films),|Usually I watch action (?:movies|films),))|sort of films do you (?:usually watch\\? (?:I usually watch action (?:movies|films),|Usually I watch action (?:movies|films),)|watch usually\\? (?:I usually watch action (?:movies|films),|Usually I watch action (?:movies|films),))) comedies and dramas|(?:(?:(?:kind|sort) of films do you usually watch\\?|(?:kind|sort) of films do you watch usually\\?) I watch action movies,|(?:(?:kind|sort) of films do you usually watch\\?|(?:kind|sort) of films do you watch usually\\?) I watch action films,) comedies and dramas usually)/gm'
+    regEng: '/What (?:kind|sort) of films do you (?:usually watch|watch usually)\\? (?:I (?:usually watch action (?:films|movies), comedies and dramas|watch action (?:films|movies), comedies and dramas usually)|Usually I watch action (?:films|movies), comedies and dramas)/gm'
   },
   {
     rus: 'Какая погода сейчас? Солнечно и тепло. Давай пойдём на прогулку!',

@@ -18,12 +18,12 @@ const data = [
   {
     rus: 'Я никогда не ем ничего солёного, острого или кислого. У меня чувствительный желудок. Но мне почти невозможно не есть сладостей. Я сладкоежка',
     eng: 'I never eat anything salty, spicy or sour. I have a sensitive stomach. But it`s almost impossible for me not to eat sweets. I have a sweet tooth',
-    regEng: '/I never eat anything salty, spicy or sour\\. I have a sensitive stomach\\. But it(?: is almost impossible for me not to eat any| is almost impossible for me to not eat any|[`’\']s almost impossible for me not to eat any|[`’\']s almost impossible for me to not eat any| is almost impossible for me not to eat| is almost impossible for me to not eat|[`’\']s almost impossible for me not to eat|[`’\']s almost impossible for me to not eat| is almost impossible for me to eat no|[`’\']s almost impossible for me to eat no) sweets\\. I have a sweet tooth/gm'
+    regEng: '/I never eat anything salty, spicy or sour\\. I have a sensitive stomach\\. But it(?:[`’\']s| is) almost impossible for me (?:to (?:not eat(?: any)?|eat no)|not to eat(?: any)?) sweets\\. I have a sweet tooth/gm'
   },
   {
     rus: '- Над чем он работает в этом году? - Он работает над крутой книгой. Я думаю, что она будет бестселлером',
     eng: 'What is he working on this year? He`s working on an awesome book. I think that it`ll be a best-seller',
-    regEng: '/(?:What is he working on this year\\? He(?: is|[`’\']s) working on an awesome book\\. I think (?:(?:that it(?: is|[`’\']s)|it is|it[`’\']s) going to|(?:that )?it will|that it[`’\']ll|it[`’\']ll) be a best-seller|What[`’\']s he working on this year\\? He(?: is|[`’\']s) working on an awesome book\\. I think (?:(?:that it(?: is|[`’\']s)|it is|it[`’\']s) going to|(?:that )?it will|that it[`’\']ll|it[`’\']ll) be a bestseller)/gm'
+    regEng: '/What(?:[`’\']s he working on this year\\? He(?:[`’\']s| is) working on an awesome book\\. I think (?:that it|it)(?:[`’\'](?:s going to|ll)| (?:is going to|will)) be a bestseller| is he working on this year\\? He(?:[`’\']s| is) working on an awesome book\\. I think (?:that it|it)(?:[`’\'](?:s going to|ll)| (?:is going to|will)) be a best-seller)/gm'
   },
   {
     rus: 'Вчера я купила новый чемодан и солнечные очки, потому что я еду в отпуск на следующей неделе! Правда? Ух ты! Это звучит захватывающе! Я так счастлива за тебя!',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Я очень благодарен своим бабушке с дедушкой за их советы и поддержку. Они всегда говорят мне, что нормально делать ошибки и невозможно научиться ничему без них',
     eng: 'I`m very thankful to my grandparents for their advice and support. They always tell me that it`s OK to make mistakes and it`s impossible to learn anything without them',
-    regEng: '/(?:I am very (?:thankful|grateful) to my grandparents for their advice and support\\. They always tell me that it is (?:all right|alright|okay|OK) to make mistakes and it(?: is|[`’\']s) impossible to learn anything without them|I[`’\']m very (?:(?:thankful|grateful) to my grandparents for their advice and support\\. They always tell me that it is (?:all right|alright|okay|OK) to make mistakes and it is|(?:thankful|grateful) to my grandparents for their advice and support\\. They always tell me that it(?: is all right|[`’\']s all right| is alright|[`’\']s alright| is okay|[`’\']s okay| is OK|[`’\']s OK) to make mistakes and it[`’\']s) impossible to learn anything without them)/gm'
+    regEng: '/I(?:[`’\']m very (?:grateful|thankful) to my grandparents for their advice and support\\. They always tell me that it(?: is (?:(?:OK|alright|okay)|all right) to make mistakes and it(?:[`’\']s| is)|[`’\']s (?:(?:OK|alright|okay)|all right) to make mistakes and it[`’\']s)| am very (?:grateful|thankful) to my grandparents for their advice and support\\. They always tell me that it is (?:(?:OK|alright|okay)|all right) to make mistakes and it(?:[`’\']s| is)) impossible to learn anything without them/gm'
   },
   {
     rus: 'Это временные трудности. Просто двигайтесь дальше и делайте всё возможное, чтобы решить любые проблемы. Оставайтесь позитивными!',

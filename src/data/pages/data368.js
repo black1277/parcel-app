@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Какое это чувство жить в тёплой стране? О, это фантастика! Я купаюсь в океане круглый год. Насколько это классно?!',
     eng: 'What does it feel like to live in a hot country? Oh, it feels fantastic. I swim in the ocean all year round. How cool is that?!',
-    regEng: '/What(?: does it feel like to live in a hot country\\? Oh, it feels| does living in a hot country feel like\\? Oh, it feels| is it like to live in a hot country\\? Oh, it is| is it like to live in a hot country\\? Oh, it[`’\']s|[`’\']s it like to live in a hot country\\? Oh, it[`’\']s) fantastic\\. I swim in the ocean all year round\\. How cool is that\\?!/gm'
+    regEng: '/What(?: (?:does (?:it feel like to live in a hot country|living in a hot country feel like)\\? Oh, it feels|is it like to live in a hot country\\? Oh, it(?:[`’\']s| is))|[`’\']s it like to live in a hot country\\? Oh, it[`’\']s) fantastic\\. I swim in the ocean all year round\\. How cool is that\\?!/gm'
   },
   {
     rus: 'В чём дело? Я потеряла свои ключи несколько минут назад. Сейчас я пытаюсь найти их',

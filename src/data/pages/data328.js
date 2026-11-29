@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Наши родственники приезжают к нам в гости в этом месяце. Мы в последний раз видели их четыре года назад. Мы будем так веселиться вместе!',
     eng: 'Our relatives are coming to visit us this month. We last saw them four years ago. We`re going to have so much fun together!',
-    regEng: '/(?:Our relatives are coming to visit us this month\\. We (?:(?:last (?:time )?saw them|saw them last time) four years ago\\. We are|(?:last (?:time )?saw them|saw them last time) four years ago\\. We[`’\']re)|This month our relatives are coming to visit us\\. We (?:(?:last (?:time )?saw them|saw them last time) four years ago\\. We are|(?:last (?:time )?saw them|saw them last time) four years ago\\. We[`’\']re)) going to have so much fun together!/gm'
+    regEng: '/(?:Our relatives are coming to visit us this month|This month our relatives are coming to visit us)\\. We (?:last (?:time saw|saw) them|saw them last time) four years ago\\. We(?:[`’\']re| are) going to have so much fun together!/gm'
   },
   {
     rus: 'Ты сделаешь мне одолжение? Конечно, я сделаю всё возможное. С чем тебе нужно, чтобы я помог тебе?',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'У меня серьёзные сомнения относительно тебя. Весь мой предыдущий опыт говорит мне, что неразумно доверять тебе. Правда? Нет, пожалуйста! Я обещаю, что не разочарую тебя!',
     eng: 'I have serious doubts about you. All my previous experience tells me that it`s not reasonable to trust you. Really? No, please! I promise that I won`t disappoint you!',
-    regEng: '/I have serious doubts about you\\. All my previous experience tells me that it(?:[`’\']s not reasonable to trust you\\. Really\\? No, please! I promise that I will not| is unreasonable to trust you\\. Really\\? No, please! I promise that I will not|[`’\']s unreasonable to trust you\\. Really\\? No, please! I promise that I will not| is not reasonable to trust you\\. Really\\? No, please! I promise that I won[`’\']t|[`’\']s not reasonable to trust you\\. Really\\? No, please! I promise that I won[`’\']t| is unreasonable to trust you\\. Really\\? No, please! I promise that I won[`’\']t|[`’\']s unreasonable to trust you\\. Really\\? No, please! I promise that I won[`’\']t|[`’\']s not reasonable to trust you\\. Really\\? No, please! I promise I will not| is unreasonable to trust you\\. Really\\? No, please! I promise I will not|[`’\']s unreasonable to trust you\\. Really\\? No, please! I promise I will not| is not reasonable to trust you\\. Really\\? No, please! I promise I won[`’\']t|[`’\']s not reasonable to trust you\\. Really\\? No, please! I promise I won[`’\']t| is unreasonable to trust you\\. Really\\? No, please! I promise I won[`’\']t|[`’\']s unreasonable to trust you\\. Really\\? No, please! I promise I won[`’\']t) disappoint you!/gm'
+    regEng: '/I have serious doubts about you\\. All my previous experience tells me that it(?: is (?:unreasonable to trust you\\. Really\\? No, please! I promise (?:that I|I) (?:won[`’\']t|will not)|not reasonable to trust you\\. Really\\? No, please! I promise (?:that I|I) won[`’\']t)|[`’\']s (?:not reasonable|unreasonable) to trust you\\. Really\\? No, please! I promise (?:that I|I) (?:won[`’\']t|will not)) disappoint you!/gm'
   }
 ]
 export default data
