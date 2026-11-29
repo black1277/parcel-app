@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Мой брат работает доктором. Он женат и у него есть ребёнок',
     eng: 'My brother works as a doctor. He`s married and has a child',
-    regEng: '/My brother (?:(?:(?:works as|is) a doctor. He(?: is|[`’\']s) married and he|(?:works as a doctor. He(?: is|[`’\']s)|is a doctor. He is) married and) has a child|(?:works as|is) a doctor. He(?: is|[`’\']s) married and(?: he)? has a baby|(?:works as|is) a doctor. He(?: is|[`’\']s) married and(?: he)? has a kid)/gm'
+    regEng: '/My brother (?:(?:(?:works as|is) a doctor\\. He(?: is|[`’\']s) married and he|(?:works as a doctor\\. He(?: is|[`’\']s)|is a doctor\\. He is) married and) has a child|(?:works as|is) a doctor\\. He(?: is|[`’\']s) married and(?: he)? has a baby|(?:works as|is) a doctor\\. He(?: is|[`’\']s) married and(?: he)? has a kid)/gm'
   },
   {
     rus: 'Сколько времени вам нужно?',

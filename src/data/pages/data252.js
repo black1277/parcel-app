@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Здесь так жарко. Давай откроем окно',
     eng: 'It`s so hot here. Let`s open the window',
-    regEng: '/It(?: is|[`’\']s) so hot here. Let(?: us|[`’\']s) open the window/gm'
+    regEng: '/It(?: is|[`’\']s) so hot here\\. Let(?: us|[`’\']s) open the window/gm'
   }
 ]
 export default data

@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Она удивительная мать. Она всегда даёт своим детям много внимания',
     eng: 'She`s an amazing mother. She always gives her children a lot of attention',
-    regEng: '/She(?: is|[`’\']s) an amazing (?:mother.|mom.|mum.) She always gives her (?:children|kids) a lot of attention/gm'
+    regEng: '/She(?: is|[`’\']s) an amazing (?:mother\\.|mom\\.|mum\\.) She always gives her (?:children|kids) a lot of attention/gm'
   },
   {
     rus: 'Есть очень мало вещей, которых я боюсь',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'В этой статье слишком мало информации. Она бесполезна',
     eng: 'There`s too little information in this article. It`s useless',
-    regEng: '/There(?: is|[`’\']s) too little information in this article. It(?: is|[`’\']s) useless/gm'
+    regEng: '/There(?: is|[`’\']s) too little information in this article\\. It(?: is|[`’\']s) useless/gm'
   },
   {
     rus: 'У неё есть несколько чудесных картинок показать тебе',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Вчера я слышал эту новость так много раз. Я уже устал от этого',
     eng: 'Yesterday I heard this news so many times. I`m already tired of it',
-    regEng: '/(?:Yesterday I heard this news so many times. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it)|I heard this news so many times yesterday. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it))/gm'
+    regEng: '/(?:Yesterday I heard this news so many times\\. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it)|I heard this news so many times yesterday\\. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it))/gm'
   },
   {
     rus: 'В прошлом месяце мы одолжили им немного денег, чтобы купить новую машину',

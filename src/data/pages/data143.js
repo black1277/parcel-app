@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'В комнате есть люди. Они друзья моего брата',
     eng: 'There are people in the room. They are my brother`s friends',
-    regEng: '/There are people in the room. They(?: are|[`’\']re) my brother[`’\']s friends/gm'
+    regEng: '/There are people in the room\\. They(?: are|[`’\']re) my brother[`’\']s friends/gm'
   }
 ]
 export default data

@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Давайте поможем ей. Она пытается открыть дверь',
     eng: 'Let`s help her. She`s trying to open the door',
-    regEng: '/Let(?: us|[`’\']s) help her. She(?: is|[`’\']s) trying to open the door/gm'
+    regEng: '/Let(?: us|[`’\']s) help her\\. She(?: is|[`’\']s) trying to open the door/gm'
   },
   {
     rus: 'Я закончил тот проект вчера, и сегодня я не работаю',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Где он? Я хочу поговорить с ним. Он вернётся через несколько минут. Просто подождите здесь',
     eng: 'Where is he? I want to talk to him. He`ll be back in a few minutes. Just wait here',
-    regEng: '/Where is he\\? I want to talk (?:with|to) him. He(?: will come|[`’\']ll come| will be|[`’\']ll be) back in a few minutes. Just wait here/gm'
+    regEng: '/Where is he\\? I want to talk (?:with|to) him\\. He(?: will come|[`’\']ll come| will be|[`’\']ll be) back in a few minutes\\. Just wait here/gm'
   }
 ]
 export default data

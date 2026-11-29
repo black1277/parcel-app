@@ -3119,7 +3119,7 @@
         "variants": ["I am not very thirsty", "I’m not very thirsty"]
       },
       {
-        "rus": "Очень ли я хочу пить",
+        "rus": "Очень ли я хочу пить?",
         "variants": ["Am I very thirsty?"]
       },
       {
@@ -9407,7 +9407,7 @@
         "variants": ["What do you usually wear? I usually wear skirts and blouses"]
       },
       {
-        "rus": "Что на тебе надето сегодня? Сегодня на мне надеты брюки и футболку",
+        "rus": "Что на тебе надето сегодня? Сегодня на мне надеты брюки и футболка",
         "variants": [
           "What are you wearing today? Today I’m wearing trousers and a T-shirt",
           "What are you wearing today? Today I am wearing trousers and a T-shirt",
@@ -9878,7 +9878,7 @@
         ]
       },
       {
-        "rus": "Что он часто делаетна ужин? Он часто делает суп",
+        "rus": "Что он часто делает на ужин? Он часто делает суп",
         "variants": [
           "What does he often make for dinner? He often makes soup",
           "What does he often cook for dinner? He often cooks soup"
@@ -10672,7 +10672,7 @@
     "source": "10-14/14.1/3",
     "items": [
       {
-        "rus": "Он устаётот тех людей",
+        "rus": "Он устаёт от тех людей",
         "variants": ["He’s getting tired of those people", "He is getting tired of those people"]
       },
       {
@@ -10993,18 +10993,18 @@
     "source": "10-14/14.2/2",
     "items": [
       {
-        "rus": "Я начинаю нервничатьпо поводу экзамена",
+        "rus": "Я начинаю нервничать по поводу экзамена",
         "variants": ["I’m getting nervous about the exam", "I am getting nervous about the exam"]
       },
       {
-        "rus": "Я не начинаю нервничатьпо поводу экзамена",
+        "rus": "Я не начинаю нервничать по поводу экзамена",
         "variants": [
           "I’m not getting nervous about the exam",
           "I am not getting nervous about the exam"
         ]
       },
       {
-        "rus": "Начинаю ли я нервничатьпо поводу экзамена?",
+        "rus": "Начинаю ли я нервничать по поводу экзамена?",
         "variants": ["Am I getting nervous about the exam?"]
       },
       {
@@ -11657,7 +11657,7 @@
         ]
       },
       {
-        "rus": "Все думают, что английский сложный, но я думаю, что английский – веселье! =",
+        "rus": "Все думают, что английский сложный, но я думаю, что английский – веселье!",
         "variants": [
           "Everybody thinks that English is difficult but I think that English is fun!",
           "Everybody thinks English is difficult but I think English is fun!",
@@ -13809,7 +13809,7 @@
         "variants": ["What are they getting ready for?"]
       },
       {
-        "rus": "Что на тебе надето сегодня? Сегодня на мне надетыбрюки и футболку",
+        "rus": "Что на тебе надето сегодня? Сегодня на мне надеты брюки и футболка",
         "variants": [
           "What are you wearing today? Today I’m wearing trousers and a T-shirt",
           "What are you wearing today? Today I am wearing trousers and a T-shirt",
@@ -14512,7 +14512,7 @@
     "source": "15-16/15.6/8",
     "items": [
       {
-        "rus": "Cолнце за облаками сейчас? Нет, в небе нет облаков",
+        "rus": "Солнце за облаками сейчас? Нет, в небе нет облаков",
         "variants": [
           "Is the sun behind the clouds now? No, there aren’t any clouds in the sky",
           "Is the sun behind the clouds now? No, there are no clouds in the sky",
@@ -14800,7 +14800,7 @@
         ]
       },
       {
-        "rus": "Давай поужинаем вместе сегодня вечером в восемь часов. звучит замечательно! Я буду вовремя",
+        "rus": "Давай поужинаем вместе сегодня вечером в восемь часов. Звучит замечательно! Я буду вовремя",
         "variants": [
           "Let’s have dinner together tonight at eight o’clock. Sounds great! I’ll be on time",
           "Let’s have dinner together tonight at eight o’clock. That sounds great! I’ll be on time",
@@ -14872,7 +14872,7 @@
         ]
       },
       {
-        "rus": "Я наслаждаюсь новым бестселлером. Книга просто фантастическая! звучит захватывающе! О чём она?",
+        "rus": "Я наслаждаюсь новым бестселлером. Книга просто фантастическая! Звучит захватывающе! О чём она?",
         "variants": [
           "I’m enjoying a new best-seller. The book is just fantastic! Sounds exciting! What is it about?",
           "I am enjoying a new best-seller. The book is just fantastic! Sounds exciting! What is it about?",
@@ -15067,7 +15067,7 @@
         ]
       },
       {
-        "rus": "Я не иду работу завтра, потому что я болею. О, поправляйся скорее!",
+        "rus": "Я не иду на работу завтра, потому что я болею. О, поправляйся скорее!",
         "variants": [
           "I’m not going to work tomorrow because I’m sick. Oh, get well soon!",
           "I am not going to work tomorrow because I am sick. Oh, get well soon!",
@@ -15138,7 +15138,7 @@
           "We aren’t going anywhere tomorrow, because Dad’s sick",
           "We are not going anywhere tomorrow, because Dad’s sick",
           "We’re not going anywhere tomorrow, because Dad’s ill",
-          "We aren’t going anywhere, tomorrow because Dad’s ill",
+          "We aren’t going anywhere tomorrow, because Dad’s ill",
           "We are not going anywhere tomorrow, because Dad’s ill",
           "We’re not going anywhere tomorrow, because Father is sick",
           "We aren’t going anywhere tomorrow, because Father is sick",
@@ -15150,7 +15150,7 @@
           "We aren’t going anywhere tomorrow, because Father’s sick",
           "We are not going anywhere tomorrow, because Father’s sick",
           "We’re not going anywhere tomorrow, because Father’s ill",
-          "We aren’t going anywhere, because Father’s ill",
+          "We aren’t going anywhere tomorrow, because Father’s ill",
           "We are not going anywhere tomorrow, because Father’s ill"
         ]
       },
@@ -16082,7 +16082,7 @@
         ]
       },
       {
-        "rus": "Есть кое-какие удивительные новости, которыми я хочу поделиться с тобой. звучит захватывающе! Я вся внимание!",
+        "rus": "Есть кое-какие удивительные новости, которыми я хочу поделиться с тобой. Звучит захватывающе! Я вся внимание!",
         "variants": [
           "There’s some amazing news that I want to share with you! Sounds exciting! I’m all ears!",
           "There is some amazing news that I want to share with you! Sounds exciting! I am all ears!",
@@ -16220,71 +16220,7 @@
           "There’s something interesting that I want to tell you. Listen to me, please",
           "There is something interesting that I want to tell you. Listen to me, please",
           "There’s something interesting I want to tell you. Listen to me, please",
-          "There is something interesting I want to tell you. Listen to me, please",
-          "There’s no one who I want to talk to about these things. They’re too personal",
-          "There’s no one who I want to talk with about these things. They’re too personal",
-          "There’s no one who I want to speak to about these things. They’re too personal",
-          "There’s no one who I want to speak with about these things. They’re too personal",
-          "There’s no one that I want to talk to about these things. They’re too personal",
-          "There’s no one that I want to talk with about these things. They’re too personal",
-          "There’s no one that I want to speak to about these things. They’re too personal",
-          "There’s no one that I want to speak with about these things. They’re too personal",
-          "There’s no one whom I want to talk to about these things. They’re too personal",
-          "There’s no one whom I want to talk with about these things. They’re too personal",
-          "There’s no one whom I want to speak to about these things. They’re too personal",
-          "There’s no one whom I want to speak with about these things. They’re too personal",
-          "There’s no one to whom I want talk to about these things. They’re too personal",
-          "There’s no one with whom I want to talk about these things. They’re too personal",
-          "There’s no one to whom I want to speak about these things. They’re too personal",
-          "There’s no one with whom I want to speak about these things. They’re too personal",
-          "There’s no one who I want to talk to about these things. They are too personal",
-          "There’s no one who I want to talk with about these things. They are too personal",
-          "There’s no one who I want to speak to about these things. They are too personal",
-          "There’s no one who I want to speak with about these things. They are too personal",
-          "There’s no one that I want to talk to about these things. They are too personal",
-          "There’s no one that I want to talk with about these things. They are too personal",
-          "There’s no one that I want to speak to about these things. They are too personal",
-          "There’s no one that I want to speak with about these things. They are too personal",
-          "There’s no one whom I want to talk to about these things. They are too personal",
-          "There’s no one whom I want to talk with about these things. They are too personal",
-          "There’s no one whom I want to speak to about these things. They are too personal",
-          "There’s no one whom I want to speak with about these things. They are too personal",
-          "There’s no one to whom I want talk to about these things. They are too personal",
-          "There’s no one with whom I want to talk about these things. They are too personal",
-          "There’s no one to whom I want to speak about these things. They are too personal",
-          "There’s no one with whom I want to speak about these things. They are too personal",
-          "There is no one who I want to talk to about these things. They’re too personal",
-          "There is no one who I want to talk with about these things. They’re too personal",
-          "There is no one who I want to speak to about these things. They’re too personal",
-          "There is no one who I want to speak with about these things. They’re too personal",
-          "There is no one that I want to talk to about these things. They’re too personal",
-          "There is no one that I want to talk with about these things. They’re too personal",
-          "There is no one that I want to speak to about these things. They’re too personal",
-          "There is no one that I want to speak with about these things. They’re too personal",
-          "There is no one whom I want to talk to about these things. They’re too personal",
-          "There is no one whom I want to talk with about these things. They’re too personal",
-          "There is no one whom I want to speak to about these things. They’re too personal",
-          "There is no one whom I want to speak with about these things. They’re too personal",
-          "There is no one to whom I want talk to about these things. They’re too personal",
-          "There is no one with whom I want to talk about these things. They’re too personal",
-          "There is no one to whom I want to speak about these things. They’re too personal",
-          "There is no one with whom I want to speak about these things. They’re too personal",
-          "There is no one who I want to talk to about these things. They are too personal",
-          "There is no one who I want to talk with about these things. They are too personal",
-          "There is no one who I want to speak to about these things. They are too personal",
-          "There is no one who I want to speak with about these things. They are too personal",
-          "There is no one that I want to talk to about these things. They are too personal",
-          "There is no one that I want to talk with about these things. They are too personal",
-          "There is no one that I want to speak to about these things. They are too personal",
-          "There is no one that I want to speak with about these things. They are too personal",
-          "There is no one whom I want to talk to about these things. They are too personal",
-          "There is no one whom I want to talk with about these things. They are too personal",
-          "There is no one whom I want to speak to about these things. They are too personal",
-          "There is no one whom I want to speak with about these things. They are too personal",
-          "There is no one to whom I want talk to about these things. They are too personal",
-          "There is no one with whom I want to talk about these things. They are too personal",
-          "There is no one to whom I want to speak about these things. They are too personal",
-          "There is no one with whom I want to speak about these things. They are too personal"
+          "There is something interesting I want to tell you. Listen to me, please"
         ]
       },
       {
@@ -17911,7 +17847,7 @@
         ]
       },
       {
-        "rus": "Я обещаю, что я никому не расскажу от твоём секрете. Пожалуйста, доверься мне! Моя цель – помочь тебе",
+        "rus": "Я обещаю, что я никому не расскажу о твоём секрете. Пожалуйста, доверься мне! Моя цель – помочь тебе",
         "variants": [
           "I promise that I won’t tell anybody about your secret. Please trust me! My goal is to help you",
           "I promise that I will not tell anybody about your secret. Please trust me! My goal is to help you",
@@ -18652,9 +18588,6 @@
           "She promises that she will do nothing silly. So don’t worry! She will be OK",
           "She promises that she will do nothing silly. So don’t worry! She’s going to be OK",
           "She promises that she will do nothing silly. So don’t worry! She is going to be OK",
-          "She promises that she she’ll do nothing stupid. So don’t worry! She’ll be okay",
-          "She promises that she she’ll do nothing stupid. So don’t worry! She will be okay",
-          "She promises that she she’ll do nothing stupid. So don’t worry! She’s going to be okay",
           "She promises that she’ll do nothing stupid. So don’t worry! She is going to be okay",
           "She promises that she’ll do nothing stupid. So don’t worry! She’ll be okay",
           "She promises that she’ll do nothing stupid. So don’t worry! She will be okay",
@@ -18667,7 +18600,6 @@
           "She promises that she’ll do nothing silly. So don’t worry! She will be okay",
           "She promises that she’ll do nothing silly. So don’t worry! She’s going to be okay",
           "She promises that she’ll do nothing silly. So don’t worry! She is going to be okay",
-          "She promises that she’ll do anything silly. So don’t worry! She is going to be okay",
           "She promises that she will do nothing silly. So don’t worry! She’ll be okay",
           "She promises that she will do nothing silly. So don’t worry! She will be okay",
           "She promises that she will do nothing silly. So don’t worry! She’s going to be okay",
@@ -19541,7 +19473,7 @@
         ]
       },
       {
-        "rus": "Ты собираешься прийти на вечеринку по случаю моего Дня Рождения Я не уверена. Мне много работы делать в этом месяце",
+        "rus": "Ты собираешься прийти на вечеринку по случаю моего Дня Рождения? Я не уверена. Мне много работы делать в этом месяце",
         "variants": [
           "Are you going to come to my birthday party? I’m not sure. I have a lot of work to do this month",
           "Are you going to come to my birthday party? I am not sure. I have a lot of work to do this month",
@@ -19848,7 +19780,7 @@
         ]
       },
       {
-        "rus": "Нашей дочке исполнится шестьчерез месяц. Мы подарим ей новый компьютер в качестве подарка на день рождение",
+        "rus": "Нашей дочке исполнится шесть через месяц. Мы подарим ей новый компьютер в качестве подарка на день рождения",
         "variants": [
           "Our daughter will turn six in a month. We’re going to give her a new computer as a birthday present",
           "Our daughter will turn six in a month. We are going to give her a new computer as a birthday present",
@@ -20412,7 +20344,7 @@
     "source": "17-20/17.4/1",
     "items": [
       {
-        "rus": "Я не иду работу завтра, потому что я болею О, поправляйся скорее!",
+        "rus": "Я не иду на работу завтра, потому что я болею. О, поправляйся скорее!",
         "variants": [
           "I’m not going to work tomorrow because I’m sick. Oh, get well soon!",
           "I am not going to work tomorrow because I am sick. Oh, get well soon!",
@@ -20839,7 +20771,7 @@
     "source": "17-20/17.4/4",
     "items": [
       {
-        "rus": "Я наслаждаюсь новым бестселлером. Книга просто фантастическая! звучит захватывающе! О чём она?",
+        "rus": "Я наслаждаюсь новым бестселлером. Книга просто фантастическая! Звучит захватывающе! О чём она?",
         "variants": [
           "I’m enjoying a new bestseller. The book is just fantastic! Sounds exciting! What is it about?",
           "I’m enjoying a new best-seller. The book is just fantastic! Sounds exciting! What is it about?",
@@ -21374,7 +21306,7 @@
     "source": "17-20/17.4/9",
     "items": [
       {
-        "rus": "Давай поужинаем вместе сегодня вечером в восемь часов. звучит замечательно! Я буду вовремя",
+        "rus": "Давай поужинаем вместе сегодня вечером в восемь часов. Звучит замечательно! Я буду вовремя",
         "variants": [
           "Let’s have dinner together tonight at eight o’clock. Sounds great! I’ll be on time",
           "Let’s have dinner together tonight at eight o’clock. That sounds great! I’ll be on time",
@@ -22658,7 +22590,7 @@
         ]
       },
       {
-        "rus": "Я ничего не хочу слышать об том человеке. Так что тебе лучше забыть о нём",
+        "rus": "Я ничего не хочу слышать о том человеке. Так что тебе лучше забыть о нём",
         "variants": [
           "I don’t want to hear anything about that person. So it’s better for you to forget about him",
           "I do not want to hear anything about that person. So it is better for you to forget about him",
@@ -24733,7 +24665,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be alright! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be alright! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be alright! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be alright! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have lots of experience in this area",
@@ -24749,7 +24681,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be OK! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be OK! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be OK! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be OK! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have lots of experience in this area",
@@ -24765,12 +24697,12 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be fine! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be fine! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be fine! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have a lot of experience in this field",
-          "I’m so confused Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this field",
@@ -24781,7 +24713,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be okay! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have lots of experience in this area",
@@ -24796,7 +24728,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be all right! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be all right! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be all right! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be all right! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have lots of experience in this area",
@@ -24812,7 +24744,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be alright! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be alright! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be alright! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be alright! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have lots of experience in this area",
@@ -24828,7 +24760,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be OK! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be OK! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be OK! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be OK! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have lots of experience in this area",
@@ -24844,7 +24776,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be fine! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be fine! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be fine! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be fine! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have lots of experience in this area",
@@ -24860,7 +24792,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be okay! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be okay! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be okay! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be okay! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have lots of experience in this area",
@@ -24875,7 +24807,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be all right! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! Take it easy, I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this area",
@@ -26661,7 +26593,7 @@
         ]
       },
       {
-        "rus": "то нужно для того, чтобы преуспеть в этом бизнесе? Нужна смелость, решительность и мудрость. Другими словами, это нелегко!",
+        "rus": "Что нужно для того, чтобы преуспеть в этом бизнесе? Нужна смелость, решительность и мудрость. Другими словами, это нелегко!",
         "variants": [
           "What does it take to succeed in this business? It takes courage, determination and wisdom. In other words, it isn’t easy!",
           "What does it take to succeed in this business? It takes courage, determination and wisdom. In other words, it’s not easy!",
@@ -26680,7 +26612,7 @@
         ]
       },
       {
-        "rus": "Какими темами он интересуется? О, легче сказать, какими темами он не интересуются. Он очень широких взглядов",
+        "rus": "Какими темами он интересуется? О, легче сказать, какими темами он не интересуется. Он очень широких взглядов",
         "variants": [
           "What topics is he interested in? Oh, it’s easier to say what topics he isn’t interested in. He’s very open-minded",
           "What topics is he interested in? Oh, it is easier to say what topics he isn’t interested in. He’s very open-minded",
@@ -28408,7 +28340,6 @@
         "rus": "Замечательная работа! Молодец! Ты справляешься просто превосходно! Продолжай в том же духе и никогда не сдавайся, потому что оно того стоит!",
         "variants": [
           "Great job! Well done! You’re doing just fine! Keep it up and never give up, because it’s worth it!",
-          "Great job! Well done! You’re doing just fine! Keep it up and never give up, because it’s worth it!",
           "Great job! Well done! You are doing just fine! Keep it up and never give up, because it’s worth it!",
           "Great job! Well done! You’re doing just fine! Keep it up and never give up, because it is worth it!",
           "Great job! Well done! You are doing just fine! Keep it up and never give up, because it is worth it!"
@@ -29038,7 +28969,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be alright! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be alright! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be alright! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be alright! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be alright! I have lots of experience in this area",
@@ -29054,7 +28985,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be OK! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be OK! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be OK! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be OK! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be OK! I have lots of experience in this area",
@@ -29070,7 +29001,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be fine! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be fine! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be fine! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have lots of experience in this area",
@@ -29086,7 +29017,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be okay! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be okay! I have lots of experience in this area",
@@ -29101,7 +29032,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be all right! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be all right! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be all right! I have lots of experience in this area",
-          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll o be all right! I have a lot of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be all right! I have lots of experience in this area",
@@ -29117,7 +29048,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be alright! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be alright! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be alright! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be alright! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be alright! I have lots of experience in this area",
@@ -29133,7 +29064,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be OK! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be OK! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be OK! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be OK! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be OK! I have lots of experience in this area",
@@ -29149,7 +29080,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be fine! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be fine! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be fine! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be fine! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be fine! I have lots of experience in this area",
@@ -29165,7 +29096,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be okay! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be okay! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be okay! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be okay! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be okay! I have lots of experience in this area",
@@ -29180,7 +29111,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have lots of experience in this area",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll o be all right! I have a lot of experience in this field",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! Take it easy, I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this area",
@@ -31590,7 +31521,7 @@
         ]
       },
       {
-        "rus": "Твой сын когда-нибудь бывал в Лондоне до того, как вы поехали туда в прошлом году? Не, он никогда не бывал там ранее",
+        "rus": "Твой сын когда-нибудь бывал в Лондоне до того, как вы поехали туда в прошлом году? Нет, он никогда не бывал там ранее",
         "variants": [
           "Had your son ever been to London before you went there last year? No, he’d never been there before",
           "Had your son ever been to London before you went there last year? No, he had never been there before"

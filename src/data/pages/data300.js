@@ -1,9 +1,9 @@
 // 17-20 > 17.4 > 1
 const data = [
   {
-    rus: 'Я не иду работу завтра, потому что я болею О, поправляйся скорее!',
+    rus: 'Я не иду на работу завтра, потому что я болею. О, поправляйся скорее!',
     eng: 'I`m not going to work tomorrow because I`m sick. Oh, get well soon!',
-    regEng: '/I(?: am|[`’\']m) not going to work tomorrow because I(?: am sick.|[`’\']m sick.| am ill.|[`’\']m ill.) Oh, get well soon!/gm'
+    regEng: '/I(?: am|[`’\']m) not going to work tomorrow because I(?: am sick\\.|[`’\']m sick\\.| am ill\\.|[`’\']m ill\\.) Oh, get well soon!/gm'
   },
   {
     rus: 'Сложно проснуться рано утром, если ложишься спать поздно',

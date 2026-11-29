@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Как выглядит твоя машина? Если честно, она выглядит как беспорядок. Она очень старая',
     eng: 'What does your car look like? To be honest, it looks like a mess. It`s very old',
-    regEng: '/What does your car look like\\? To be honest, it looks like a mess. It(?: is|[`’\']s) very old/gm'
+    regEng: '/What does your car look like\\? To be honest, it looks like a mess\\. It(?: is|[`’\']s) very old/gm'
   },
   {
     rus: 'Какого рода ответ вы хотите от меня получить? Что вы имеете в виду? Мне просто нужен точный ответ',

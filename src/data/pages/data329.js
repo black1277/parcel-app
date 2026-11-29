@@ -3,12 +3,12 @@ const data = [
   {
     rus: 'Какой твой е-мейл? Ой, я не помню его. Я дам тебе свой номер телефона взамен',
     eng: 'What`s your e-mail address? Oh, I don`t remember it. I`ll give you my phone number instead',
-    regEng: '/(?:What is your e-mail address\\? Oh, I (?:do not remember it. I will|(?:do not|don[`’\']t) remember it. I[`’\']ll) give you my phone number instead|What[`’\']s your e-mail address\\? Oh, I (?:don[`’\']t remember it. I(?: will|[`’\']ll)|do not remember it. I[`’\']ll) give you my phone number instead)/gm'
+    regEng: '/(?:What is your e-mail address\\? Oh, I (?:do not remember it\\. I will|(?:do not|don[`’\']t) remember it\\. I[`’\']ll) give you my phone number instead|What[`’\']s your e-mail address\\? Oh, I (?:don[`’\']t remember it\\. I(?: will|[`’\']ll)|do not remember it\\. I[`’\']ll) give you my phone number instead)/gm'
   },
   {
     rus: 'Как выглядит твоя знакомая? Она очень привлекательная женщина. Её волосы чёрные, её глаза зелёные, а лицо овальное. Она настоящая классическая красавица',
     eng: 'What does your acquaintance look like? She`s a very attractive woman. Her hair is black, her eyes are green, and her face is oval. She`s a real classic beauty',
-    regEng: '/What does your acquaintance look like\\? She(?: is|[`’\']s) a very attractive woman. Her hair is black, her eyes are green, and her face is oval. She(?: is|[`’\']s) a real classic beauty/gm'
+    regEng: '/What does your acquaintance look like\\? She(?: is|[`’\']s) a very attractive woman\\. Her hair is black, her eyes are green, and her face is oval\\. She(?: is|[`’\']s) a real classic beauty/gm'
   },
   {
     rus: 'Какого типа журналы она обычно читает? Она обычно читает спортивные журналы',
@@ -33,12 +33,12 @@ const data = [
   {
     rus: 'Какая твоя коллега? Она очень ответственный и трудолюбивый человек. Так что я никогда не боюсь положиться на неё',
     eng: 'What`s your colleague like? She`s a very responsible and hard-working person. So I`m never afraid to rely on her',
-    regEng: '/(?:What is your colleague like\\? She(?: is a very responsible and hard-working person. So I am|[`’\']s a very responsible and hard-working person. So I am| is a very responsible and hard-working person. So I[`’\']m|[`’\']s a very responsible and hard-working person. So I[`’\']m) never afraid to rely on her|What[`’\']s your colleague like\\? She[`’\']s a very responsible and hard-working person. So I[`’\']m never afraid to rely on her)/gm'
+    regEng: '/(?:What is your colleague like\\? She(?: is a very responsible and hard-working person\\. So I am|[`’\']s a very responsible and hard-working person\\. So I am| is a very responsible and hard-working person\\. So I[`’\']m|[`’\']s a very responsible and hard-working person\\. So I[`’\']m) never afraid to rely on her|What[`’\']s your colleague like\\? She[`’\']s a very responsible and hard-working person\\. So I[`’\']m never afraid to rely on her)/gm'
   },
   {
     rus: 'Какое программное обеспечение необходимо установить прежде всего? Хмм, я не уверена. Спроси Джона, он знает о компьютерах всё',
     eng: 'What software is it necessary to install first? Hmm, I`m not sure. Ask John, he knows everything about computers',
-    regEng: '/What software is it necessary to install first\\? Hmm, I(?: am|[`’\']m) not sure. Ask John, he knows (?:everything|all) about computers/gm'
+    regEng: '/What software is it necessary to install first\\? Hmm, I(?: am|[`’\']m) not sure\\. Ask John, he knows (?:everything|all) about computers/gm'
   }
 ]
 export default data

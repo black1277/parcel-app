@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Что ты будешь делать, пока я буду спать? Я буду работать. Мне много важных вещей делать',
     eng: 'What will you be doing while I`m sleeping? I`ll be working. I have a lot of important things to do',
-    regEng: '/What will you be doing while I(?: am|[`’\']m) sleeping\\? I(?: will|[`’\']ll) be working. I have (?:a lot of|lots of|many) important things to do/gm'
+    regEng: '/What will you be doing while I(?: am|[`’\']m) sleeping\\? I(?: will|[`’\']ll) be working\\. I have (?:a lot of|lots of|many) important things to do/gm'
   }
 ]
 export default data

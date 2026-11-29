@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'У нас нет никаких вопросов вообще. Всё ясно!',
     eng: 'We have no questions at all. Everything is clear!',
-    regEng: '/We (?:(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all. Everything is|(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all. Everything[`’\']s) clear!/gm'
+    regEng: '/We (?:(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all\\. Everything is|(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all\\. Everything[`’\']s) clear!/gm'
   },
   {
     rus: 'Что дети будут делать в восемь часов вечера завтра?',

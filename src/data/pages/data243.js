@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Я так сожалею, что опоздал. Всё в порядке. Давайте просто начнём прямо сразу',
     eng: 'I`m so sorry that I`m late. Everything is alright. Let`s just get started right away',
-    regEng: '/I(?: am|[`’\']m) so sorry (?:that I(?: am|[`’\']m)|I am|I[`’\']m) late. Everything is (?:all right.|alright.|okay.|OK.) Let[`’\']s just (?:get started|start|begin) right away/gm'
+    regEng: '/I(?: am|[`’\']m) so sorry (?:that I(?: am|[`’\']m)|I am|I[`’\']m) late\\. Everything is (?:all right\\.|alright\\.|okay\\.|OK\\.) Let[`’\']s just (?:get started|start|begin) right away/gm'
   },
   {
     rus: 'Что вы празднуете? Мы сдали все свои экзамены на прошлой неделе',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Мне нужно, чтобы ты позвонил мне прямо сейчас. У меня есть кое-какие ценные идеи, чтобы обсудить с тобой',
     eng: 'I need you to call me right now. I have some valuable ideas to discuss with you',
-    regEng: '/I need you to call me right now. I have (?:a few|some) valuable ideas to discuss with you/gm'
+    regEng: '/I need you to call me right now\\. I have (?:a few|some) valuable ideas to discuss with you/gm'
   },
   {
     rus: 'Ты хочешь пойти на концерт с нами? Нет, есть более важные вещи, которые мне нужно сделать',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Ты идёшь? Да, я почти готов. Мне нужно лишь несколько минут',
     eng: 'Are you coming? Yes, I`m almost ready. I need just a few minutes',
-    regEng: '/Are you coming\\? Yes, I(?: am almost ready. I need just| am almost ready. I just need|[`’\']m almost ready. I need just|[`’\']m almost ready. I just need) a few minutes/gm'
+    regEng: '/Are you coming\\? Yes, I(?: am almost ready\\. I need just| am almost ready\\. I just need|[`’\']m almost ready\\. I need just|[`’\']m almost ready\\. I just need) a few minutes/gm'
   },
   {
     rus: 'Ты придёшь завтра? Так много красивых фотографий, которые я хочу показать тебе!',

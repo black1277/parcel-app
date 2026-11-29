@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'У вас есть машина? Нет, нам не нужна машина. У нас есть велосипед',
     eng: 'Do you have a car? No, we do not need a car. We have a bicycle',
-    regEng: '/Do you have a car\\? No, we (?:do not|don[`’\']t) need a car. We have a bicycle/gm'
+    regEng: '/Do you have a car\\? No, we (?:do not|don[`’\']t) need a car\\. We have a bicycle/gm'
   },
   {
     rus: 'Они готовы идти? Нет, нам нужно подождать их',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Мой друг влюблён в ту девушку. Он без ума от неё',
     eng: 'My friend is in love with that girl. He is crazy about her',
-    regEng: '/My friend is in love with that girl. He(?: is|[`’\']s) crazy about her/gm'
+    regEng: '/My friend is in love with that girl\\. He(?: is|[`’\']s) crazy about her/gm'
   }
 ]
 export default data

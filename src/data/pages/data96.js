@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Он такой серьёзный человек. Он всегда приходит вовремя',
     eng: 'He is such a serious person. He is always on time',
-    regEng: '/(?:(?:He is|He’s) such a serious person. (?:He is|He’s) always on time)/gm'
+    regEng: '/(?:(?:He is|He’s) such a serious person\\. (?:He is|He’s) always on time)/gm'
   }
 ]
 export default data

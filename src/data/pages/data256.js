@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Надень своё пальто, пожалуйста. Идёт снег',
     eng: 'Put on your coat, please. It`s snowing',
-    regEng: '/(?:Put on your coat, please. It(?: is|[`’\']s)|Please put on your coat. It(?: is|[`’\']s)) snowing/gm'
+    regEng: '/(?:Put on your coat, please\\. It(?: is|[`’\']s)|Please put on your coat\\. It(?: is|[`’\']s)) snowing/gm'
   },
   {
     rus: 'Что ты будешь делать между двумя и тремя часами дня завтра? Я буду делать пасту на ужин',

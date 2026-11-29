@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Надень какую-нибудь тёплую одежду. На улице мороз',
     eng: 'Put on some warm clothes. It`s freezing outside',
-    regEng: '/Put on some warm clothes. It(?: is|[`’\']s) freezing outside/gm'
+    regEng: '/Put on some warm clothes\\. It(?: is|[`’\']s) freezing outside/gm'
   },
   {
     rus: 'Необходимо уважать пожилых людей и помогать им',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Как жарко на улице? Я не знаю. Давай проверим',
     eng: 'How hot is it outside? I don`t know. Let`s check',
-    regEng: '/How hot is it outside\\? I (?:do not|don[`’\']t) know. Let(?: us|[`’\']s) check/gm'
+    regEng: '/How hot is it outside\\? I (?:do not|don[`’\']t) know\\. Let(?: us|[`’\']s) check/gm'
   }
 ]
 export default data

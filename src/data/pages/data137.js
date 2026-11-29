@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'На полке стоят книги. Книги мои',
     eng: 'There are books on the shelf. The books are mine',
-    regEng: '/There are (?:some )?books on the shelf. The books are mine/gm'
+    regEng: '/There are (?:some )?books on the shelf\\. The books are mine/gm'
   },
   {
     rus: 'Мы увидим океан в следующем году',

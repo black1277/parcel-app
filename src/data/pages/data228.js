@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'У нас нет никаких вопросов вообще. Всё ясно!',
     eng: 'We have no questions at all. Everything is clear!',
-    regEng: '/We (?:(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all. Everything is|(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all. Everything[`’\']s) clear!/gm'
+    regEng: '/We (?:(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all\\. Everything is|(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all\\. Everything[`’\']s) clear!/gm'
   },
   {
     rus: 'Осталось ли сколько-нибудь хлеба? Нет, но есть немного шоколада в той коробке',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Слушай! Твой телефон звонит. Нет, то не мой, то твой',
     eng: 'Listen! Your phone is ringing. No, that`s not mine, that`s yours',
-    regEng: '/Listen! Your phone(?: is ringing. No, that is not mine, that is| is ringing. No, this is not mine, this is| is ringing. No, that isn[`’\']t mine, that is|[`’\']s ringing. No, that is not mine, that is| is ringing. No, this isn[`’\']t mine, this is|[`’\']s ringing. No, this is not mine, this is| is ringing. No, that[`’\']s not mine, that[`’\']s| is ringing. No, that isn[`’\']t mine, that[`’\']s|[`’\']s ringing. No, that isn[`’\']t mine, that is|[`’\']s ringing. No, this isn[`’\']t mine, this is|[`’\']s ringing. No, that[`’\']s not mine, that[`’\']s|[`’\']s ringing. No, that isn[`’\']t mine, that[`’\']s| is ringing. No, it is not mine, it is| is ringing. No, it isn[`’\']t mine, it is|[`’\']s ringing. No, it is not mine, it is| is ringing. No, it[`’\']s not mine, it[`’\']s| is ringing. No, it isn[`’\']t mine, it[`’\']s|[`’\']s ringing. No, it isn[`’\']t mine, it is|[`’\']s ringing. No, it[`’\']s not mine, it[`’\']s|[`’\']s ringing. No, it isn[`’\']t mine, it[`’\']s) yours/gm'
+    regEng: '/Listen! Your phone(?: is ringing\\. No, that is not mine, that is| is ringing\\. No, this is not mine, this is| is ringing\\. No, that isn[`’\']t mine, that is|[`’\']s ringing\\. No, that is not mine, that is| is ringing\\. No, this isn[`’\']t mine, this is|[`’\']s ringing\\. No, this is not mine, this is| is ringing\\. No, that[`’\']s not mine, that[`’\']s| is ringing\\. No, that isn[`’\']t mine, that[`’\']s|[`’\']s ringing\\. No, that isn[`’\']t mine, that is|[`’\']s ringing\\. No, this isn[`’\']t mine, this is|[`’\']s ringing\\. No, that[`’\']s not mine, that[`’\']s|[`’\']s ringing\\. No, that isn[`’\']t mine, that[`’\']s| is ringing\\. No, it is not mine, it is| is ringing\\. No, it isn[`’\']t mine, it is|[`’\']s ringing\\. No, it is not mine, it is| is ringing\\. No, it[`’\']s not mine, it[`’\']s| is ringing\\. No, it isn[`’\']t mine, it[`’\']s|[`’\']s ringing\\. No, it isn[`’\']t mine, it is|[`’\']s ringing\\. No, it[`’\']s not mine, it[`’\']s|[`’\']s ringing\\. No, it isn[`’\']t mine, it[`’\']s) yours/gm'
   },
   {
     rus: 'Когда он пришёл домой? Он пришёл домой в одиннадцать часов вечера',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Он спит сейчас. Он всегда идёт спать рано',
     eng: 'He`s sleeping now. He always goes to bed early',
-    regEng: '/(?:He(?: is|[`’\']s) sleeping|He(?: is|[`’\']s) asleep) now. He always goes to (?:sleep|bed) early/gm'
+    regEng: '/(?:He(?: is|[`’\']s) sleeping|He(?: is|[`’\']s) asleep) now\\. He always goes to (?:sleep|bed) early/gm'
   }
 ]
 export default data

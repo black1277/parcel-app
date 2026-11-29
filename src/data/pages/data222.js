@@ -1,17 +1,17 @@
 // 10-14 > 14.2 > 2
 const data = [
   {
-    rus: 'Я начинаю нервничатьпо поводу экзамена',
+    rus: 'Я начинаю нервничать по поводу экзамена',
     eng: 'I`m getting nervous about the exam',
     regEng: '/I(?: am|[`’\']m) getting nervous about the exam/gm'
   },
   {
-    rus: 'Я не начинаю нервничатьпо поводу экзамена',
+    rus: 'Я не начинаю нервничать по поводу экзамена',
     eng: 'I`m not getting nervous about the exam',
     regEng: '/I(?: am|[`’\']m) not getting nervous about the exam/gm'
   },
   {
-    rus: 'Начинаю ли я нервничатьпо поводу экзамена?',
+    rus: 'Начинаю ли я нервничать по поводу экзамена?',
     eng: 'Am I getting nervous about the exam?',
     regEng: ''
   },

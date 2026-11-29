@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Вчера я слышал эту новость так много раз. Я уже устал от этого',
     eng: 'Yesterday I heard this news so many times. I`m already tired of it',
-    regEng: '/(?:Yesterday I heard this news so many times. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it)|I heard this news so many times yesterday. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it))/gm'
+    regEng: '/(?:Yesterday I heard this news so many times\\. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it)|I heard this news so many times yesterday\\. I(?: am already tired of this| am already tired of that|[`’\']m already tired of this|[`’\']m already tired of that| am already tired of it|[`’\']m already tired of it))/gm'
   },
   {
     rus: 'Куда вы ходили вчера? Мы ходили в университет',

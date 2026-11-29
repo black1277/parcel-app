@@ -21,7 +21,7 @@ const data = [
     regEng: '/When (?:(?:are you going to (?:phone me\\? I(?: am|[`’\']m) going to phone|call me\\? I(?: am|[`’\']m) going to call)|will you (?:phone me\\? I(?: will|[`’\']ll) phone|call me\\? I(?: will|[`’\']ll) call)) you after I have|(?:are you going to (?:phone me\\? I(?: am|[`’\']m) going to phone|call me\\? I(?: am|[`’\']m) going to call)|will you (?:phone me\\? I(?: will|[`’\']ll) phone|call me\\? I(?: will|[`’\']ll) call)) you after I[`’\']ve) come back home/gm'
   },
   {
-    rus: 'Твой сын когда-нибудь бывал в Лондоне до того, как вы поехали туда в прошлом году? Не, он никогда не бывал там ранее',
+    rus: 'Твой сын когда-нибудь бывал в Лондоне до того, как вы поехали туда в прошлом году? Нет, он никогда не бывал там ранее',
     eng: 'Had your son ever been to London before you went there last year? No, he`d never been there before',
     regEng: '/Had your son ever been to London before you went there last year\\? No, he(?: had|[`’\']d) never been there before/gm'
   },
@@ -48,7 +48,7 @@ const data = [
   {
     rus: 'Ты уже приготовил суп? Нет, я еще его не приготовил. Я начал только что',
     eng: 'Have you cooked the soup yet? No, I haven`t cooked it yet. I`ve just started',
-    regEng: '/Have you (?:already cooked the soup\\? No, I (?:have not|haven[`’\']t) cooked it yet. I(?: have|[`’\']ve) just (?:started|begun)|cooked the soup yet\\? No, I (?:have not|haven[`’\']t) cooked it yet. I(?: have|[`’\']ve) just (?:started|begun))/gm'
+    regEng: '/Have you (?:already cooked the soup\\? No, I (?:have not|haven[`’\']t) cooked it yet\\. I(?: have|[`’\']ve) just (?:started|begun)|cooked the soup yet\\? No, I (?:have not|haven[`’\']t) cooked it yet\\. I(?: have|[`’\']ve) just (?:started|begun))/gm'
   }
 ]
 export default data

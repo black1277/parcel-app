@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'В его тесте очень мало ошибок. Это замечательные новости!',
     eng: 'There are very few mistakes in his test. That`s great news!',
-    regEng: '/There are very few mistakes in his test. (?:(?:That|This|It) is|(?:That|It)[`’\']s) great news!/gm'
+    regEng: '/There are very few mistakes in his test\\. (?:(?:That|This|It) is|(?:That|It)[`’\']s) great news!/gm'
   },
   {
     rus: 'Шёл ли дождь в семь часов утра в воскресенье? Нет, но шёл снег',

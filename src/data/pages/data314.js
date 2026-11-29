@@ -8,12 +8,12 @@ const data = [
   {
     rus: 'Возможно ли забронировать рейс в Лондон прямо сейчас? Да, конечно. Минуточку',
     eng: 'Is it possible to book a flight to London right now? Yes, of course. Just a minute',
-    regEng: '/Is it possible to book a flight to London right now\\? Yes, of course. Just a (?:minute|moment)/gm'
+    regEng: '/Is it possible to book a flight to London right now\\? Yes, of course\\. Just a (?:minute|moment)/gm'
   },
   {
     rus: 'Что значит это предложение? Я не знаю. Я всё ещё пытаюсь понять его',
     eng: 'What does this sentence mean? I don`t know. I`m still trying to understand it',
-    regEng: '/What does this sentence mean\\? I (?:do not|don[`’\']t) know. I(?: am|[`’\']m) still trying to understand it/gm'
+    regEng: '/What does this sentence mean\\? I (?:do not|don[`’\']t) know\\. I(?: am|[`’\']m) still trying to understand it/gm'
   },
   {
     rus: 'Вы наслаждаетесь своей жизнью, в общем? О, да! Я благодарен за каждый день!',

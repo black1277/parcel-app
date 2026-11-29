@@ -18,12 +18,12 @@ const data = [
   {
     rus: 'Я нашёл новую работу два месяца назад. О, это замечательная новость!',
     eng: 'I found a new job two months ago. Oh, that`s great news!',
-    regEng: '/I found a new job two months ago. Oh, (?:(?:that|this|it) is|(?:that|it)[`’\']s) great news!/gm'
+    regEng: '/I found a new job two months ago\\. Oh, (?:(?:that|this|it) is|(?:that|it)[`’\']s) great news!/gm'
   },
   {
     rus: 'Чей телефон звонит? Это не мой. Я думаю, что это её',
     eng: 'Whose phone is ringing? It`s not mine. I think that it`s hers',
-    regEng: '/Whose (?:(?:(?:telephone|phone) is ringing\\? That is not mine. I think(?: that)? that|phone is ringing\\? This (?:is not|isn[`’\']t) mine. I think(?: that)? this|(?:telephone|phone) is ringing\\? It is not mine. I think(?: that)? it) is|(?:telephone|phone) is ringing\\? That(?: is not|[`’\']s not| isn[`’\']t) mine. I think(?: that)? that[`’\']s|(?:telephone|phone) is ringing\\? It(?: is not|[`’\']s not| isn[`’\']t) mine. I think(?: that)? it[`’\']s) hers/gm'
+    regEng: '/Whose (?:(?:(?:telephone|phone) is ringing\\? That is not mine\\. I think(?: that)? that|phone is ringing\\? This (?:is not|isn[`’\']t) mine\\. I think(?: that)? this|(?:telephone|phone) is ringing\\? It is not mine\\. I think(?: that)? it) is|(?:telephone|phone) is ringing\\? That(?: is not|[`’\']s not| isn[`’\']t) mine\\. I think(?: that)? that[`’\']s|(?:telephone|phone) is ringing\\? It(?: is not|[`’\']s not| isn[`’\']t) mine\\. I think(?: that)? it[`’\']s) hers/gm'
   },
   {
     rus: 'У тебя есть какие-нибудь мысли, чтобы поделиться с нами? Нет, но у меня много вопросов',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Я купила очень вкусного сока вчера. Ты хочешь пить? Да, но я предпочитаю воду',
     eng: 'I bought some delicious juice yesterday. Are you thirsty? Yes, but I prefer water',
-    regEng: '/(?:I bought (?:(?:some )?very tasty|some delicious|delicious) juice yesterday.|Yesterday I bought (?:(?:some )?very tasty|some delicious|delicious) juice.) Are you thirsty\\? Yes, but I prefer water/gm'
+    regEng: '/(?:I bought (?:(?:some )?very tasty|some delicious|delicious) juice yesterday\\.|Yesterday I bought (?:(?:some )?very tasty|some delicious|delicious) juice\\.) Are you thirsty\\? Yes, but I prefer water/gm'
   },
   {
     rus: 'Он сильнее тебя, но ты умнее его',

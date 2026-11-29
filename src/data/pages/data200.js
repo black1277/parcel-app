@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Я не видел твою жену в четверг. Как она? Она отлично. Она просто была занята тогда',
     eng: 'I didn`t see your wife on Thursday. How is she? She`s fine. She was just busy then',
-    regEng: '/I (?:did not see your wife on Thursday. How is (?:she doing\\? She(?: is doing|[`’\']s doing| is|[`’\']s)|she\\? She(?: is|[`’\']s))|didn[`’\']t see your wife on Thursday. How is (?:she doing\\? She(?: is doing|[`’\']s doing| is|[`’\']s)|she\\? She(?: is|[`’\']s))) fine. She was just busy then/gm'
+    regEng: '/I (?:did not see your wife on Thursday\\. How is (?:she doing\\? She(?: is doing|[`’\']s doing| is|[`’\']s)|she\\? She(?: is|[`’\']s))|didn[`’\']t see your wife on Thursday\\. How is (?:she doing\\? She(?: is doing|[`’\']s doing| is|[`’\']s)|she\\? She(?: is|[`’\']s))) fine\\. She was just busy then/gm'
   }
 ]
 export default data

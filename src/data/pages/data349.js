@@ -13,17 +13,17 @@ const data = [
   {
     rus: 'Мэри очень нервный человек. Она часто чувствует себя обеспокоенной. Поэтому ей полезно не думать никаких негативных мыслей',
     eng: 'Mary is a very nervous person. She often feels worried. So it`s useful for her not to think any negative thoughts',
-    regEng: '/(?:Mary is a very nervous person. She often feels worried. So it(?: is useful for her not to think any| is useful for her to not think any|[`’\']s useful for her not to think any|[`’\']s useful for her to not think any| is useful for her not to think| is useful for her to not think|[`’\']s useful for her not to think|[`’\']s useful for her to not think) negative thoughts|Mary[`’\']s a very nervous person. She often feels worried. So it(?: is useful for her not to think any| is useful for her to not think any|[`’\']s useful for her not to think any|[`’\']s useful for her to not think any| is useful for her not to think| is useful for her to not think|[`’\']s useful for her not to think|[`’\']s useful for her to not think) negative thoughts)/gm'
+    regEng: '/(?:Mary is a very nervous person\\. She often feels worried\\. So it(?: is useful for her not to think any| is useful for her to not think any|[`’\']s useful for her not to think any|[`’\']s useful for her to not think any| is useful for her not to think| is useful for her to not think|[`’\']s useful for her not to think|[`’\']s useful for her to not think) negative thoughts|Mary[`’\']s a very nervous person\\. She often feels worried\\. So it(?: is useful for her not to think any| is useful for her to not think any|[`’\']s useful for her not to think any|[`’\']s useful for her to not think any| is useful for her not to think| is useful for her to not think|[`’\']s useful for her not to think|[`’\']s useful for her to not think) negative thoughts)/gm'
   },
   {
     rus: 'Машина сломана. Это обязанность Фрэнка её починить. Я не собираюсь делать это за него!',
     eng: 'The car is broken. It`s Frank`s duty to fix it. I`m not going to do it for him!',
-    regEng: '/The car(?: is|[`’\']s) broken. (?:(?:This|It) is|(?:That|It)[`’\']s) Frank[`’\']s (?:responsibility|duty) to (?:repair|fix) it. I(?: am|[`’\']m) not going to do (?:this|that|it) for him!/gm'
+    regEng: '/The car(?: is|[`’\']s) broken\\. (?:(?:This|It) is|(?:That|It)[`’\']s) Frank[`’\']s (?:responsibility|duty) to (?:repair|fix) it\\. I(?: am|[`’\']m) not going to do (?:this|that|it) for him!/gm'
   },
   {
     rus: 'Мой дедушка пожилой человек. У него часто болит спина. Поэтому ему лучше не носить тяжёлые вещи',
     eng: 'My Grandpa is an elderly person. His back often aches. So it`s better for him not to carry heavy things',
-    regEng: '/My (?:(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person. His back often (?:aches.|hurts.) So it(?: is|[`’\']s) better for him not to|(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person. His back often (?:aches.|hurts.) So it(?: is|[`’\']s) better for him to not) carry heavy things/gm'
+    regEng: '/My (?:(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person\\. His back often (?:aches\\.|hurts\\.) So it(?: is|[`’\']s) better for him not to|(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person\\. His back often (?:aches\\.|hurts\\.) So it(?: is|[`’\']s) better for him to not) carry heavy things/gm'
   }
 ]
 export default data

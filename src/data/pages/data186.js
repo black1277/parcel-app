@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Его девушка удивительный человек. Он без ума от неё',
     eng: 'His girlfriend is an amazing person. He is crazy about her',
-    regEng: '/His girlfriend(?: is|[`’\']s) an amazing person. He(?: is|[`’\']s) crazy about her/gm'
+    regEng: '/His girlfriend(?: is|[`’\']s) an amazing person\\. He(?: is|[`’\']s) crazy about her/gm'
   },
   {
     rus: 'Я думаю, что я тоньше, чем он, но толще, чем она',
@@ -28,12 +28,12 @@ const data = [
   {
     rus: 'У меня нет никаких вопросов. Я всё понимаю',
     eng: 'I have no questions. I understand everything',
-    regEng: '/I (?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions. I understand everything/gm'
+    regEng: '/I (?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions\\. I understand everything/gm'
   },
   {
     rus: 'Это книга, которую я прочитал год назад. Я хочу, чтобы ты её прочитал',
     eng: 'This is the book that I read a year ago. I want you to read it',
-    regEng: '/This is the book (?:that )?I read a year ago. I want you to read it/gm'
+    regEng: '/This is the book (?:that )?I read a year ago\\. I want you to read it/gm'
   }
 ]
 export default data

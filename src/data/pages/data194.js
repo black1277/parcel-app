@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Я обычно много не крашусь. Я предпочитаю естественную красоту',
     eng: 'I don`t usually wear much make-up. I prefer natural beauty',
-    regEng: '/I (?:do not|don[`’\']t) usually wear (?:a lot of|lots of|much) make-up. I prefer natural beauty/gm'
+    regEng: '/I (?:do not|don[`’\']t) usually wear (?:a lot of|lots of|much) make-up\\. I prefer natural beauty/gm'
   },
   {
     rus: 'Вам нужно пить много воды, чтобы быть здоровыми',

@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Будешь ли ты вовремя завтра? Нет, я опоздаю. Я сожалею',
     eng: 'Will you be on time tomorrow? No, I will be late. I am sorry',
-    regEng: '/Will you be on time tomorrow\\? No, I(?: will|[`’\']ll) be late. I(?: am|[`’\']m) sorry/gm'
+    regEng: '/Will you be on time tomorrow\\? No, I(?: will|[`’\']ll) be late\\. I(?: am|[`’\']m) sorry/gm'
   },
   {
     rus: 'Каждую зиму она ездит в это место на поезде',

@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Ты говоришь громче, чем она. Говори тише, пожалуйста',
     eng: 'You`re talking louder than she is. Talk more quietly, please',
-    regEng: '/You[`’\']re (?:speaking louder than (?:(?:she is.|she.|her.) Speak more quietly, please|(?:she is.|she.|her.) Please speak more quietly)|talking louder than (?:(?:she is.|she.|her.) Talk more quietly, please|(?:she is.|she.|her.) Please talk more quietly))/gm'
+    regEng: '/You[`’\']re (?:speaking louder than (?:(?:she is\\.|she\\.|her\\.) Speak more quietly, please|(?:she is\\.|she\\.|her\\.) Please speak more quietly)|talking louder than (?:(?:she is\\.|she\\.|her\\.) Talk more quietly, please|(?:she is\\.|she\\.|her\\.) Please talk more quietly))/gm'
   }
 ]
 export default data

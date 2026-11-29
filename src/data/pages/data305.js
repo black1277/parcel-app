@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Есть кое-что интересное, что я хочу рассказать тебе. Пожалуйста, послушай меня',
     eng: 'There`s something interesting that I want to tell you. Please listen to me',
-    regEng: '/(?:There(?: is|[`’\']s) something interesting(?: that)? I want to tell you. Listen to me, please|There(?: is|[`’\']s) something interesting(?: that)? I want to tell you. Please listen to me)/gm'
+    regEng: '/(?:There(?: is|[`’\']s) something interesting(?: that)? I want to tell you\\. Listen to me, please|There(?: is|[`’\']s) something interesting(?: that)? I want to tell you\\. Please listen to me)/gm'
   },
   {
     rus: 'Ему нравится этот город, потому что здесь не много движения',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Я начинаю становиться голодным. Когда заканчивается лекция? Она заканчивается через несколько минут. Имей терпение!',
     eng: 'I`m getting hungry. When does the lecture finish? It finishes in a few minutes. Have patience!',
-    regEng: '/(?:I am getting hungry. When does the lecture (?:finish\\? It finishes|end\\? It ends) in a few minutes. Have patience!|I[`’\']m getting hungry. When does the lecture (?:finish\\? It finishes|end\\? It ends) in a few minutes. Have patience!)/gm'
+    regEng: '/(?:I am getting hungry\\. When does the lecture (?:finish\\? It finishes|end\\? It ends) in a few minutes\\. Have patience!|I[`’\']m getting hungry\\. When does the lecture (?:finish\\? It finishes|end\\? It ends) in a few minutes\\. Have patience!)/gm'
   },
   {
     rus: 'Он не знает ничего особенного о твоём муже, потому что они никогда не разговаривают',

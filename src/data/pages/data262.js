@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Пожалуйста, возьми фонарик. На улице темно',
     eng: 'Please take the flashlight. It`s dark outside',
-    regEng: '/(?:Take (?:the|a) flashlight, please. It(?: is|[`’\']s)|Please take (?:the|a) flashlight. It(?: is|[`’\']s)) dark outside/gm'
+    regEng: '/(?:Take (?:the|a) flashlight, please\\. It(?: is|[`’\']s)|Please take (?:the|a) flashlight\\. It(?: is|[`’\']s)) dark outside/gm'
   },
   {
     rus: 'Мы ждём тебя! Да, я уже иду!',

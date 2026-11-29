@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Ваш сын такой чудесный студент. Все восхищаются им',
     eng: 'Your son is such a wonderful student. Everybody admires him',
-    regEng: '/Your son is such a wonderful student. (?:Everybody|Everyone) admires him/gm'
+    regEng: '/Your son is such a wonderful student\\. (?:Everybody|Everyone) admires him/gm'
   },
   {
     rus: 'Мы делаем торт сейчас',

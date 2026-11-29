@@ -1,7 +1,7 @@
 // 10-14 > 14.1 > 3
 const data = [
   {
-    rus: 'Он устаётот тех людей',
+    rus: 'Он устаёт от тех людей',
     eng: 'He`s getting tired of those people',
     regEng: '/He(?: is|[`’\']s) getting tired of those people/gm'
   },

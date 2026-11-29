@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'У меня нет никаких вопросов. Я всё понимаю',
     eng: 'I have no questions. I understand everything',
-    regEng: '/I (?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions. I understand everything/gm'
+    regEng: '/I (?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions\\. I understand everything/gm'
   }
 ]
 export default data

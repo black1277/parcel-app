@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Он такой добрый и дружелюбный человек. Все его любят',
     eng: 'He is such a kind and friendly person. Everybody loves him',
-    regEng: '/He(?: is|[`’\']s) such a kind and friendly person. Everybody loves him/gm'
+    regEng: '/He(?: is|[`’\']s) such a kind and friendly person\\. Everybody loves him/gm'
   },
   {
     rus: 'Я думаю, что в этом предложении есть ошибка',
@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Они так устали от этой холодной погоды. Они хотят поехать в жаркую страну',
     eng: 'They are so tired of this cold weather. They want to go to a hot country',
-    regEng: '/They(?: are|[`’\']re) so tired of this cold weather. They want to go to a hot country/gm'
+    regEng: '/They(?: are|[`’\']re) so tired of this cold weather\\. They want to go to a hot country/gm'
   },
   {
     rus: 'Кто хочет посетить удивительный музей со мной?',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Ты голоден? Нет, я сыт. Но я хочу пить',
     eng: 'Are you hungry? No, I am full. But I am thirsty',
-    regEng: '/Are you hungry\\? No, I(?: am|[`’\']m) full. But I(?: am|[`’\']m) thirsty/gm'
+    regEng: '/Are you hungry\\? No, I(?: am|[`’\']m) full\\. But I(?: am|[`’\']m) thirsty/gm'
   }
 ]
 export default data

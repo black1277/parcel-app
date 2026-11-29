@@ -8,12 +8,12 @@ const data = [
   {
     rus: 'Я вижу, что ты пробуешь суп. Так как он на вкус? О, он на вкус восхитительный',
     eng: 'I see that you`re tasting the soup. So how does it taste? Oh, it tastes delicious',
-    regEng: '/I see (?:(?:that you(?: are|[`’\']re)|you are|you[`’\']re) tasting|(?:that you(?: are|[`’\']re)|you are|you[`’\']re) trying) the soup. So how does it taste\\? Oh, it tastes delicious/gm'
+    regEng: '/I see (?:(?:that you(?: are|[`’\']re)|you are|you[`’\']re) tasting|(?:that you(?: are|[`’\']re)|you are|you[`’\']re) trying) the soup\\. So how does it taste\\? Oh, it tastes delicious/gm'
   },
   {
     rus: 'Что значит это предложение? Я не знаю. Я всё ещё пытаюсь понять его',
     eng: 'What does this sentence mean? I don`t know. I`m still trying to understand it',
-    regEng: '/What does this sentence mean\\? I (?:do not|don[`’\']t) know. I(?: am|[`’\']m) still trying to understand it/gm'
+    regEng: '/What does this sentence mean\\? I (?:do not|don[`’\']t) know\\. I(?: am|[`’\']m) still trying to understand it/gm'
   },
   {
     rus: 'О чём ты думаешь? Я думаю о тесте, который мне нужно пройти завтра',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Она сомневается, что он сдержит своё обещание. Она не доверяет ему',
     eng: 'She doubts that he`ll keep his promise. She doesn`t trust him',
-    regEng: '/She doubts (?:(?:that he(?: will|[`’\']ll)|he will|he[`’\']ll) keep his promise. She doesn[`’\']t|(?:that )?he[`’\']ll keep his promise. She does not) trust him/gm'
+    regEng: '/She doubts (?:(?:that he(?: will|[`’\']ll)|he will|he[`’\']ll) keep his promise\\. She doesn[`’\']t|(?:that )?he[`’\']ll keep his promise\\. She does not) trust him/gm'
   },
   {
     rus: 'Сегодня у меня нет никаких важных дел, чтобы сделать, поэтому я просто развлекаюсь',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Ты должен мне несколько долларов, но это не имеет значения. Забудь об этом!',
     eng: 'You owe me a few dollars but it doesn`t matter. Forget about that!',
-    regEng: '/You owe me a few dollars but it (?:does not|doesn[`’\']t) matter. Forget about (?:that|this|it)!/gm'
+    regEng: '/You owe me a few dollars but it (?:does not|doesn[`’\']t) matter\\. Forget about (?:that|this|it)!/gm'
   }
 ]
 export default data

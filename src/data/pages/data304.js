@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Как холодно на улице? О, там мороз. Так что давай просто останемся внутри',
     eng: 'How cold is it outside? Oh, it`s freezing there. So let`s just stay inside',
-    regEng: '/How cold is it outside\\? Oh, it(?: is|[`’\']s) freezing there. So let(?: us|[`’\']s) just stay inside/gm'
+    regEng: '/How cold is it outside\\? Oh, it(?: is|[`’\']s) freezing there\\. So let(?: us|[`’\']s) just stay inside/gm'
   },
   {
     rus: 'Я уже сыт, а в коробке осталось много мороженого',

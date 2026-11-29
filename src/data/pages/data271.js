@@ -1,7 +1,7 @@
 // 15-16 > 15.6 > 8
 const data = [
   {
-    rus: 'Cолнце за облаками сейчас? Нет, в небе нет облаков',
+    rus: 'Солнце за облаками сейчас? Нет, в небе нет облаков',
     eng: 'Is the sun behind the clouds now? No, there aren`t any clouds in the sky',
     regEng: '/Is the sun behind the clouds now\\? No, there (?:are (?:not any|no)|aren[`’\']t any) clouds in the (?:skies|sky)/gm'
   },

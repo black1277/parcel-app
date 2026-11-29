@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Моему сыну не нравятся собаки. Он их боится',
     eng: 'My son doesn`t like dogs. He`s afraid of them',
-    regEng: '/My son (?:does not|doesn[`’\']t) like dogs. He(?: is|[`’\']s) afraid of them/gm'
+    regEng: '/My son (?:does not|doesn[`’\']t) like dogs\\. He(?: is|[`’\']s) afraid of them/gm'
   },
   {
     rus: 'Я хочу, чтобы мы поужинали вместе. Ты свободна сегодня вечером?',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Нет причины торопиться. У нас осталось немного времени',
     eng: 'There`s no reason to hurry. We have some time left',
-    regEng: '/There(?: is not any|[`’\']s not any| isn[`’\']t any| is no|[`’\']s no) reason to (?:hurry.|rush.) We have (?:a little|some) time left/gm'
+    regEng: '/There(?: is not any|[`’\']s not any| isn[`’\']t any| is no|[`’\']s no) reason to (?:hurry\\.|rush\\.) We have (?:a little|some) time left/gm'
   }
 ]
 export default data

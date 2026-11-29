@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Я всегда счастлив поговорить с вами. Вы такой интересный человек',
     eng: 'I am always happy to talk to you. You are such an interesting person',
-    regEng: '/(?:(?:I am|I’m) always happy to (?:talk|speak) (?:to|with) you. You(?: are|`re) such an interesting person)/gm'
+    regEng: '/(?:(?:I am|I’m) always happy to (?:talk|speak) (?:to|with) you\\. You(?: are|`re) such an interesting person)/gm'
   },
   {
     rus: 'Ваши дети ходят в школу каждый день? Нет, по выходным они не ходят в школу',
@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Я так голоден. Мне нужно пообедать',
     eng: 'I am so hungry. I need to have lunch',
-    regEng: '/(?:(?:I am|I’m) so hungry. I need to have lunch)/gm'
+    regEng: '/(?:(?:I am|I’m) so hungry\\. I need to have lunch)/gm'
   },
   {
     rus: 'О чём вы часто думаете? Я часто думаю о своей семье',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Мы не хотим, чтобы вы сожалели. Всё в порядке',
     eng: 'We do not want you to be sorry. Everything is alright',
-    regEng: '/(?:We (?:do not|don’t) want you to be sorry. Everything is alright)/gm'
+    regEng: '/(?:We (?:do not|don’t) want you to be sorry\\. Everything is alright)/gm'
   }
 ]
 export default data

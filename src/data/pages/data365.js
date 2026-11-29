@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Урок заканчивается через десять минут. Осталось немного времени, чтобы проверить домашнюю работу. Кто хочет пойти к доске? Я пойду!',
     eng: 'The class finishes in ten minutes. There`s a little time left to check the homework. Who wants to go to the blackboard? I`ll go!',
-    regEng: '/The class (?:finishes|ends) in ten minutes. There(?: is a little|[`’\']s a little| is some|[`’\']s some) time left to check the homework. Who wants to go to the blackboard\\? I(?: will|[`’\']ll) go!/gm'
+    regEng: '/The class (?:finishes|ends) in ten minutes\\. There(?: is a little|[`’\']s a little| is some|[`’\']s some) time left to check the homework\\. Who wants to go to the blackboard\\? I(?: will|[`’\']ll) go!/gm'
   },
   {
     rus: 'Её волосы гуще, чем твои? Нет, мои волосы более жидкие, чем у неё, но её волосы короче моих',
@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Он совсем не сфокусирован. Он сделает много ошибок в тесте',
     eng: 'He`s not focused at all. He`s going to make a lot of mistakes in the test',
-    regEng: '/He(?: is not|[`’\']s not| isn[`’\']t) focused at all. He(?: is going to|[`’\']s going to| will|[`’\']ll) make (?:a lot of|lots of|many) mistakes in the test/gm'
+    regEng: '/He(?: is not|[`’\']s not| isn[`’\']t) focused at all\\. He(?: is going to|[`’\']s going to| will|[`’\']ll) make (?:a lot of|lots of|many) mistakes in the test/gm'
   },
   {
     rus: 'Кто согласен со мной? Я согласна с тобой, но у меня есть некоторые пункты, чтобы добавить',

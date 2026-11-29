@@ -3,12 +3,12 @@ const data = [
   {
     rus: 'Кажется, что она не слышит нас вообще. Это не имеет значения, давай напишем ей сообщение',
     eng: 'It seems that she doesn`t hear us at all. It doesn`t matter, let`s write her a message',
-    regEng: '/It seems (?:(?:that she does not hear us at all. (?:This|That|It)|like she does not hear us at all. (?:This|That|It)|she does not hear us at all. (?:This|That|It)) does not|(?:that she doesn[`’\']t hear us at all. (?:This|That|It)|like she doesn[`’\']t hear us at all. (?:This|That|It)|she doesn[`’\']t hear us at all. (?:This|That|It)) doesn[`’\']t) matter, let[`’\']s write her a message/gm'
+    regEng: '/It seems (?:(?:that she does not hear us at all\\. (?:This|That|It)|like she does not hear us at all\\. (?:This|That|It)|she does not hear us at all\\. (?:This|That|It)) does not|(?:that she doesn[`’\']t hear us at all\\. (?:This|That|It)|like she doesn[`’\']t hear us at all\\. (?:This|That|It)|she doesn[`’\']t hear us at all\\. (?:This|That|It)) doesn[`’\']t) matter, let[`’\']s write her a message/gm'
   },
   {
     rus: 'Мне нужно забронировать рейс в Нью-Йорк. Это возможно? Я сожалею, но прямо сейчас нет полётов в Нью-Йорк из-за некоторых технических трудностей',
     eng: 'I need to book a flight to New York. Is it possible? I`m sorry, but right now there are no flights to New York because of some technical difficulties',
-    regEng: '/I need to book a flight to New York. Is it possible\\? I(?: am|[`’\']m) sorry, but right now there (?:are (?:not any|no)|aren[`’\']t any) flights to New York because of some technical difficulties/gm'
+    regEng: '/I need to book a flight to New York\\. Is it possible\\? I(?: am|[`’\']m) sorry, but right now there (?:are (?:not any|no)|aren[`’\']t any) flights to New York because of some technical difficulties/gm'
   },
   {
     rus: 'Так ты наслаждаешься своим отпуском? Конечно! Мы замечательно проводим время здесь!',
@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Эй! Ты идёшь? Мы ждём тебя. Завтрак готов и мы очень голодные',
     eng: 'Hey! Are you coming? We`re waiting for you. Breakfast is ready and we`re very hungry',
-    regEng: '/Hey! Are you coming\\? We(?: are waiting for you. Breakfast is ready and we are|[`’\']re waiting for you. Breakfast is ready and we[`’\']re) very hungry/gm'
+    regEng: '/Hey! Are you coming\\? We(?: are waiting for you\\. Breakfast is ready and we are|[`’\']re waiting for you\\. Breakfast is ready and we[`’\']re) very hungry/gm'
   },
   {
     rus: 'Что ты будешь делать, пока малыш будет спать? Я буду делать ужин',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Важно помнить, что отношение – это всё. Ваш успех зависит от вашего отношения. Так что всегда оставайтесь позитивными!',
     eng: 'It`s important to remember that attitude is everything. Your success depends on your attitude. So always stay positive!',
-    regEng: '/It(?: is|[`’\']s) important to remember that attitude is everything. Your success depends on your attitude. So always stay positive!/gm'
+    regEng: '/It(?: is|[`’\']s) important to remember that attitude is everything\\. Your success depends on your attitude\\. So always stay positive!/gm'
   }
 ]
 export default data

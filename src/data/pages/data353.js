@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Какая погода сейчас? Солнечно и тепло. Давай пойдём на прогулку!',
     eng: 'What`s the weather like now? It`s sunny and warm. Let`s go for a walk!',
-    regEng: '/What(?: is|[`’\']s) the weather like now\\? It(?: is|[`’\']s) sunny and warm. Let(?: us|[`’\']s) go for a walk!/gm'
+    regEng: '/What(?: is|[`’\']s) the weather like now\\? It(?: is|[`’\']s) sunny and warm\\. Let(?: us|[`’\']s) go for a walk!/gm'
   }
 ]
 export default data

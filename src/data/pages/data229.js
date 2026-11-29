@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'У неё много ценной информации, чтобы поделиться с нами. Давай встретимся с ней в понедельник',
     eng: 'She has a lot of valuable information to share with us. Let`s meet with her on Monday',
-    regEng: '/She has a lot of valuable information to share with us. Let[`’\']s meet (?:with )?her on Monday/gm'
+    regEng: '/She has a lot of valuable information to share with us\\. Let[`’\']s meet (?:with )?her on Monday/gm'
   },
   {
     rus: '- Он выше или ниже тебя? - Я не помню точно',
@@ -28,15 +28,15 @@ const data = [
   {
     rus: '- Где он? Я хочу поговорить с ним. - Он вернётся через несколько минут. Просто подождите здесь',
     eng: 'Where is he? I want to talk to him. He`ll be back in a few minutes. Just wait here',
-    regEng: '/Where is he\\? I want to talk (?:with|to) him. He(?: will come|[`’\']ll come| will be|[`’\']ll be) back in a few minutes. Just wait here/gm'
+    regEng: '/Where is he\\? I want to talk (?:with|to) him\\. He(?: will come|[`’\']ll come| will be|[`’\']ll be) back in a few minutes\\. Just wait here/gm'
   },
   {
     rus: '- Она предпочитает путешествовать поездом или самолётом? - Ну, она просто ненавидит поезда. Так что она всегда путешествует самолётом',
     eng: 'Does she prefer to travel by train or by plane? Well, she just hates trains. So she always travels by plane',
-    regEng: '/Does she prefer to travel by train or (?:by )?plane\\? Well, she just hates trains. So she always travels by plane/gm'
+    regEng: '/Does she prefer to travel by train or (?:by )?plane\\? Well, she just hates trains\\. So she always travels by plane/gm'
   },
   {
-    rus: 'Все думают, что английский сложный, но я думаю, что английский – веселье! =',
+    rus: 'Все думают, что английский сложный, но я думаю, что английский – веселье!',
     eng: 'Everybody thinks that English is difficult but I think that English is fun!',
     regEng: '/(?:(?:Everybody|Everyone) thinks(?: that)? English is (?:complicated|difficult) but I think that|(?:(?:Everyone thinks(?: that)?|Everybody thinks) English is complicated|(?:Everybody|Everyone) thinks(?: that)? English is difficult) but I think) English is fun!/gm'
   }

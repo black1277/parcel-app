@@ -13,17 +13,17 @@ const data = [
   {
     rus: 'У нас нет никаких вопросов вообще. Всё ясно!',
     eng: 'We have no questions at all. Everything is clear!',
-    regEng: '/We (?:(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all. Everything is|(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all. Everything[`’\']s) clear!/gm'
+    regEng: '/We (?:(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all\\. Everything is|(?:do not have(?: any)?|don[`’\']t have(?: any)?|have no) questions at all\\. Everything[`’\']s) clear!/gm'
   },
   {
     rus: 'За дверью кто-то есть. Я думаю, что это твой друг',
     eng: 'There`s somebody behind the door. I think that it`s your friend',
-    regEng: '/(?:There is somebody behind the door. I think (?:(?:that(?: (?:that|this|it))?|this|it) is|that it[`’\']s|it[`’\']s) your friend|There[`’\']s somebody behind the door. I think (?:that (?:that is|this is|that[`’\']s|it is|it[`’\']s|is)|this is|that[`’\']s|it is|it[`’\']s) your friend)/gm'
+    regEng: '/(?:There is somebody behind the door\\. I think (?:(?:that(?: (?:that|this|it))?|this|it) is|that it[`’\']s|it[`’\']s) your friend|There[`’\']s somebody behind the door\\. I think (?:that (?:that is|this is|that[`’\']s|it is|it[`’\']s|is)|this is|that[`’\']s|it is|it[`’\']s) your friend)/gm'
   },
   {
     rus: 'Мой дедушка пожилой человек. У него часто болит спина. Поэтому ему лучше не носить тяжёлые вещи',
     eng: 'My Grandpa is an elderly person. His back often aches. So it`s better for him not to carry heavy things',
-    regEng: '/My (?:(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person. His back often (?:aches.|hurts.) So it(?: is|[`’\']s) better for him not to|(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person. His back often (?:aches.|hurts.) So it(?: is|[`’\']s) better for him to not) carry heavy things/gm'
+    regEng: '/My (?:(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person\\. His back often (?:aches\\.|hurts\\.) So it(?: is|[`’\']s) better for him not to|(?:(?:Grandfather|Grandpa) is|(?:Grandfather|Grandpa)[`’\']s) an elderly person\\. His back often (?:aches\\.|hurts\\.) So it(?: is|[`’\']s) better for him to not) carry heavy things/gm'
   }
 ]
 export default data

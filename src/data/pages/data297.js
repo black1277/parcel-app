@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Как выглядит его девушка? Она очень привлекательная. У неё синие глаза и белокурые волосы',
     eng: 'What does his girlfriend look like? She`s very attractive. She has blue eyes and blond hair',
-    regEng: '/What does his (?:girlfriend look like\\? She[`’\']s|girl look like\\? She is) very attractive. She has blue eyes and blond hair/gm'
+    regEng: '/What does his (?:girlfriend look like\\? She[`’\']s|girl look like\\? She is) very attractive\\. She has blue eyes and blond hair/gm'
   },
   {
     rus: 'Какого рода темы ты обычно обсуждаешь со своими коллегами? Мы обычно обсуждаем какие-нибудь новые бестселлеры',
@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Какая погода сегодня? Холодно и идёт снег. Так что давай не пойдём на улицу',
     eng: 'What`s the weather like today? It`s cold and it`s snowing. So let`s not go outside',
-    regEng: '/What(?: is the weather like today\\? It is cold and it is|[`’\']s the weather like today\\? It[`’\']s cold and it[`’\']s) snowing. So let[`’\']s not go outside/gm'
+    regEng: '/What(?: is the weather like today\\? It is cold and it is|[`’\']s the weather like today\\? It[`’\']s cold and it[`’\']s) snowing\\. So let[`’\']s not go outside/gm'
   },
   {
     rus: 'Какую информацию она иногда ищет на этих сайтах? Иногда ищет информацию о науке, а иногда об искусстве',
@@ -33,12 +33,12 @@ const data = [
   {
     rus: 'Какой их отец? Он очень целеустремлённый человек. Он всегда достигает своих целей',
     eng: 'What`s their father like? He`s a very determined person. He always achieves his goals',
-    regEng: '/What(?: is their father like\\? He is|[`’\']s their father like\\? He[`’\']s| is their dad like\\? He is|[`’\']s their dad like\\? He[`’\']s) a very determined person. He always achieves his goals/gm'
+    regEng: '/What(?: is their father like\\? He is|[`’\']s their father like\\? He[`’\']s| is their dad like\\? He is|[`’\']s their dad like\\? He[`’\']s) a very determined person\\. He always achieves his goals/gm'
   },
   {
     rus: 'Какая твоя любимая поговорка? О, это «Рим не был построен за день». Я всегда повторяю её, чтобы помнить, что великие вещи требуют времени',
     eng: 'What`s your favourite saying? Oh, it`s “Rome wasn`t built in a day”. I always repeat it to remember that great things take time',
-    regEng: '/What(?: is your favourite saying\\? Oh, it is| is your favorite saying\\? Oh, it is|[`’\']s your favourite saying\\? Oh, it[`’\']s|[`’\']s your favorite saying\\? Oh, it[`’\']s) “Rome wasn[`’\']t built in a day”. I always repeat it to remember that great things take time/gm'
+    regEng: '/What(?: is your favourite saying\\? Oh, it is| is your favorite saying\\? Oh, it is|[`’\']s your favourite saying\\? Oh, it[`’\']s|[`’\']s your favorite saying\\? Oh, it[`’\']s) “Rome wasn[`’\']t built in a day”\\. I always repeat it to remember that great things take time/gm'
   }
 ]
 export default data

@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Важно помнить, что отношение – это всё. Ваш успех зависит от вашего отношения. Так что всегда оставайтесь позитивными!',
     eng: 'It`s important to remember that attitude is everything. Your success depends on your attitude. So always stay positive!',
-    regEng: '/It(?: is|[`’\']s) important to remember that attitude is everything. Your success depends on your attitude. So always stay positive!/gm'
+    regEng: '/It(?: is|[`’\']s) important to remember that attitude is everything\\. Your success depends on your attitude\\. So always stay positive!/gm'
   }
 ]
 export default data

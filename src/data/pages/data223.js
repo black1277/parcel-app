@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Давайте поможем ей. Она пытается открыть дверь',
     eng: 'Let`s help her. She`s trying to open the door',
-    regEng: '/Let(?: us|[`’\']s) help her. She(?: is|[`’\']s) trying to open the door/gm'
+    regEng: '/Let(?: us|[`’\']s) help her\\. She(?: is|[`’\']s) trying to open the door/gm'
   },
   {
     rus: 'Закрой окно! Я начинаю замерзать',

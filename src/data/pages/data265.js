@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Мне нужно немножко помощи от тебя. Подожди, пожалуйста. Я разговариваю со своей коллегой. Мы закончим через несколько минут',
     eng: 'I need a little help from you. Wait, please. I`m talking to my colleague. We`ll finish in a few minutes',
-    regEng: '/I need (?:a little|some) help from you. (?:(?:(?:Wait, please. I(?: am|[`’\']m)|Please wait. I(?: am|[`’\']m)) speaking|(?:Wait, please. I(?: am|[`’\']m)|Please wait. I(?: am|[`’\']m)) talking) with|(?:(?:Wait, please. I(?: am|[`’\']m)|Please wait. I(?: am|[`’\']m)) speaking|(?:Wait, please. I(?: am|[`’\']m)|Please wait. I(?: am|[`’\']m)) talking) to) my colleague. We(?: will|[`’\']ll) finish in a few minutes/gm'
+    regEng: '/I need (?:a little|some) help from you\\. (?:(?:(?:Wait, please\\. I(?: am|[`’\']m)|Please wait\\. I(?: am|[`’\']m)) speaking|(?:Wait, please\\. I(?: am|[`’\']m)|Please wait\\. I(?: am|[`’\']m)) talking) with|(?:(?:Wait, please\\. I(?: am|[`’\']m)|Please wait\\. I(?: am|[`’\']m)) speaking|(?:Wait, please\\. I(?: am|[`’\']m)|Please wait\\. I(?: am|[`’\']m)) talking) to) my colleague\\. We(?: will|[`’\']ll) finish in a few minutes/gm'
   },
   {
     rus: 'Когда он нашёл свою новую работу и нравится ли она ему? Он нашёл свою новую работу месяц назад, и он её обожает!',

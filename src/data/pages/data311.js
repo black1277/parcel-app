@@ -13,12 +13,12 @@ const data = [
   {
     rus: 'Она предпочитает путешествовать поездом или самолётом? Ну, она просто ненавидит поезда. Так что она всегда путешествует самолётом',
     eng: 'Does she prefer to travel by train or by plane? Well, she just hates trains. So she always travels by plane',
-    regEng: '/Does she prefer to travel by train or (?:by )?plane\\? Well, she just hates trains. So she always travels by plane/gm'
+    regEng: '/Does she prefer to travel by train or (?:by )?plane\\? Well, she just hates trains\\. So she always travels by plane/gm'
   },
   {
     rus: 'Тебе важно знать разницу между этими словами. Звучит интересно! Я весь внимание',
     eng: 'It`s important for you to know the difference between these words. Sounds interesting! I`m all ears',
-    regEng: '/It(?: is|[`’\']s) important for you to know the difference between these words. (?:(?:This|That|It) sounds|Sounds) interesting! I(?: am|[`’\']m) all ears/gm'
+    regEng: '/It(?: is|[`’\']s) important for you to know the difference between these words\\. (?:(?:This|That|It) sounds|Sounds) interesting! I(?: am|[`’\']m) all ears/gm'
   },
   {
     rus: 'Из скольких уроков состоит курс? Он состоит всего из нескольких уроков',

@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Мы не закончили этот проект вчера. Нам нужно, чтобы вы помогли нам',
     eng: 'We did not finish this project yesterday. We need you to help us',
-    regEng: '/We (?:did not|didn[`’\']t) finish this project yesterday. We need you to help us/gm'
+    regEng: '/We (?:did not|didn[`’\']t) finish this project yesterday\\. We need you to help us/gm'
   },
   {
     rus: 'Наши бутерброды вкуснее, чем их',

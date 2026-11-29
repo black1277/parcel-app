@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Я потный и голодный. Я собираюсь принять душ и сделать что-то поесть',
     eng: 'I`m sweaty and hungry. I`m going to have a shower and make something to eat',
-    regEng: '/(?:I am sweaty and hungry. I am going to (?:have|take) a shower and make something to eat|I[`’\']m sweaty and hungry. I[`’\']m going to (?:have|take) a shower and make something to eat)/gm'
+    regEng: '/(?:I am sweaty and hungry\\. I am going to (?:have|take) a shower and make something to eat|I[`’\']m sweaty and hungry\\. I[`’\']m going to (?:have|take) a shower and make something to eat)/gm'
   },
   {
     rus: 'Нам легко учить английский, потому что мы принимаем свои ошибки, не спешим и наслаждаемся процессом',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Важно помнить, что отношение – это всё. Ваш успех зависит от вашего отношения. Так что всегда оставайтесь позитивными!',
     eng: 'It`s important to remember that attitude is everything. Your success depends on your attitude. So always stay positive!',
-    regEng: '/It(?: is|[`’\']s) important to remember that attitude is everything. Your success depends on your attitude. So always stay positive!/gm'
+    regEng: '/It(?: is|[`’\']s) important to remember that attitude is everything\\. Your success depends on your attitude\\. So always stay positive!/gm'
   }
 ]
 export default data

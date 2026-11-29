@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'На столе стоит ваза. В вазе цветы',
     eng: 'There`s a vase on the table. There are flowers in the vase',
-    regEng: '/There(?: is|[`’\']s) a vase on the table. There are(?: some)? flowers in the vase/gm'
+    regEng: '/There(?: is|[`’\']s) a vase on the table\\. There are(?: some)? flowers in the vase/gm'
   }
 ]
 export default data

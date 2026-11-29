@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Она сомневается, что он сдержит своё обещание. Она не доверяет ему',
     eng: 'She doubts that he`ll keep his promise. She doesn`t trust him',
-    regEng: '/She doubts (?:(?:that he(?: will|[`’\']ll)|he will|he[`’\']ll) keep his promise. She doesn[`’\']t|(?:that )?he[`’\']ll keep his promise. She does not) trust him/gm'
+    regEng: '/She doubts (?:(?:that he(?: will|[`’\']ll)|he will|he[`’\']ll) keep his promise\\. She doesn[`’\']t|(?:that )?he[`’\']ll keep his promise\\. She does not) trust him/gm'
   },
   {
     rus: 'Важно всегда быть готовым учиться и наслаждаться процессом',

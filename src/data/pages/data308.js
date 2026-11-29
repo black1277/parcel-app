@@ -1,9 +1,9 @@
 // 17-20 > 17.4 > 9
 const data = [
   {
-    rus: 'Давай поужинаем вместе сегодня вечером в восемь часов. звучит замечательно! Я буду вовремя',
+    rus: 'Давай поужинаем вместе сегодня вечером в восемь часов. Звучит замечательно! Я буду вовремя',
     eng: 'Let`s have dinner together tonight at eight o`clock. Sounds great! I`ll be on time',
-    regEng: '/Let(?: us|[`’\']s) have dinner together tonight at eight o[`’\']clock. (?:(?:That|This|It) sounds|Sounds) great! I(?: will|[`’\']ll) be on time/gm'
+    regEng: '/Let(?: us|[`’\']s) have dinner together tonight at eight o[`’\']clock\\. (?:(?:That|This|It) sounds|Sounds) great! I(?: will|[`’\']ll) be on time/gm'
   },
   {
     rus: 'От кого эти письма? Они от моих родственников в Англии',
@@ -13,12 +13,12 @@ const data = [
   {
     rus: 'Она кажется такой расстроенной. Всё ли в порядке? Ну, её спина болит, а у неё нет никаких обезболивающих с собой',
     eng: 'She seems so upset. Is everything alright? Well, her back is hurting and she has no painkillers with her',
-    regEng: '/She seems so upset. Is everything (?:all right|alright|okay|OK)\\? Well, her back (?:is hurting|is aching|hurts|aches) and she (?:(?:does not|doesn[`’\']t) have any|has no) painkillers with her/gm'
+    regEng: '/She seems so upset\\. Is everything (?:all right|alright|okay|OK)\\? Well, her back (?:is hurting|is aching|hurts|aches) and she (?:(?:does not|doesn[`’\']t) have any|has no) painkillers with her/gm'
   },
   {
     rus: 'Завтра мы куда-то едем. Я так взволнована по поводу этого!',
     eng: 'Tomorrow we`re going somewhere. I`m so excited about that!',
-    regEng: '/(?:Tomorrow we(?: are going somewhere. I am so excited about that!| are going somewhere. I am so excited about this!|[`’\']re going somewhere. I[`’\']m so excited about that!|[`’\']re going somewhere. I[`’\']m so excited about this!| are going somewhere. I am so excited about it!|[`’\']re going somewhere. I[`’\']m so excited about it!)|We are going somewhere tomorrow. I am so excited about (?:that|this|it)!|We[`’\']re going somewhere tomorrow. I[`’\']m so excited about (?:that|this|it)!)/gm'
+    regEng: '/(?:Tomorrow we(?: are going somewhere\\. I am so excited about that!| are going somewhere\\. I am so excited about this!|[`’\']re going somewhere\\. I[`’\']m so excited about that!|[`’\']re going somewhere\\. I[`’\']m so excited about this!| are going somewhere\\. I am so excited about it!|[`’\']re going somewhere\\. I[`’\']m so excited about it!)|We are going somewhere tomorrow\\. I am so excited about (?:that|this|it)!|We[`’\']re going somewhere tomorrow\\. I[`’\']m so excited about (?:that|this|it)!)/gm'
   },
   {
     rus: 'Необходимо пить много воды и есть хорошую еду, чтобы быть здоровым',

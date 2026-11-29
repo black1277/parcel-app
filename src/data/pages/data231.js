@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Оставь свой зонтик здесь. Сейчас не идёт дождь',
     eng: 'Leave your umbrella here. It`s not raining now',
-    regEng: '/Leave your umbrella here. (?:It(?: is not|[`’\']s not| isn[`’\']t) raining now|Now it(?: is not|[`’\']s not| isn[`’\']t) raining)/gm'
+    regEng: '/Leave your umbrella here\\. (?:It(?: is not|[`’\']s not| isn[`’\']t) raining now|Now it(?: is not|[`’\']s not| isn[`’\']t) raining)/gm'
   },
   {
     rus: 'Пожалуйста, не беспокойся! Она уже идёт',
@@ -23,17 +23,17 @@ const data = [
   {
     rus: 'Надень своё пальто, пожалуйста. Идёт снег',
     eng: 'Put on your coat, please. It`s snowing',
-    regEng: '/(?:Put on your coat, please. It(?: is|[`’\']s)|Please put on your coat. It(?: is|[`’\']s)) snowing/gm'
+    regEng: '/(?:Put on your coat, please\\. It(?: is|[`’\']s)|Please put on your coat\\. It(?: is|[`’\']s)) snowing/gm'
   },
   {
     rus: 'На улице так жарко. Давайте останемся внутри',
     eng: 'It`s so hot outside. Let`s stay inside',
-    regEng: '/It(?: is|[`’\']s) so hot outside. Let(?: us|[`’\']s) stay inside/gm'
+    regEng: '/It(?: is|[`’\']s) so hot outside\\. Let(?: us|[`’\']s) stay inside/gm'
   },
   {
     rus: 'Пожалуйста, не трогай меня. Я сплю',
     eng: 'Please don`t touch me. I`m sleeping',
-    regEng: '/(?:Do not touch me, please. I(?: am|[`’\']m)|Please (?:do not|don[`’\']t) touch me. I(?: am|[`’\']m)|Don[`’\']t touch me, please. I(?: am|[`’\']m)) sleeping/gm'
+    regEng: '/(?:Do not touch me, please\\. I(?: am|[`’\']m)|Please (?:do not|don[`’\']t) touch me\\. I(?: am|[`’\']m)|Don[`’\']t touch me, please\\. I(?: am|[`’\']m)) sleeping/gm'
   },
   {
     rus: 'Поспеши, пожалуйста! Мы уже ужинаем',

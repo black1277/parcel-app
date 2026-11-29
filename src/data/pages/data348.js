@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Мой брат работает доктором. Он женат и у него есть ребёнок',
     eng: 'My brother works as a doctor. He is married and has a child',
-    regEng: '/My brother works as a doctor. He(?: is|[`’\']s) married and(?: he)? has a (?:child|baby|kid)/gm'
+    regEng: '/My brother works as a doctor\\. He(?: is|[`’\']s) married and(?: he)? has a (?:child|baby|kid)/gm'
   },
   {
     rus: 'Будь осторожен! Ты прольёшь свой кофе! Чашка слишком полная!',
@@ -18,12 +18,12 @@ const data = [
   {
     rus: 'Как выглядит твоя знакомая? Она очень привлекательная женщина. Её волосы чёрные, её глаза зелёные, а лицо овальное. Она настоящая классическая красавица',
     eng: 'What does your acquaintance look like? She`s a very attractive woman. Her hair is black, her eyes are green, and her face is oval. She`s a real classic beauty',
-    regEng: '/What does your acquaintance look like\\? She(?: is|[`’\']s) a very attractive woman. Her hair is black, her eyes are green, and her face is oval. She(?: is|[`’\']s) a real classic beauty/gm'
+    regEng: '/What does your acquaintance look like\\? She(?: is|[`’\']s) a very attractive woman\\. Her hair is black, her eyes are green, and her face is oval\\. She(?: is|[`’\']s) a real classic beauty/gm'
   },
   {
     rus: 'Кто принёс эти документы в понедельник? Я не знаю. Спроси Мэри. Она была здесь в понедельник',
     eng: 'Who brought these documents on Monday? I don`t know. Ask Mary. She was here on Monday',
-    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know. Ask Mary. She was here on Monday|(?:do not|don[`’\']t) know. Ask Mary. On Monday She was here)/gm'
+    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know\\. Ask Mary\\. She was here on Monday|(?:do not|don[`’\']t) know\\. Ask Mary\\. On Monday She was here)/gm'
   }
 ]
 export default data

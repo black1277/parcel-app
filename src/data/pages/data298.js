@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Я видел тебя, когда ты шел на работу вчера, но ты не узнал меня. Правда? О чём я думал?',
     eng: 'I saw you when you were going to work yesterday, but you didn`t recognize me. Really? What was I thinking about?',
-    regEng: '/(?:I saw you when you were going to work yesterday, but you (?:did not|didn[`’\']t)|Yesterday I saw you when you were going to work, but you (?:did not|didn[`’\']t)) recognize me. Really\\? What was I thinking about\\?/gm'
+    regEng: '/(?:I saw you when you were going to work yesterday, but you (?:did not|didn[`’\']t)|Yesterday I saw you when you were going to work, but you (?:did not|didn[`’\']t)) recognize me\\. Really\\? What was I thinking about\\?/gm'
   },
   {
     rus: 'Её волосы гуще, чем твои? Нет, мои волосы более жидкие, чем у неё, но её волосы короче моих',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Пожалуйста, одолжи мне чуть-чуть денег. Мне нужно всего несколько долларов. Они здесь принимают только наличные, а меня не осталось никаких наличных',
     eng: 'Please lend me a little money. I need just a few dollars. They only accept cash here and I don`t have any cash left',
-    regEng: '/(?:(?:(?:(?:Lend me (?:a little money, please,|some money,) please.|Please lend me (?:a little|some) money.) I need just a few dollars. They only accept|(?:Lend me (?:a little|some) money, please.|Please lend me (?:a little|some) money.) I need just a few dollars. They accept only) cash here and I do not|(?:(?:Lend me (?:a little|some) money, please.|Please lend me (?:a little|some) money.) I need just a few dollars. They only accept|(?:Lend me (?:a little|some) money, please.|Please lend me (?:a little|some) money.) I need just a few dollars. They accept only) cash here and I don[`’\']t) have any|(?:(?:Lend me (?:a little|some) money, please.|Please lend me (?:a little|some) money.) I need just a few dollars. They only accept|(?:Lend me (?:a little|some) money, please.|Please lend me (?:a little|some) money.) I need just a few dollars. They accept only) cash here and I have no) cash left/gm'
+    regEng: '/(?:(?:(?:(?:Lend me (?:a little money, please,|some money,) please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They only accept|(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They accept only) cash here and I do not|(?:(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They only accept|(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They accept only) cash here and I don[`’\']t) have any|(?:(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They only accept|(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They accept only) cash here and I have no) cash left/gm'
   },
   {
     rus: 'Поспеши! У нас не много времени осталось, а нам всё ещё нужно сделать много дел на завтра',

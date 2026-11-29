@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'У окна стоит кресло. Кресло синее',
     eng: 'There is an armchair by the window. The armchair is blue',
-    regEng: '/There(?: is|[`’\']s) an armchair by the window. The armchair is blue/gm'
+    regEng: '/There(?: is|[`’\']s) an armchair by the window\\. The armchair is blue/gm'
   },
   {
     rus: 'Мне нужно, чтобы вы показали мне эти журналы',

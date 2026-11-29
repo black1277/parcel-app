@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Позвони мне, пожалуйста. Я начинаю нервничать',
     eng: 'Call me, please. I`m getting nervous',
-    regEng: '/(?:(?:Call me, please. I(?: am|[`’\']m)|Please call me. I(?: am|[`’\']m)) starting to get|(?:Call me, please. I(?: am|[`’\']m)|Please call me. I(?: am|[`’\']m)) getting) nervous/gm'
+    regEng: '/(?:(?:Call me, please\\. I(?: am|[`’\']m)|Please call me\\. I(?: am|[`’\']m)) starting to get|(?:Call me, please\\. I(?: am|[`’\']m)|Please call me\\. I(?: am|[`’\']m)) getting) nervous/gm'
   }
 ]
 export default data

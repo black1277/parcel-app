@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Он не играет в футбол. Он играет в теннис',
     eng: 'He does not play football. He plays tennis',
-    regEng: '/He (?:does not|doesn[`’\']t) play football. He plays tennis/gm'
+    regEng: '/He (?:does not|doesn[`’\']t) play football\\. He plays tennis/gm'
   },
   {
     rus: 'Когда ты пообедал? Я пообедал час назад',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Ваш сын такой чудесный студент. Все восхищаются им',
     eng: 'Your son is such a wonderful student. Everybody admires him',
-    regEng: '/Your son is such a wonderful student. (?:Everybody|Everyone) admires him/gm'
+    regEng: '/Your son is such a wonderful student\\. (?:Everybody|Everyone) admires him/gm'
   }
 ]
 export default data

@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'В этой статье слишком мало информации. Она бесполезна',
     eng: 'There`s too little information in this article. It`s useless',
-    regEng: '/There(?: is|[`’\']s) too little information in this article. It(?: is|[`’\']s) useless/gm'
+    regEng: '/There(?: is|[`’\']s) too little information in this article\\. It(?: is|[`’\']s) useless/gm'
   },
   {
     rus: 'Эта одежда не подходит мне по размеру',

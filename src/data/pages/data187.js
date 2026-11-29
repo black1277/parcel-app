@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Мой брат работает доктором. Он женат и у него есть ребёнок',
     eng: 'My brother works as a doctor. He is married and has a child',
-    regEng: '/My brother works as a doctor. He(?: is|[`’\']s) married and(?: he)? has a (?:child|baby|kid)/gm'
+    regEng: '/My brother works as a doctor\\. He(?: is|[`’\']s) married and(?: he)? has a (?:child|baby|kid)/gm'
   },
   {
     rus: 'Твои волосы длиннее, чем у неё? Я не знаю',
@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Я взял машину вчера. Извини, что я не сказал тебе',
     eng: 'I took the car yesterday. I am sorry that I did not tell you',
-    regEng: '/I took the car yesterday. I(?: am|[`’\']m) sorry(?: that)? I (?:did not|didn[`’\']t) tell you/gm'
+    regEng: '/I took the car yesterday\\. I(?: am|[`’\']m) sorry(?: that)? I (?:did not|didn[`’\']t) tell you/gm'
   },
   {
     rus: 'У неё есть хобби? Ну, она интересуется одеждой и модой',

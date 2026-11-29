@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Я всегда счастлив поговорить с вами. Вы такой интересный человек',
     eng: 'I am always happy to talk to you. You are such an interesting person',
-    regEng: '/I(?: am|[`’\']m) always happy to (?:speak (?:with|to)|talk (?:with|to)) you. You(?: are|[`’\']re) such an interesting person/gm'
+    regEng: '/I(?: am|[`’\']m) always happy to (?:speak (?:with|to)|talk (?:with|to)) you\\. You(?: are|[`’\']re) such an interesting person/gm'
   },
   {
     rus: 'Кого этот мужчина всегда рад видеть?',

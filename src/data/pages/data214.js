@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Ты голоден? Нет, я сыт. Но я хочу пить',
     eng: 'Are you hungry? No, I`m full. But I`m thirsty',
-    regEng: '/Are you hungry\\? No, I(?: am|[`’\']m) full. But I(?: am|[`’\']m) thirsty/gm'
+    regEng: '/Are you hungry\\? No, I(?: am|[`’\']m) full\\. But I(?: am|[`’\']m) thirsty/gm'
   },
   {
     rus: 'Его тело более здоровое, чем её',

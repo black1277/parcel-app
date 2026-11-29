@@ -8,12 +8,12 @@ const data = [
   {
     rus: 'Какие вопросы у вас ко мне? У меня есть вопрос. Какого рода места полезно посетить в этой стране?',
     eng: 'What questions do you have for me? I have a question. What kind of places is it useful to visit in this country?',
-    regEng: '/What questions do you have for me\\? I have a question. What (?:(?:kind|sort) of )?places is it useful to visit in this country\\?/gm'
+    regEng: '/What questions do you have for me\\? I have a question\\. What (?:(?:kind|sort) of )?places is it useful to visit in this country\\?/gm'
   },
   {
     rus: 'Какой он? Он очень заботливый и поддерживающий. Он замечательный друг',
     eng: 'What`s he like? He`s very caring and supportive. He`s a great friend',
-    regEng: '/(?:What is he like\\? He(?: is very caring and supportive. He is|[`’\']s very caring and supportive. He[`’\']s) a great friend|What[`’\']s he like\\? He(?: is very caring and supportive. He[`’\']s|[`’\']s very caring and supportive. He is|[`’\']s very caring and supportive. He[`’\']s) a great friend)/gm'
+    regEng: '/(?:What is he like\\? He(?: is very caring and supportive\\. He is|[`’\']s very caring and supportive\\. He[`’\']s) a great friend|What[`’\']s he like\\? He(?: is very caring and supportive\\. He[`’\']s|[`’\']s very caring and supportive\\. He is|[`’\']s very caring and supportive\\. He[`’\']s) a great friend)/gm'
   },
   {
     rus: 'Каково это быть матерью? Ну, иногда напряжённо, но большую часть времени это просто удивительно!',

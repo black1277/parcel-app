@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Она станет учителем, когда закончит школу. Я думаю, что она будет замечательным учителем',
     eng: 'She`s going to become a teacher when she finishes school. I think that she`ll be a great teacher',
-    regEng: '/(?:(?:When she finishes school, she is going to become a teacher. I think(?: that)?|She is going to become a teacher when she finishes school. I think(?: that)?) she will|(?:(?:When she finishes school, she(?: is|[`’\']s) going to become a teacher.|She(?: is|[`’\']s) going to become a teacher when she finishes school.) I think that|(?:When she finishes school, she(?: is|[`’\']s) going to become a teacher.|She(?: is|[`’\']s) going to become a teacher when she finishes school.) I think) she[`’\']ll) be a great teacher/gm'
+    regEng: '/(?:(?:When she finishes school, she is going to become a teacher\\. I think(?: that)?|She is going to become a teacher when she finishes school\\. I think(?: that)?) she will|(?:(?:When she finishes school, she(?: is|[`’\']s) going to become a teacher\\.|She(?: is|[`’\']s) going to become a teacher when she finishes school\\.) I think that|(?:When she finishes school, she(?: is|[`’\']s) going to become a teacher\\.|She(?: is|[`’\']s) going to become a teacher when she finishes school\\.) I think) she[`’\']ll) be a great teacher/gm'
   },
   {
     rus: 'Сколько денег на вашем банковском счёте?',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Я купила очень вкусного сока вчера. Ты хочешь пить? Да, но я предпочитаю воду',
     eng: 'I bought some delicious juice yesterday. Are you thirsty? Yes, but I prefer water',
-    regEng: '/(?:I bought (?:(?:some )?very tasty|some delicious|delicious) juice yesterday.|Yesterday I bought (?:(?:some )?very tasty|some delicious|delicious) juice.) Are you thirsty\\? Yes, but I prefer water/gm'
+    regEng: '/(?:I bought (?:(?:some )?very tasty|some delicious|delicious) juice yesterday\\.|Yesterday I bought (?:(?:some )?very tasty|some delicious|delicious) juice\\.) Are you thirsty\\? Yes, but I prefer water/gm'
   }
 ]
 export default data

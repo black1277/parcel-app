@@ -3,17 +3,17 @@ const data = [
   {
     rus: 'Есть кое-что интересное, что я хочу рассказать тебе. Пожалуйста, послушай меня',
     eng: 'There`s something interesting that I want to tell you. Please listen to me',
-    regEng: '/(?:(?:There is no one (?:(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things. They are|(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things. They[`’\']re) too|There[`’\']s no one (?:(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things. They are|(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things. They[`’\']re) too) personal|There(?: is|[`’\']s) something interesting(?: that)? I want to tell you. Listen to me, please|There(?: is|[`’\']s) something interesting(?: that)? I want to tell you. Please listen to me)/gm'
+    regEng: '/There(?:[`’\']s| is) something interesting(?: that)? I want to tell you\\.(?: Please listen to me| Listen to me, please)/gm'
   },
   {
     rus: 'Нет ничего особенного касательно этого фильма. Он просто средний',
     eng: 'There isn`t anything special about this film. It`s just average',
-    regEng: '/There (?:is not|isn[`’\']t) anything special about this (?:movie. It(?: is|[`’\']s)|film. It(?: is|[`’\']s)) just average/gm'
+    regEng: '/There (?:is not|isn[`’\']t) anything special about this (?:movie\\. It(?: is|[`’\']s)|film\\. It(?: is|[`’\']s)) just average/gm'
   },
   {
     rus: 'Нет ничего неправильного с тем человеком. Он просто другой',
     eng: 'There`s nothing wrong with that person. He`s just different',
-    regEng: '/There(?: is|[`’\']s) nothing wrong with that person. He(?: is|[`’\']s) just different/gm'
+    regEng: '/There(?: is|[`’\']s) nothing wrong with that person\\. He(?: is|[`’\']s) just different/gm'
   },
   {
     rus: 'Есть ли что-нибудь важное, что вам нужно, чтобы я сделал? Да, мне нужно, чтобы ты сделал обед',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Папа хочет, чтобы мы пошли куда-то с ним. Что ты об этом думаешь?',
     eng: 'Dad wants us to go somewhere with him. What do you think about it?',
-    regEng: '/(?:Father|Daddy|Dad) wants us to go somewhere with him. What do you think about (?:this|that|it)\\?/gm'
+    regEng: '/(?:Father|Daddy|Dad) wants us to go somewhere with him\\. What do you think about (?:this|that|it)\\?/gm'
   },
   {
     rus: 'Папа не хочет, чтобы мы куда-то шли сегодня, потому что на улице мороз',

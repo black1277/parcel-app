@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Мой друг влюблён в ту девушку. Он без ума от неё',
     eng: 'My friend is in love with that girl. He is crazy about her',
-    regEng: '/My friend is in love with that girl. He(?: is|[`’\']s) crazy about her/gm'
+    regEng: '/My friend is in love with that girl\\. He(?: is|[`’\']s) crazy about her/gm'
   },
   {
     rus: 'Кого вы хотите, чтобы я слушал?',

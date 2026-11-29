@@ -31,7 +31,7 @@ const data = [
     regEng: '/Where will she be going tomorrow at seven o[`’\']clock in the morning\\? She(?: will|[`’\']ll) be going to work/gm'
   },
   {
-    rus: 'Что он часто делаетна ужин? Он часто делает суп',
+    rus: 'Что он часто делает на ужин? Он часто делает суп',
     eng: 'What does he often make for dinner? He often makes soup',
     regEng: '/What does he often (?:make for dinner\\? He often makes|cook for dinner\\? He often cooks) soup/gm'
   },

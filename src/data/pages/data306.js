@@ -8,12 +8,12 @@ const data = [
   {
     rus: 'Она удивительная мать. Она всегда даёт своим детям много внимания',
     eng: 'She`s an amazing mother. She always gives her children a lot of attention',
-    regEng: '/She(?: is|[`’\']s) an amazing (?:mother.|mom.|mum.) She always gives her (?:children|kids) a lot of attention/gm'
+    regEng: '/She(?: is|[`’\']s) an amazing (?:mother\\.|mom\\.|mum\\.) She always gives her (?:children|kids) a lot of attention/gm'
   },
   {
     rus: 'Как часто идёт снег в этой стране? Снег никогда не идёт, но очень часто идёт дождь. Так что хорошо всегда иметь зонтик с собой',
     eng: 'How often does it snow in this country? It never snows but it rains very often. So it`s good to always have an umbrella with you',
-    regEng: '/How often does it snow in this country\\? It never snows but it rains very often. So it(?: is|[`’\']s) good to always have an umbrella with you/gm'
+    regEng: '/How often does it snow in this country\\? It never snows but it rains very often\\. So it(?: is|[`’\']s) good to always have an umbrella with you/gm'
   },
   {
     rus: 'Он ест что-то сладкое каждый день, потому что он сладкоежка',

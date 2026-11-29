@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Дай мне какой-нибудь совет, пожалуйста. Я пытаюсь решить эту проблему',
     eng: 'Give me some advice, please. I`m trying to solve this problem',
-    regEng: '/(?:Give me some advice, please. I(?: am|[`’\']m)|Please give me some advice. I(?: am|[`’\']m)) trying to solve this problem/gm'
+    regEng: '/(?:Give me some advice, please\\. I(?: am|[`’\']m)|Please give me some advice\\. I(?: am|[`’\']m)) trying to solve this problem/gm'
   },
   {
     rus: 'Как часто идёт снег зимой?',
@@ -18,12 +18,12 @@ const data = [
   {
     rus: 'Пойдёмте домой, пожалуйста. Становится поздно',
     eng: 'Let`s go home, please. It`s getting late',
-    regEng: '/(?:Let[`’\']s go home, please. It(?: is|[`’\']s)|Please let[`’\']s go home. It(?: is|[`’\']s)) getting late/gm'
+    regEng: '/(?:Let[`’\']s go home, please\\. It(?: is|[`’\']s)|Please let[`’\']s go home\\. It(?: is|[`’\']s)) getting late/gm'
   },
   {
     rus: 'Не надевай своё пальто. На улице не холодно',
     eng: 'Don`t put on your coat. It`s not cold outside',
-    regEng: '/(?:Do not|Don[`’\']t) put on your coat. It(?: is not|[`’\']s not| isn[`’\']t) cold outside/gm'
+    regEng: '/(?:Do not|Don[`’\']t) put on your coat\\. It(?: is not|[`’\']s not| isn[`’\']t) cold outside/gm'
   },
   {
     rus: 'Смотри! Та девушка носит твоё платье',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Не бери зонт. Дождь не идёт',
     eng: 'Don`t take the umbrella. It`s not raining',
-    regEng: '/(?:Do not|Don[`’\']t) take the umbrella. It(?: is not|[`’\']s not| isn[`’\']t) raining/gm'
+    regEng: '/(?:Do not|Don[`’\']t) take the umbrella\\. It(?: is not|[`’\']s not| isn[`’\']t) raining/gm'
   }
 ]
 export default data

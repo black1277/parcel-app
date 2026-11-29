@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Нет причины торопиться. У нас осталось немного времени',
     eng: 'There`s no reason to hurry. We have some time left',
-    regEng: '/There(?: is not any|[`’\']s not any| isn[`’\']t any| is no|[`’\']s no) reason to (?:hurry.|rush.) We have (?:a little|some) time left/gm'
+    regEng: '/There(?: is not any|[`’\']s not any| isn[`’\']t any| is no|[`’\']s no) reason to (?:hurry\\.|rush\\.) We have (?:a little|some) time left/gm'
   },
   {
     rus: 'У нас не много времени осталось поговорить, потому что мне нужно идти на работу',

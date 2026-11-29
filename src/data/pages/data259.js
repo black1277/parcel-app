@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Оставайтесь внутри, пожалуйста. Идёт снег',
     eng: 'Stay inside, please. It`s snowing',
-    regEng: '/(?:Stay inside, please. It(?: is|[`’\']s)|Please stay inside. It(?: is|[`’\']s)) snowing/gm'
+    regEng: '/(?:Stay inside, please\\. It(?: is|[`’\']s)|Please stay inside\\. It(?: is|[`’\']s)) snowing/gm'
   },
   {
     rus: 'Как пахнет тот сыр? О, он пахнет ужасно',

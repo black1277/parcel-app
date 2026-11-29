@@ -11,7 +11,7 @@ const data = [
     regEng: '/(?:(?:I am|I’m) not very thirsty)/gm'
   },
   {
-    rus: 'Очень ли я хочу пить',
+    rus: 'Очень ли я хочу пить?',
     eng: 'Am I very thirsty?',
     regEng: ''
   },

@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Под кроватью есть ящик. Ящик чёрный',
     eng: 'There is a box under the bed. The box is black',
-    regEng: '/There(?: is|[`’\']s) a box under the bed. The box is black/gm'
+    regEng: '/There(?: is|[`’\']s) a box under the bed\\. The box is black/gm'
   }
 ]
 export default data

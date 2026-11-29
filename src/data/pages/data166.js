@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'У вас есть машина? Нет, нам не нужна машина. У нас есть велосипед',
     eng: 'Do you have a car? No, we do not need a car. We have a bicycle',
-    regEng: '/Do you have a car\\? No, we (?:do not|don[`’\']t) need a car. We have a bicycle/gm'
+    regEng: '/Do you have a car\\? No, we (?:do not|don[`’\']t) need a car\\. We have a bicycle/gm'
   }
 ]
 export default data

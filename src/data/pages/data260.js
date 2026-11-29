@@ -21,7 +21,7 @@ const data = [
     regEng: ''
   },
   {
-    rus: 'Что на тебе надето сегодня? Сегодня на мне надетыбрюки и футболку',
+    rus: 'Что на тебе надето сегодня? Сегодня на мне надеты брюки и футболка',
     eng: 'What are you wearing today? Today I`m wearing trousers and a T-shirt',
     regEng: '/What are you wearing today\\? (?:Today I(?: am|[`’\']m) wearing (?:trousers|pants) and a T-shirt|I(?: am|[`’\']m) wearing (?:trousers|pants) and a T-shirt today)/gm'
   }

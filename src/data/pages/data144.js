@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Она не смотрит телевизор. Она читает книги',
     eng: 'She does not watch TV. She reads books',
-    regEng: '/She (?:does not|doesn[`’\']t) watch TV. She reads books/gm'
+    regEng: '/She (?:does not|doesn[`’\']t) watch TV\\. She reads books/gm'
   }
 ]
 export default data

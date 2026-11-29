@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Не бойтесь! Всё под контролем. Если вам нужна помощь, просто попросите меня',
     eng: 'Don`t be afraid! Everything is under control. If you need help, just ask me!',
-    regEng: '/(?:(?:Do not|Don[`’\']t) be afraid! Everything(?: is|[`’\']s) under control. If you need help, just ask me!|(?:Do not|Don[`’\']t) be afraid! Everything(?: is|[`’\']s) under control. Just ask me, if you need help!)/gm'
+    regEng: '/(?:(?:Do not|Don[`’\']t) be afraid! Everything(?: is|[`’\']s) under control\\. If you need help, just ask me!|(?:Do not|Don[`’\']t) be afraid! Everything(?: is|[`’\']s) under control\\. Just ask me, if you need help!)/gm'
   }
 ]
 export default data

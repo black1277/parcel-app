@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Она нюхает соус и на её лице странное выражение. Поэтому я предполагаю, что он пахнет плохо',
     eng: 'She`s smelling the sauce and there`s a strange look on her face. So I suppose that it smells bad',
-    regEng: '/She(?: is|[`’\']s) smelling the sauce and there(?: is|[`’\']s) a strange look on her face. So I suppose(?: that)? it smells bad/gm'
+    regEng: '/She(?: is|[`’\']s) smelling the sauce and there(?: is|[`’\']s) a strange look on her face\\. So I suppose(?: that)? it smells bad/gm'
   },
   {
     rus: 'Что он обещает сделать? Он обещает помочь тебе с твоей домашней работой',

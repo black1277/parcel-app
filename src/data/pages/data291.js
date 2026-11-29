@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Какая погода сейчас? Солнечно и тепло. Давай пойдём на прогулку!',
     eng: 'What`s the weather like now? It`s sunny and warm. Let`s go for a walk!',
-    regEng: '/What(?: is|[`’\']s) the weather like now\\? It(?: is|[`’\']s) sunny and warm. Let(?: us|[`’\']s) go for a walk!/gm'
+    regEng: '/What(?: is|[`’\']s) the weather like now\\? It(?: is|[`’\']s) sunny and warm\\. Let(?: us|[`’\']s) go for a walk!/gm'
   },
   {
     rus: 'Какую музыку тебе нравится слушать? Мне нравится слушать поп музыку, рок музыку и классическую музыку',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Какого цвета твои перчатки? Они серые? Они белые. Сейчас они просто грязные',
     eng: 'What colour are your gloves? Are they grey? They`re white. Now they`re just dirty',
-    regEng: '/What (?:colou?r are your gloves\\? Are they (?:grey|gray)\\? They(?: are white. They are| are white. They[`’\']re|[`’\']re white. They are|[`’\']re white. They[`’\']re) just dirty now|colou?r are your gloves\\? Are they (?:grey|gray)\\? They(?: are|[`’\']re) white. Now they(?: are|[`’\']re) just dirty)/gm'
+    regEng: '/What (?:colou?r are your gloves\\? Are they (?:grey|gray)\\? They(?: are white\\. They are| are white\\. They[`’\']re|[`’\']re white\\. They are|[`’\']re white\\. They[`’\']re) just dirty now|colou?r are your gloves\\? Are they (?:grey|gray)\\? They(?: are|[`’\']re) white\\. Now they(?: are|[`’\']re) just dirty)/gm'
   }
 ]
 export default data

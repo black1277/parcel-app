@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Кто принёс эти документы в понедельник? Я не знаю. Спроси Мэри. Она была здесь в понедельник',
     eng: 'Who brought these documents on Monday? I don`t know. Ask Mary. She was here on Monday',
-    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know. Ask Mary. She was here on Monday|(?:do not|don[`’\']t) know. Ask Mary. On Monday She was here)/gm'
+    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know\\. Ask Mary\\. She was here on Monday|(?:do not|don[`’\']t) know\\. Ask Mary\\. On Monday She was here)/gm'
   },
   {
     rus: 'Чьи это журналы? Они моих коллег',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Здесь так холодно! Правда? Тогда я закрою окно. Минутку',
     eng: 'It`s so cold here! Really? Then I`ll close the window. Just a minute',
-    regEng: '/(?:It is so cold here! Really\\? (?:I will (?:close the window then. Just a (?:minute|moment)|then close the window. Just a (?:minute|moment))|Then I will close the window. Just a (?:minute|moment))|It[`’\']s so cold here! Really\\? (?:(?:(?:Then I(?: will|[`’\']ll)|I will then|I[`’\']ll then) close the window.|I(?: will|[`’\']ll) close the window then.) Just a minute|(?:(?:Then I(?: will|[`’\']ll)|I will then|I[`’\']ll then) close the window.|I(?: will|[`’\']ll) close the window then.) Just a moment))/gm'
+    regEng: '/(?:It is so cold here! Really\\? (?:I will (?:close the window then\\. Just a (?:minute|moment)|then close the window\\. Just a (?:minute|moment))|Then I will close the window\\. Just a (?:minute|moment))|It[`’\']s so cold here! Really\\? (?:(?:(?:Then I(?: will|[`’\']ll)|I will then|I[`’\']ll then) close the window\\.|I(?: will|[`’\']ll) close the window then\\.) Just a minute|(?:(?:Then I(?: will|[`’\']ll)|I will then|I[`’\']ll then) close the window\\.|I(?: will|[`’\']ll) close the window then\\.) Just a moment))/gm'
   },
   {
     rus: 'Сколько времени вам нужно, чтобы закончить эту задачу? Нам нужно всего чуть-чуть времени, мы почти готовы',
