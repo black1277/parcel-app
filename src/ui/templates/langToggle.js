@@ -11,7 +11,7 @@ export function langToggleTemplate() {
   </div>
   <span class="blk"><label for="eng" tabindex="0" title="переключить на английский" aria-label="переключить на английский">eng</label></span>
   <span class="blk side-margin">
-    <label for="mix" title="перемешать строки" aria-label="перемешать строки">
+    <label for="mix" tabindex="0" title="перемешать строки" aria-label="перемешать строки">
   <svg
     xmlns="http://www.w3.org/2000/svg"
     width="48"

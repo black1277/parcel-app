@@ -14,6 +14,14 @@
     <meta name="author" content="black1277" />
     <link rel="icon" href="assets/icons/favicon.ico" />
     <link rel="shortcut icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <!-- PWA: установка на устройство и работа без сети (service worker подключается в main.js) -->
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#337ab7" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="English" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro&family=Philosopher&family=Literata&family=Lora&family=Vollkorn&family=Fira+Code&display=swap"
@@ -131,6 +139,11 @@
         <label
           ><input type="checkbox" name="fade" id="fade" /> : Эффект
           исчезновения</label
+        >
+      </div>
+      <div class="option">
+        <label
+          ><input type="checkbox" name="sound" id="sound" /> : Звук</label
         >
       </div>
       <div class="option">
@@ -258,6 +271,7 @@
           </svg>
         </button>
       </div>
+      <p class="side-footer" id="entriesCount"></p>
     </aside>
     <footer class="side-button-1-wr">
       <label

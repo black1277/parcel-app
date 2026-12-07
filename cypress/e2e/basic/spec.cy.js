@@ -67,9 +67,7 @@ describe('Test search functionality', () => {
     cy.get('button.go').click();
 
     // Проверяем, что есть элементы с классом .el и атрибутом data-lang
-    cy.get('section#panel')
-      .find('article.el[data-lang]')
-      .should('exist');
+    cy.get('section#panel').find('article.el[data-lang]').should('exist');
   });
 });
 

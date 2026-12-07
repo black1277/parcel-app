@@ -16,7 +16,10 @@ const files = readdirSync(fileURLToPath(PAGES_DIR))
   .sort((a, b) => Number(PAGE_FILE.exec(a)[1]) - Number(PAGE_FILE.exec(b)[1]));
 
 const pages = await Promise.all(
-  files.map(async (name) => [name, (await import(pathToFileURL(fileURLToPath(new URL(name, PAGES_DIR))))).default]),
+  files.map(async (name) => [
+    name,
+    (await import(pathToFileURL(fileURLToPath(new URL(name, PAGES_DIR))))).default,
+  ]),
 );
 
 test('есть хотя бы одна страница с данными', () => {
@@ -45,7 +48,11 @@ test('необязательные шаблоны regEng / regRus — строк
     page.forEach((entry, i) => {
       for (const field of ['regEng', 'regRus']) {
         if (entry[field] === undefined || entry[field] === '') continue;
-        assert.match(entry[field], /^\/.+\/[a-z]*$/s, `${name}[${i}].${field}: неверный формат «${entry[field]}»`);
+        assert.match(
+          entry[field],
+          /^\/.+\/[a-z]*$/s,
+          `${name}[${i}].${field}: неверный формат «${entry[field]}»`,
+        );
       }
     });
   }

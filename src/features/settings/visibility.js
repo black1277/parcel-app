@@ -1,4 +1,5 @@
 import { STORAGE_FIELDS } from '../../config/constants.js';
+import { readSetting } from '../../services/storage.js';
 import { qsa } from '../../ui/dom.js';
 import { elements } from '../../ui/elements.js';
 
@@ -9,8 +10,8 @@ const TITLE_SELECTOR = 'h3.center, a.repo, div.spoiler';
  * Привязывает чекбокс к сохраняемой настройке.
  * @returns {boolean} начальное значение
  */
-function bindPreference({ storage, checkbox, field, defaultValue, onChange }) {
-  checkbox.checked = storage.get(field) ?? defaultValue;
+function bindPreference({ storage, checkbox, field, onChange }) {
+  checkbox.checked = readSetting(storage, field);
   checkbox.addEventListener('input', (event) => {
     onChange?.(event.target.checked);
     storage.set(field, event.target.checked);
@@ -18,49 +19,42 @@ function bindPreference({ storage, checkbox, field, defaultValue, onChange }) {
   return checkbox.checked;
 }
 
+const setDisplay = (elementsToChange, visible, shown = 'block') => {
+  elementsToChange.forEach((element) => {
+    element.style.display = visible ? shown : 'none';
+  });
+};
+
 /**
  * Опции панели настроек, управляющие видимостью блоков и эффектом смены страницы.
+ * Начальную видимость блока поиска и выбора шрифта задаёт разметка (см. ui/shell.js).
  * @param {{ get(key: string): unknown, set(key: string, value: unknown): void }} storage
  * @returns {{ isFadeEnabled(): boolean }}
  */
 export function initVisibilitySettings(storage) {
-  bindPreference({
-    storage,
-    checkbox: elements.fade,
-    field: STORAGE_FIELDS.FADE,
-    defaultValue: true,
-  });
+  bindPreference({ storage, checkbox: elements.fade, field: STORAGE_FIELDS.FADE });
 
   const titles = qsa(TITLE_SELECTOR);
   const titleShown = bindPreference({
     storage,
     checkbox: elements.showTitle,
     field: STORAGE_FIELDS.SHOW_TITLE,
-    defaultValue: true,
-    onChange: (checked) => titles.forEach((el) => (el.style.display = checked ? 'block' : 'none')),
+    onChange: (checked) => setDisplay(titles, checked),
   });
-  if (!titleShown) {
-    titles.forEach((el) => (el.style.display = 'none'));
-  }
+  if (!titleShown) setDisplay(titles, false);
 
   bindPreference({
     storage,
     checkbox: elements.showSearch,
     field: STORAGE_FIELDS.SHOW_SEARCH,
-    defaultValue: true,
-    onChange: (checked) => {
-      elements.search.parentNode.style.display = checked ? 'flex' : 'none';
-    },
+    onChange: (checked) => setDisplay([elements.search.parentNode], checked, 'flex'),
   });
 
   bindPreference({
     storage,
     checkbox: elements.showFonts,
     field: STORAGE_FIELDS.SHOW_FONTS,
-    defaultValue: true,
-    onChange: (checked) => {
-      elements.fontToggles.style.display = checked ? 'flex' : 'none';
-    },
+    onChange: (checked) => setDisplay([elements.fontToggles], checked, 'flex'),
   });
 
   return { isFadeEnabled: () => elements.fade.checked };

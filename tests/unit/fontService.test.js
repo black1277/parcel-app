@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { extractFontName, isValidGoogleFontUrl } from '../../src/services/fontService.js';
+import { extractFontName, isValidGoogleFontUrl } from '../../src/core/fonts.js';
 
 test('isValidGoogleFontUrl', () => {
   assert.ok(isValidGoogleFontUrl('https://fonts.googleapis.com/css2?family=Neucha'));
-  assert.ok(isValidGoogleFontUrl('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap'));
+  assert.ok(
+    isValidGoogleFontUrl('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap'),
+  );
   // типичные ссылки с @ и ;
   assert.ok(
     isValidGoogleFontUrl(
@@ -22,7 +24,10 @@ test('isValidGoogleFontUrl', () => {
 });
 
 test('extractFontName', () => {
-  assert.equal(extractFontName('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght'), 'Balsamiq Sans');
+  assert.equal(
+    extractFontName('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght'),
+    'Balsamiq Sans',
+  );
   assert.equal(
     extractFontName(
       'https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap',

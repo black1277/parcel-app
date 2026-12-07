@@ -1,4 +1,5 @@
 import { BUILT_IN_FONTS, STORAGE_FIELDS } from '../config/constants.js';
+import { readSetting } from '../services/storage.js';
 import { fontTogglesTemplate } from './templates/fontToggles.js';
 import { langToggleTemplate } from './templates/langToggle.js';
 import { navigationTemplate } from './templates/navigation.js';
@@ -12,7 +13,7 @@ import { searchPanelTemplate } from './templates/searchPanel.js';
  * @param {{ state: { font: string }, storage: { get(key: string): unknown } }} params
  */
 export function renderShell(container, { state, storage }) {
-  const isVisible = (field) => storage.get(field) !== false;
+  const isVisible = (field) => readSetting(storage, field) !== false;
 
   container.innerHTML =
     langToggleTemplate() +

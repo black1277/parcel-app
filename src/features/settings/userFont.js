@@ -1,81 +1,50 @@
+import { STORAGE_FIELDS, USER_FONT_CLASS } from '../../config/constants.js';
+import { SOUND_EFFECTS } from '../../config/sounds.js';
 import {
-  BUILT_IN_FONTS,
-  DEFAULT_USER_FONT,
-  STORAGE_FIELDS,
-  USER_FONT_CLASS,
-} from '../../config/constants.js';
-import {
+  addSavedFont,
   extractFontName,
   isValidGoogleFontUrl,
+  pickSelectedFontUrl,
+  sanitizeSavedFonts,
+} from '../../core/fonts.js';
+import {
   loadGoogleFont,
   registerLocalFont,
   setUserFontFamily,
 } from '../../services/fontService.js';
+import { silentSound } from '../../services/soundService.js';
 import { qsa } from '../../ui/dom.js';
 import { elements } from '../../ui/elements.js';
+import { applyPanelFont } from '../trainer/panelFont.js';
 
-/** @typedef {{ name: string, url: string }} SavedFont */
+/** @typedef {import('../../core/fonts.js').SavedFont} SavedFont */
 
-/** Включает на панели шрифт пользователя вместо одного из встроенных. */
-function applyUserFont(fontName) {
-  const { panel } = elements;
-  panel.classList.remove(...BUILT_IN_FONTS);
+/**
+ * Включает на панели шрифт пользователя вместо одного из встроенных.
+ * @param {string} fontName
+ * @param {Parameters<typeof applyPanelFont>[1]} context
+ */
+function applyUserFont(fontName, context) {
   setUserFontFamily(fontName);
-  panel.classList.add(USER_FONT_CLASS);
+  applyPanelFont(USER_FONT_CLASS, context);
 
-  // снимаются ВСЕ радиокнопки шрифтов страницы
+  // снимаются ВСЕ радиокнопки встроенных шрифтов
   qsa('input[name="fonts"]').forEach((radio) => {
     radio.checked = false;
   });
 }
 
-/**
- * Читает список сохранённых шрифтов из storage.
- * Всегда возвращает хотя бы один элемент (Roboto по умолчанию).
- * @param {{ get(key: string): unknown }} storage
- * @returns {SavedFont[]}
- */
-function readSavedFonts(storage) {
-  const raw = storage.get(STORAGE_FIELDS.USER_FONTS);
-  if (Array.isArray(raw) && raw.length > 0) {
-    const valid = raw.filter(
-      (item) =>
-        item &&
-        typeof item.name === 'string' &&
-        typeof item.url === 'string' &&
-        isValidGoogleFontUrl(item.url),
-    );
-    if (valid.length > 0) return valid;
-  }
-  return [{ ...DEFAULT_USER_FONT }];
-}
-
-/**
- * Записывает список шрифтов в storage.
- * @param {{ set(key: string, value: unknown): void }} storage
- * @param {SavedFont[]} fonts
- */
-function writeSavedFonts(storage, fonts) {
-  storage.set(STORAGE_FIELDS.USER_FONTS, fonts);
-}
-
-/**
- * Добавляет шрифт в список (без дубликатов по url). Возвращает обновлённый список.
- * @param {SavedFont[]} fonts
- * @param {SavedFont} font
- * @returns {SavedFont[]}
- */
-function upsertFont(fonts, font) {
-  const exists = fonts.some((f) => f.url === font.url);
-  if (exists) return fonts;
-  return [...fonts, font];
+/** Подключает стили Google Fonts и включает шрифт на панели. */
+function applyGoogleFont(fontUrl, fontName, context) {
+  loadGoogleFont(fontUrl);
+  applyUserFont(fontName ?? extractFontName(fontUrl), context);
 }
 
 /**
  * Заполняет <select> списком шрифтов и выделяет текущий.
  * @param {HTMLSelectElement} select
  * @param {SavedFont[]} fonts
- * @param {string} [selectedUrl]
+ * @param {string} selectedUrl
  */
 function populateSelect(select, fonts, selectedUrl) {
   select.innerHTML = '';
@@ -83,9 +52,7 @@ function populateSelect(select, fonts, selectedUrl) {
     const option = document.createElement('option');
     option.value = font.url;
     option.textContent = font.name;
-    if (selectedUrl && font.url === selectedUrl) {
-      option.selected = true;
-    }
+    option.selected = font.url === selectedUrl;
     select.appendChild(option);
   }
   // если ничего не выбрано — первый пункт
@@ -95,91 +62,58 @@ function populateSelect(select, fonts, selectedUrl) {
 }
 
 /**
- * Применяет Google Font по url: загружает стили, ставит семейство, обновляет UI.
- * @param {string} fontUrl
- * @param {string} [string} [fontName]
- */
-function applyGoogleFont(fontUrl, fontName) {
-  const name = fontName ?? extractFontName(fontUrl);
-  loadGoogleFont(fontUrl);
-  applyUserFont(name);
-  return name;
-}
-
-/**
  * Свой шрифт: по ссылке на Google Fonts или файлом с компьютера.
  * Список валидных загруженных шрифтов хранится в localStorage и доступен в выпадающем списке.
  * @param {{ get(key: string): unknown, set(key: string, value: unknown): void }} storage
+ * @param {{ font: string }} state состояние тренажёра: при смене шрифта в нём меняется font
+ * @param {{ sound?: { play(effect: string): boolean } }} [deps] звук смены шрифта
  */
-export function initUserFont(storage) {
+export function initUserFont(storage, state, { sound = silentSound } = {}) {
   const { fontUrlInput, applyFontUrl, fontUpload, savedFontsSelect } = elements;
+  const context = { state, storage };
 
-  let savedFonts = readSavedFonts(storage);
+  let savedFonts = sanitizeSavedFonts(storage.get(STORAGE_FIELDS.USER_FONTS));
 
-  // последняя ссылка в textarea (для удобства)
+  // последняя выбранная ссылка: показывается в поле ввода и выделена в выпадающем списке
   const lastUrl = storage.get(STORAGE_FIELDS.FONT_URL);
-  // миграция: старая одиночная ссылка urlFonts → в список userFonts
-  if (typeof lastUrl === 'string' && isValidGoogleFontUrl(lastUrl)) {
-    const name = extractFontName(lastUrl);
-    savedFonts = upsertFont(savedFonts, { name, url: lastUrl });
-    writeSavedFonts(storage, savedFonts);
-  }
+  const initialUrl = pickSelectedFontUrl(savedFonts, lastUrl);
 
-  fontUrlInput.value =
-    typeof lastUrl === 'string' && lastUrl
-      ? lastUrl
-      : (savedFonts[0]?.url ?? DEFAULT_USER_FONT.url);
+  fontUrlInput.value = typeof lastUrl === 'string' && lastUrl ? lastUrl : initialUrl;
+  populateSelect(savedFontsSelect, savedFonts, initialUrl);
 
-  // текущий выбранный url для select
-  const initialSelected =
-    typeof lastUrl === 'string' && savedFonts.some((f) => f.url === lastUrl)
-      ? lastUrl
-      : savedFonts[0].url;
-
-  populateSelect(savedFontsSelect, savedFonts, initialSelected);
-
-  // если в storage уже был user-шрифт (FONT === userfont) или есть сохранённый url — применяем
-  const storedFont = storage.get(STORAGE_FIELDS.FONT);
-  if (
-    storedFont === USER_FONT_CLASS ||
-    (typeof lastUrl === 'string' && isValidGoogleFontUrl(lastUrl))
-  ) {
-    const urlToApply =
-      typeof lastUrl === 'string' && isValidGoogleFontUrl(lastUrl) ? lastUrl : initialSelected;
-    applyGoogleFont(urlToApply);
-    storage.set(STORAGE_FIELDS.FONT, USER_FONT_CLASS);
+  // свой шрифт включается при запуске, только если именно он был выбран в прошлый раз;
+  // выбранный встроенный шрифт (lora, literata…) остаётся как есть
+  if (storage.get(STORAGE_FIELDS.FONT) === USER_FONT_CLASS) {
+    applyGoogleFont(initialUrl, undefined, context);
   }
 
   // выбор из выпадающего списка
   savedFontsSelect.addEventListener('change', () => {
-    const url = savedFontsSelect.value;
-    const entry = savedFonts.find((f) => f.url === url);
+    const entry = savedFonts.find((font) => font.url === savedFontsSelect.value);
     if (!entry) return;
 
     fontUrlInput.value = entry.url;
     storage.set(STORAGE_FIELDS.FONT_URL, entry.url);
-    applyGoogleFont(entry.url, entry.name);
-    storage.set(STORAGE_FIELDS.FONT, USER_FONT_CLASS);
+    applyGoogleFont(entry.url, entry.name, context);
+    sound.play(SOUND_EFFECTS.FONT);
   });
 
   // кнопка «Применить шрифт»
   applyFontUrl.addEventListener('click', () => {
     const fontUrl = fontUrlInput.value.trim();
-    if (!fontUrl || !isValidGoogleFontUrl(fontUrl)) return;
+    if (!isValidGoogleFontUrl(fontUrl)) return;
 
     const name = extractFontName(fontUrl);
-    const entry = { name, url: fontUrl };
-
-    savedFonts = upsertFont(savedFonts, entry);
-    writeSavedFonts(storage, savedFonts);
+    savedFonts = addSavedFont(savedFonts, { name, url: fontUrl });
+    storage.set(STORAGE_FIELDS.USER_FONTS, savedFonts);
     populateSelect(savedFontsSelect, savedFonts, fontUrl);
 
     storage.set(STORAGE_FIELDS.FONT_URL, fontUrl);
-    applyGoogleFont(fontUrl, name);
-    storage.set(STORAGE_FIELDS.FONT, USER_FONT_CLASS);
+    applyGoogleFont(fontUrl, name, context);
+    sound.play(SOUND_EFFECTS.FONT);
   });
 
-  // загрузка файла с компьютера (сессионно, в persistent-список не попадает)
+  // загрузка файла с компьютера (на сеанс, в сохранённый список не попадает)
   fontUpload.addEventListener('change', (event) => {
     const [file] = event.target.files;
     if (!file) return;
@@ -190,8 +124,8 @@ export function initUserFont(storage) {
     }
 
     const fontName = file.name.split('.')[0];
-    applyUserFont(fontName);
+    applyUserFont(fontName, context);
     registerLocalFont(file, fontName);
-    storage.set(STORAGE_FIELDS.FONT, USER_FONT_CLASS);
+    sound.play(SOUND_EFFECTS.FONT);
   });
 }

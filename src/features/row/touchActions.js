@@ -1,9 +1,11 @@
 import { ROW_EVENTS, TOUCH_MEDIA_QUERY } from '../../config/constants.js';
+import { SOUND_EFFECTS } from '../../config/sounds.js';
 import { resolveRowAction } from '../../core/rowAction.js';
+import { silentSound } from '../../services/soundService.js';
 import { qsa } from '../../ui/dom.js';
 import { elements } from '../../ui/elements.js';
 import { addNextWord } from './addWordHint.js';
-import { getEditor } from './answerRow.js';
+import { getEditor, isDone } from './rowEditor.js';
 
 const ACTION_CLASS = 'row-action';
 const TOUCH_PANEL_CLASS = 'touch-actions';
@@ -17,9 +19,11 @@ const ACTIONS = Object.freeze({
  * Кнопка у поля ответа для сенсорных устройств — замена Ctrl + клик:
  *  🔊 у зелёного поля озвучивает ответ, + у пустого или жёлтого — добавляет следующее слово.
  * На устройствах с мышью кнопок в разметке нет.
- * @param {{ speaker: ReturnType<typeof import('./speakAnswer.js').createAnswerSpeaker> }} deps
+ * @param {object} deps
+ * @param {ReturnType<typeof import('./speakAnswer.js').createAnswerSpeaker>} deps.speaker
+ * @param {{ play(effect: string): boolean }} [deps.sound]
  */
-export function initTouchActions({ speaker }) {
+export function initTouchActions({ speaker, sound = silentSound }) {
   const { panel } = elements;
   const touchQuery = window.matchMedia(TOUCH_MEDIA_QUERY);
 
@@ -29,7 +33,7 @@ export function initTouchActions({ speaker }) {
     const editor = getEditor(row);
     const action = touchQuery.matches
       ? resolveRowAction({
-          isDone: editor.classList.contains('done'),
+          isDone: isDone(editor),
           input: editor.innerText,
           answer: row.dataset.lang,
           canSpeak: speaker.isSupported,
@@ -45,8 +49,7 @@ export function initTouchActions({ speaker }) {
       button = document.createElement('button');
       button.type = 'button';
       button.className = ACTION_CLASS;
-      const div = row.querySelector('.editor-wrap');
-      div.append(button);
+      row.querySelector('.editor-wrap').append(button);
     }
     button.dataset.action = action;
     button.textContent = ACTIONS[action].label;
@@ -72,6 +75,7 @@ export function initTouchActions({ speaker }) {
       speaker.speak(getEditor(row));
     } else {
       addNextWord(row, { keepFocus: false });
+      sound.play(SOUND_EFFECTS.HINT);
     }
   });
 

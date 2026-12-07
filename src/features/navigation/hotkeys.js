@@ -1,16 +1,17 @@
 import { BUILT_IN_FONTS, LANGS } from '../../config/constants.js';
 import { elements } from '../../ui/elements.js';
+import { isActivationKey } from '../a11y/keyboardActivation.js';
 
 /** Подписи (label), которые можно переключать с клавиатуры пробелом или Enter. */
-const KEYBOARD_TOGGLE_TARGETS = [LANGS.ENG, LANGS.RUS, ...BUILT_IN_FONTS];
+const KEYBOARD_TOGGLE_TARGETS = [LANGS.ENG, LANGS.RUS, 'mix', ...BUILT_IN_FONTS];
 
 /**
  * Горячие клавиши:
  *  Ctrl+Alt+← / → — предыдущая / следующая страница;
  *  Ctrl+Alt+Space — случайная страница;
- *  Enter в поле поиска — поиск;
+ *  Enter в поле поиска — поиск, Escape — выход из поиска;
  *  Enter / Space на подписях переключателей — переключение.
- * @param {ReturnType<typeof import('./trainer.js').createTrainer>} trainer
+ * @param {ReturnType<typeof import('../trainer/trainer.js').createTrainer>} trainer
  */
 export function bindHotkeys(trainer) {
   // фаза перехвата: обработчик срабатывает раньше обработчиков на самих элементах
@@ -19,37 +20,14 @@ export function bindHotkeys(trainer) {
     (event) => {
       if (event.ctrlKey && event.altKey) {
         handlePageHotkey(event, trainer);
-        return;
-      }
-
-      if (event.key === 'Enter' && event.target === elements.search) {
-        trainer.search();
-        return;
-      }
-      if (event.key === 'Escape' && event.target === elements.search) {
-        elements.search.value = '';
-        trainer.exitSearch();
-        return;
-      }
-      if (event.key === ' ' || event.key === 'Enter') {
-        const target = event.target;
-        if (KEYBOARD_TOGGLE_TARGETS.includes(target.getAttribute?.('for'))) {
-          target.click();
-          event.preventDefault();
-        }
+      } else if (event.target === elements.search) {
+        handleSearchKey(event, trainer);
+      } else if (isActivationKey(event)) {
+        activateToggleLabel(event);
       }
     },
     true,
   );
-
-  // кнопки «назад/вперёд» браузера возвращают на ранее посещённые страницы
-  window.addEventListener('popstate', (event) => {
-    // стартовое состояние истории создаётся replaceState без state.page — берём из хеша
-    const page = event.state?.page ?? Number(location.hash.slice(1));
-    if (Number.isFinite(page) && page >= 1) {
-      trainer.goToPage(page, { recordHistory: false });
-    }
-  });
 }
 
 function handlePageHotkey(event, trainer) {
@@ -63,5 +41,22 @@ function handlePageHotkey(event, trainer) {
     event.stopImmediatePropagation();
     document.activeElement?.blur?.();
     trainer.goToRandomPage();
+  }
+}
+
+function handleSearchKey(event, trainer) {
+  if (event.key === 'Enter') {
+    trainer.search();
+  } else if (event.key === 'Escape') {
+    elements.search.value = '';
+    trainer.exitSearch();
+  }
+}
+
+function activateToggleLabel(event) {
+  const { target } = event;
+  if (KEYBOARD_TOGGLE_TARGETS.includes(target.getAttribute?.('for'))) {
+    target.click();
+    event.preventDefault();
   }
 }

@@ -15,16 +15,20 @@
     "start": "parcel",
     "prebuild": "npm run generate:data",
     "build": "parcel build",
+    "postbuild": "node scripts/build-service-worker.mjs",
     "test": "node --test \"tests/unit/**/*.test.js\"",
     "data": "node --test \"tests/regEng.test.js\"",
     "lint": "eslint .",
     "format": "prettier --write .",
     "cy:run": "cypress run",
-    "cy:open": "cypress open"
+    "cy:open": "cypress open",
+    "prev": "npx serve -s public"
   },
   "browserslist": "last 3 Chrome version",
   "devDependencies": {
     "@eslint/js": "^9.0.0",
+    "@parcel/packager-raw-url": "^2.16.4",
+    "@parcel/transformer-webmanifest": "^2.16.4",
     "cypress": "^15.13.0",
     "eslint": "^9.0.0",
     "globals": "^15.0.0",

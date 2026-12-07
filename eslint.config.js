@@ -8,7 +8,12 @@ export default [
   js.configs.recommended,
   {
     files: ['src/**/*.js'],
-    languageOptions: { ecmaVersion: 2022, sourceType: 'module', globals: globals.browser },
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: 'module',
+      // process.env.NODE_ENV Parcel подставляет при сборке
+      globals: { ...globals.browser, process: 'readonly' },
+    },
     rules: {
       eqeqeq: ['error', 'always'],
       'no-var': 'error',
@@ -19,6 +24,15 @@ export default [
   {
     files: ['scripts/**', 'tests/**', 'eslint.config.js', 'cypress.config.js'],
     languageOptions: { ecmaVersion: 2022, sourceType: 'module', globals: globals.node },
+  },
+  {
+    // заготовка service worker: обычный скрипт, а не модуль; SW_CONFIG подставляется при сборке
+    files: ['scripts/service-worker.template.js'],
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: 'script',
+      globals: { ...globals.serviceworker, SW_CONFIG: 'readonly' },
+    },
   },
   {
     files: ['cypress/**/*.js'],

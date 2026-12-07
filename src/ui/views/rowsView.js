@@ -1,31 +1,25 @@
+import { ROW_EVENTS } from '../../config/constants.js';
+import { splitByMatch } from '../../core/text.js';
 import { elements } from '../elements.js';
-import { splitByMatch } from '../../core/search.js';
 
 /**
  * Строка тренажёра: предложение слева и поле для ответа справа.
- * Эталонный ответ и шаблон лежат в data-атрибутах строки.
- * Скомпилированный RegExp хранится на элементе.
- * @param {import('../../core/rows.js').Row} row
+ * Правильный ответ лежит в data-lang, шаблон — в data-pattern
+ * (по нему CSS подсвечивает номер строк с несколькими вариантами ответа).
+ * @param {import('../../core/rows.js').Row & { query?: string }} row
  * @returns {HTMLElement}
  */
-export function createRow({ prompt, answer, pattern, compiledPattern, pageNumber, query }) {
+function createRow({ prompt, answer, pattern, pageNumber, query }) {
   const article = document.createElement('article');
   article.className = 'el';
   article.dataset.lang = answer;
-
   if (pattern) {
-    article.dataset.pattern = pattern; // оставляем для отладки / совместимости
+    article.dataset.pattern = pattern;
   }
 
-  // Предкомпилированный RegExp (не попадает в dataset)
-  if (compiledPattern) {
-    article._compiledPattern = compiledPattern;
-  }
-
-  const promptElement = document.createElement('span');
   const strong = document.createElement('span');
-  //console.log(strong, prompt, query);
   appendHighlighted(strong, prompt, query);
+  const promptElement = document.createElement('span');
   promptElement.append(strong);
   if (pageNumber !== undefined) {
     const pageMark = document.createElement('small');
@@ -46,22 +40,29 @@ export function createRow({ prompt, answer, pattern, compiledPattern, pageNumber
   return article;
 }
 
-/** @param {import('../../core/rows.js').Row[]} rows */
+/**
+ * Заменяет строки панели и сообщает об этом событием RENDERED: на него реагируют
+ * модули, которым нужно дополнить новые строки (например, кнопки для сенсорных экранов).
+ * @param {import('../../core/rows.js').Row[]} rows
+ * @param {string} [query] запрос поиска: совпадения в предложениях подсвечиваются
+ */
 export function renderRows(rows, query = '') {
-  elements.panel.replaceChildren(...rows.map((row) => createRow({ ...row, query })));
+  const { panel } = elements;
+  panel.replaceChildren(...rows.map((row) => createRow({ ...row, query })));
+  panel.dispatchEvent(new CustomEvent(ROW_EVENTS.RENDERED));
 }
 
 /** Вставляет текст, оборачивая совпадения с запросом в <mark>. */
 function appendHighlighted(element, text, query) {
-    for (const part of splitByMatch(text, query)) {
-        if (part.match) {
-            const mark = document.createElement('mark');
-            mark.textContent = part.text;
-            element.append(mark);
-          } else {
-            element.append(part.text);
-          }
-      }
+  for (const part of splitByMatch(text, query)) {
+    if (part.match) {
+      const mark = document.createElement('mark');
+      mark.textContent = part.text;
+      element.append(mark);
+    } else {
+      element.append(part.text);
+    }
+  }
 }
 
 /**

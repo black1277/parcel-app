@@ -1,0 +1,9 @@
+/* Строка в самом низу панели настроек: общее количество выражений */
+.side-footer {
+  margin: 1rem 0 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #bfe2ff;
+  font-size: 16px;
+  text-align: center;
+  color: #bfe2ff;
+}

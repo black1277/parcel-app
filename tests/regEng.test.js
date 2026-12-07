@@ -104,7 +104,6 @@ for (const [file, info] of Object.entries(fixture)) {
         // 4. все варианты принимаются
         const failures = variants.filter((v) => !matches(body, v));
         assert.deepEqual(failures.slice(0, 5), [], 'не принятые варианты');
-
       });
     });
   });

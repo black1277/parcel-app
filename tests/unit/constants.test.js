@@ -30,12 +30,21 @@ test('формат localStorage не менялся: под этими ключ�
       PAGE: 'page',
       FONT_URL: 'urlFonts',
       USER_FONTS: 'userFonts',
+      SOUND: 'sound',
     },
   );
 });
 
 test('константы заморожены, значения полей хранилища уникальны', () => {
-  for (const frozen of [STORAGE_FIELDS, LANGS, THEMES, THEME_BACKGROUNDS, BUILT_IN_FONTS, FONT_SIZE, SPEECH]) {
+  for (const frozen of [
+    STORAGE_FIELDS,
+    LANGS,
+    THEMES,
+    THEME_BACKGROUNDS,
+    BUILT_IN_FONTS,
+    FONT_SIZE,
+    SPEECH,
+  ]) {
     assert.ok(Object.isFrozen(frozen));
   }
   const values = Object.values(STORAGE_FIELDS);

@@ -1,118 +1,78 @@
 import { byId, qs } from './dom.js';
 
-/**
- * Единый реестр элементов страницы.
- * Геттеры вычисляются при обращении: часть элементов создаётся уже после загрузки страницы.
- */
-export const elements = {
+/** Элементы, которые ищутся по id: имя в коде → id в разметке. */
+const BY_ID = Object.freeze({
   // каркас страницы
-  get main() {
-    return byId('main');
-  },
-  get progress() {
-    return byId('progress');
-  },
-  get spoilerTitle() {
-    return byId('spoiler-title');
-  },
+  main: 'main',
+  progress: 'progress',
+  spoilerTitle: 'spoiler-title',
+  entriesCount: 'entriesCount',
 
   // тренажёр (создаётся при отрисовке каркаса)
-  get panel() {
-    return byId('panel');
-  },
-  get navigation() {
-    return byId('links');
-  },
-  get langToggles() {
-    return byId('langToggles');
-  },
-  get rus() {
-    return byId('rus');
-  },
-  get eng() {
-    return byId('eng');
-  },
-  get mix() {
-    return byId('mix');
-  },
-  get show() {
-    return byId('show');
-  },
-  get search() {
-    return byId('search');
-  },
-  get searchButton() {
-    return qs('button.go');
-  },
-  get fontToggles() {
-    return byId('fontToggles');
-  },
+  panel: 'panel',
+  navigation: 'links',
+  langToggles: 'langToggles',
+  rus: 'rus',
+  eng: 'eng',
+  mix: 'mix',
+  show: 'show',
+  search: 'search',
+  fontToggles: 'fontToggles',
 
   // панель настроек
-  get settingsLabel() {
-    return qs('.side-button-1-wr .icon-button');
-  },
-  get showTitle() {
-    return byId('showTitle');
-  },
-  get showSearch() {
-    return byId('showSearch');
-  },
-  get showLinks() {
-    return byId('showLinks');
-  },
-  get showFonts() {
-    return byId('showFonts');
-  },
-  get fade() {
-    return byId('fade');
-  },
-  get increaseFont() {
-    return byId('increaseFont');
-  },
-  get decreaseFont() {
-    return byId('decreaseFont');
-  },
-  get fontSizeValue() {
-    return byId('fsize');
-  },
-  get hue() {
-    return byId('hue');
-  },
-  get saturation() {
-    return byId('saturation');
-  },
-  get lightness() {
-    return byId('lightness');
-  },
-  get hueValue() {
-    return byId('hueVal');
-  },
-  get saturationValue() {
-    return byId('saturationVal');
-  },
-  get lightnessValue() {
-    return byId('lightnessVal');
-  },
-  get fontUrlInput() {
-    return byId('fontUrlInput');
-  },
-  get applyFontUrl() {
-    return byId('applyFontUrl');
-  },
-  get fontUpload() {
-    return byId('fontUpload');
-  },
-  get themeCheckbox() {
-    return byId('slider');
-  },
-  get themeSwitch() {
-    return byId('switch');
-  },
-  get resetButton() {
-    return qs('button[title="Delete"]');
-  },
-  get savedFontsSelect() {
-    return byId('savedFonts');
-  }, //
-};
+  showTitle: 'showTitle',
+  showSearch: 'showSearch',
+  showLinks: 'showLinks',
+  showFonts: 'showFonts',
+  fade: 'fade',
+  sound: 'sound',
+  sidePanelCheckbox: 'side-checkbox',
+  increaseFont: 'increaseFont',
+  decreaseFont: 'decreaseFont',
+  fontSizeValue: 'fsize',
+  hue: 'hue',
+  saturation: 'saturation',
+  lightness: 'lightness',
+  hueValue: 'hueVal',
+  saturationValue: 'saturationVal',
+  lightnessValue: 'lightnessVal',
+  fontUrlInput: 'fontUrlInput',
+  applyFontUrl: 'applyFontUrl',
+  fontUpload: 'fontUpload',
+  savedFontsSelect: 'savedFonts',
+  themeCheckbox: 'slider',
+  themeSwitch: 'switch',
+});
+
+/** Элементы без id: имя в коде → CSS-селектор. */
+const BY_SELECTOR = Object.freeze({
+  searchButton: 'button.go',
+  settingsLabel: '.side-button-1-wr .icon-button',
+  resetButton: 'button[title="Delete"]',
+});
+
+/**
+ * Единый реестр элементов страницы. Свойства вычисляются при обращении (геттеры):
+ * часть элементов создаётся уже после загрузки страницы.
+ * Типы не уточняются: набор свойств зависит от конкретного элемента (input, button, section…).
+ * @type {Readonly<Record<keyof typeof BY_ID | keyof typeof BY_SELECTOR, any>>}
+ */
+export const elements = Object.freeze(
+  Object.defineProperties(
+    {},
+    {
+      ...Object.fromEntries(
+        Object.entries(BY_ID).map(([name, id]) => [
+          name,
+          { get: () => byId(id), enumerable: true },
+        ]),
+      ),
+      ...Object.fromEntries(
+        Object.entries(BY_SELECTOR).map(([name, selector]) => [
+          name,
+          { get: () => qs(selector), enumerable: true },
+        ]),
+      ),
+    },
+  ),
+);

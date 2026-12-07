@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Завтра мы никуда не едем, потому что у нас слишком мало времени',
     eng: 'Tomorrow we`re going nowhere, because we have too little time',
-    regEng: '/(?:(?:(?:(?:We(?: are not|[`’\']re not| aren[`’\']t) going anywhere|We(?: are|[`’\']re) going nowhere) tomorrow,|Tomorrow we(?: are not|[`’\']re not| aren[`’\']t) going anywhere,|Tomorrow we(?: are|[`’\']re) going nowhere,) because we have|(?:(?:We(?: are not|[`’\']re not| aren[`’\']t) going anywhere|We(?: are|[`’\']re) going nowhere) tomorrow,|Tomorrow we(?: are not|[`’\']re not| aren[`’\']t) going anywhere,|Tomorrow we(?: are|[`’\']re) going nowhere,) because we[`’\']ve) got|(?:(?:We(?: are not|[`’\']re not| aren[`’\']t) going anywhere|We(?: are|[`’\']re) going nowhere) tomorrow,|Tomorrow we(?: are not|[`’\']re not| aren[`’\']t) going anywhere,|Tomorrow we(?: are|[`’\']re) going nowhere,) because we have|(?:(?:We(?: are not|[`’\']re not| aren[`’\']t) going anywhere|We(?: are|[`’\']re) going nowhere) tomorrow,|Tomorrow we(?: are not|[`’\']re not| aren[`’\']t) going anywhere,|Tomorrow we(?: are|[`’\']re) going nowhere,) because we[`’\']ve) too little time/gm'
+    regEng: '/(?:We(?:(?: are not|[`’\']re not| aren[`’\']t) going anywhere|(?: are|[`’\']re) going nowhere) tomorrow|Tomorrow we(?:(?: are not|[`’\']re not| aren[`’\']t) going anywhere|(?: are|[`’\']re) going nowhere)), because we(?: have|[`’\']ve)(?: got)? too little time/gm'
   },
   {
     rus: 'У нас нет никаких вопросов вообще. Всё ясно!',

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { isAnswerCorrect } from '../../src/core/answerChecker.js';
 import { buildRows, countEntries } from '../../src/core/rows.js';
 
 const entry = { rus: 'Привет', eng: 'Hello', regEng: '/hello|hi/gm', regRus: '' };
@@ -9,13 +10,13 @@ test('русский показывается — ответ английски�
   assert.equal(row.prompt, 'Привет');
   assert.equal(row.answer, 'Hello');
   assert.equal(row.pattern, '/hello|hi/gm');
-  assert.ok(row.compiledPattern instanceof RegExp);
   assert.equal(row.pageNumber, undefined);
 
-  // проверяем, что скомпилированный паттерн реально работает
-  assert.ok(row.compiledPattern.test('hello'));
-  assert.ok(row.compiledPattern.test('hi'));
-  assert.ok(!row.compiledPattern.test('hey'));
+  // шаблон из строки реально работает при проверке ответа
+  const check = (input) => isAnswerCorrect({ input, answer: row.answer, pattern: row.pattern });
+  assert.ok(check('hello'));
+  assert.ok(check('hi'));
+  assert.ok(!check('hey'));
 });
 
 test('английский показывается — ответ русский, пустой шаблон превращается в null', () => {
@@ -23,7 +24,6 @@ test('английский показывается — ответ русски�
   assert.equal(row.prompt, 'Hello');
   assert.equal(row.answer, 'Привет');
   assert.equal(row.pattern, null);
-  assert.equal(row.compiledPattern, null);
 });
 
 test('countEntries', () => {

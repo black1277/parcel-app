@@ -51,14 +51,18 @@ test('CSS: комментарии закрыты и не вложены, фиг�
       rest = rest.slice(close + 2);
     }
     const code = stripComments(css);
-    assert.equal(code.split('{').length, code.split('}').length, `${name}: скобки { } не сбалансированы`);
+    assert.equal(
+      code.split('{').length,
+      code.split('}').length,
+      `${name}: скобки { } не сбалансированы`,
+    );
   }
 });
 
 test('index.css подключает каждый файл стилей ровно один раз и не ссылается на отсутствующие', () => {
-  const imported = [...stripComments(read(join(STYLES_DIR, 'index.css'))).matchAll(/@import\s+'(\.[^']+)'/g)].map(
-    (m) => join(STYLES_DIR, m[1]),
-  );
+  const imported = [
+    ...stripComments(read(join(STYLES_DIR, 'index.css'))).matchAll(/@import\s+'(\.[^']+)'/g),
+  ].map((m) => join(STYLES_DIR, m[1]));
   const expected = cssFiles.filter((file) => !file.endsWith('index.css'));
 
   assert.equal(new Set(imported).size, imported.length, 'есть дубли @import');
@@ -101,7 +105,15 @@ test('элементы, на которые стили опираются по i
     .join('\n');
   const markup = html + templates;
 
-  for (const id of ['show', 'main', 'panel', 'links', 'progress', 'side-checkbox', 'applyFontUrl']) {
+  for (const id of [
+    'show',
+    'main',
+    'panel',
+    'links',
+    'progress',
+    'side-checkbox',
+    'applyFontUrl',
+  ]) {
     assert.ok(hasId(id), `в CSS нет правил для #${id}`);
     assert.match(markup, new RegExp(`id="${id}"`), `в разметке нет элемента #${id}`);
   }
@@ -133,7 +145,9 @@ test('переменная размера шрифта, которой упра�
   assert.ok(root, 'нет правила :root');
   assert.match(root.body, new RegExp(`${FONT_SIZE.CSS_VARIABLE}\\s*:\\s*\\d+`));
   // стартовое значение лежит в допустимых пределах, а в разметке показано то же число
-  const initial = Number(new RegExp(`${FONT_SIZE.CSS_VARIABLE}\\s*:\\s*(\\d+(?:\\.\\d+)?)`).exec(root.body)[1]);
+  const initial = Number(
+    new RegExp(`${FONT_SIZE.CSS_VARIABLE}\\s*:\\s*(\\d+(?:\\.\\d+)?)`).exec(root.body)[1],
+  );
   assert.ok(initial >= FONT_SIZE.MIN && initial <= FONT_SIZE.MAX);
   const html = read(fileURLToPath(new URL('../../src/index.html', import.meta.url)));
   assert.match(html, new RegExp(`id="fsize"[^>]*>${initial}<`));

@@ -12,7 +12,7 @@ const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)';
  * Панель следует за пальцем; при отпускании «улетает», новая страница «въезжает» с пружиной.
  * Без анимаций: если включён «Эффект исчезновения», prefers-reduced-motion или нет WAAPI.
  * Слушатели пассивные: прокрутка, двойной тап и ввод ответа работают как раньше.
- * @param {ReturnType<typeof import('./trainer.js').createTrainer>} trainer
+ * @param {ReturnType<typeof import('../trainer/trainer.js').createTrainer>} trainer
  * @param {object} deps
  * @param {ReturnType<typeof import('../../state/appState.js').createAppState>} deps.state
  * @param {number} deps.totalPages

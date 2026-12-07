@@ -1,6 +1,7 @@
 import { LANGS, SPEECH } from '../../config/constants.js';
 import { speechService } from '../../services/speechService.js';
 import { elements } from '../../ui/elements.js';
+import { closestEditor, isDone } from './rowEditor.js';
 
 /**
  * Озвучивание ответов на языке ответа: он противоположен языку показанных предложений.
@@ -30,8 +31,8 @@ export function initSpeakAnswer(speaker) {
   elements.panel.addEventListener('click', (event) => {
     if (!event.ctrlKey) return;
 
-    const editor = event.target.closest('span[contenteditable="true"]');
-    if (editor?.classList.contains('done')) {
+    const editor = closestEditor(event.target);
+    if (editor && isDone(editor)) {
       speaker.speak(editor);
     }
   });

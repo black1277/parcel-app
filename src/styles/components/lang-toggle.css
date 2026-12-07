@@ -42,6 +42,6 @@
   display: block;
 }
 .blk label:focus {
-  outline: auto;
-  border: 1px solid green;
+  outline: none;
+  border: 1px dotted var(--color-svg);
 }

@@ -1,4 +1,4 @@
-import { STORAGE_KEY } from '../config/constants.js';
+import { STORAGE_DEFAULTS, STORAGE_KEY } from '../config/constants.js';
 
 /**
  * Хранилище пользовательских настроек: один JSON-объект в localStorage.
@@ -28,7 +28,7 @@ export function createUserStorage(getBackend = () => globalThis.localStorage) {
       try {
         getBackend().setItem(STORAGE_KEY, JSON.stringify({ ...readAll(), [key]: value }));
       } catch {
-        console.log('Error! localStorage not complete!');
+        console.warn('Не удалось сохранить настройки: localStorage недоступен или переполнен');
       }
     },
 
@@ -43,3 +43,14 @@ export function createUserStorage(getBackend = () => globalThis.localStorage) {
 }
 
 export const userStorage = createUserStorage();
+
+/**
+ * Значение настройки: сохранённое или, если пользователь его не менял, значение по умолчанию
+ * из STORAGE_DEFAULTS. Сохранённое false и 0 значением по умолчанию не заменяются.
+ * @param {{ get(key: string): unknown }} storage
+ * @param {string} field одно из значений STORAGE_FIELDS
+ * @returns {unknown}
+ */
+export function readSetting(storage, field) {
+  return storage.get(field) ?? STORAGE_DEFAULTS[field];
+}

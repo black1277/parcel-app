@@ -1,4 +1,5 @@
 import { STORAGE_FIELDS } from '../../config/constants.js';
+import { readSetting } from '../../services/storage.js';
 import { elements } from '../../ui/elements.js';
 
 /**
@@ -8,7 +9,7 @@ import { elements } from '../../ui/elements.js';
  */
 export function initNavigationMode(storage, trainer) {
   const checkbox = elements.showLinks;
-  checkbox.checked = storage.get(STORAGE_FIELDS.COLLAPSED_NAVIGATION) ?? false;
+  checkbox.checked = readSetting(storage, STORAGE_FIELDS.COLLAPSED_NAVIGATION);
 
   checkbox.addEventListener('change', (event) => {
     storage.set(STORAGE_FIELDS.COLLAPSED_NAVIGATION, event.target.checked);

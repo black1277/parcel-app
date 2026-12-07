@@ -1,4 +1,5 @@
-import { BUILT_IN_FONTS, LANGS, STORAGE_FIELDS } from '../config/constants.js';
+import { LANGS, MODES, STORAGE_FIELDS } from '../config/constants.js';
+import { readSetting } from '../services/storage.js';
 
 /**
  * Состояние тренажёра, которое не живёт в DOM.
@@ -6,12 +7,14 @@ import { BUILT_IN_FONTS, LANGS, STORAGE_FIELDS } from '../config/constants.js';
  */
 export function createAppState(storage) {
   return {
-/** 'train' — тренажёр, 'search' — показаны результаты поиска. */
-    mode: 'train',
+    /** MODES.TRAIN — тренажёр, MODES.SEARCH — показаны результаты поиска. */
+    mode: MODES.TRAIN,
     lang: LANGS.RUS,
-    font: storage.get(STORAGE_FIELDS.FONT) ?? BUILT_IN_FONTS[0],
+    font: readSetting(storage, STORAGE_FIELDS.FONT),
     mix: false,
-    collapsedNavigation: storage.get(STORAGE_FIELDS.COLLAPSED_NAVIGATION) ?? false,
+    /** Включены ли звуковые эффекты (опция «Звук»). */
+    sound: readSetting(storage, STORAGE_FIELDS.SOUND),
+    collapsedNavigation: readSetting(storage, STORAGE_FIELDS.COLLAPSED_NAVIGATION),
     currentPage: 1,
   };
 }
