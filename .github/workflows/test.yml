@@ -1,0 +1,109 @@
+name: Tests
+
+on:
+  pull_request:
+    branches: [main]
+  # после слияния в main: нужен для бейджей статуса и покрытия в README
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# новый запуск для той же ветки отменяет предыдущий, ещё не завершённый
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false # тестам нужен только Node.js, зависимости из npm не требуются
+
+      # src/data/index.js собирается из src/data/pages; если он уже в репозитории, шаг ничего не ломает
+      - name: Generate data index
+        run: node scripts/generate-data-index.mjs
+
+      - name: Run tests with coverage
+        run: >
+          node --test
+          --experimental-test-coverage
+          --test-coverage-include='src/**'
+          --test-coverage-include='scripts/**'
+          --test-coverage-exclude='src/data/**'
+          "tests/unit/**/*.test.js"
+
+  # Обновляет бейдж покрытия: только после слияния в main, не на каждый pull request
+  coverage-badge:
+    name: Update coverage badge
+    needs: test
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # запись в ветку badges
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Generate data index
+        run: node scripts/generate-data-index.mjs
+
+      - name: Collect coverage (lcov)
+        run: >
+          node --test
+          --experimental-test-coverage
+          --test-coverage-include='src/**'
+          --test-coverage-include='scripts/**'
+          --test-coverage-exclude='src/data/**'
+          --test-reporter=lcov
+          --test-reporter-destination=lcov.info
+          "tests/unit/**/*.test.js"
+
+      - name: Build badge JSON
+        run: |
+          mkdir badge
+          node --input-type=module <<'EOF2'
+          import { readFileSync, writeFileSync } from 'node:fs';
+
+          let found = 0;
+          let hit = 0;
+          for (const line of readFileSync('lcov.info', 'utf8').split('\n')) {
+            if (line.startsWith('LF:')) found += Number(line.slice(3));
+            if (line.startsWith('LH:')) hit += Number(line.slice(3));
+          }
+          const percent = found ? Math.round((hit / found) * 1000) / 10 : 0;
+          const color =
+            percent >= 90 ? 'brightgreen' : percent >= 75 ? 'yellowgreen' : percent >= 60 ? 'yellow' : 'red';
+
+          writeFileSync(
+            'badge/coverage.json',
+            JSON.stringify({ schemaVersion: 1, label: 'coverage', message: `${percent}%`, color }),
+          );
+          console.log(`Покрытие строк: ${percent}% (${hit}/${found})`);
+          EOF2
+
+      # отдельная ветка badges с одним файлом: история main не засоряется
+      - name: Publish badge to "badges" branch
+        working-directory: badge
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q -b badges
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add coverage.json
+          git commit -q -m "Update coverage badge"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" badges

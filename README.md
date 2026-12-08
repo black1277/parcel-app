@@ -1,6 +1,18 @@
-![black1277](https://img.shields.io/badge/developer-black1277-success)
+![black1277](https://img.shields.io/badge/developer-black1277-success)<!-- свежесть проекта и ссылки -->
+[![Last commit](https://img.shields.io/github/last-commit/black1277/parcel-app)](https://github.com/black1277/parcel-app/commits/main)
+[![Tests](https://github.com/black1277/parcel-app/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/black1277/parcel-app/actions/workflows/test.yml)
+[![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fblack1277%2Fparcel-app%2Fbadges%2Fcoverage.json)](https://github.com/black1277/parcel-app/actions/workflows/test.yml)
+<!-- стек и качество кода (статические, обновлять не нужно) -->
+![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-F7DF1E?logo=javascript&logoColor=black)
+![Node](https://img.shields.io/badge/node-%E2%89%A5%2022-339933?logo=nodedotjs&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8)
+![ESLint](https://img.shields.io/badge/linted%20with-ESLint-4B32C3?logo=eslint)
+![Prettier](https://img.shields.io/badge/code%20style-Prettier-ff69b4?logo=prettier&logoColor=white)
 
-[Demo](http://parcel-app-lac.vercel.app/ 'open') на vercel.app
+
+### Посмотреть демонстрацию на [![Demo](https://img.shields.io/badge/demo-vercel-black?logo=vercel)](http://parcel-app-lac.vercel.app/)
+
+
 
 ## Изучение английского
 

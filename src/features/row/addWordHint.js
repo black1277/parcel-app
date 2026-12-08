@@ -48,7 +48,9 @@ export function initAddWordHint({ sound = silentSound } = {}) {
     const editor = closestEditor(event.target);
     if (!editor || isDone(editor)) return;
 
-    addNextWord(editor.closest('.el'), { keepFocus: true });
-    sound.play(SOUND_EFFECTS.HINT);
+    // звук подсказки — только если слово действительно добавлено
+    if (addNextWord(editor.closest('.el'), { keepFocus: true })) {
+      sound.play(SOUND_EFFECTS.HINT);
+    }
   });
 }

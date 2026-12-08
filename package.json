@@ -16,7 +16,7 @@
     "prebuild": "npm run generate:data",
     "build": "parcel build",
     "postbuild": "node scripts/build-service-worker.mjs",
-    "test": "node --test \"tests/unit/**/*.test.js\"",
+    "test": "node --test --test-reporter=spec \"tests/unit/**/*.test.js\"",
     "data": "node --test \"tests/regEng.test.js\"",
     "lint": "eslint .",
     "format": "prettier --write .",
