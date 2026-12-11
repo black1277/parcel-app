@@ -12,7 +12,7 @@ const data = [
   },
   {
     rus: 'Сколько денег на вашем банковском счёте?',
-    eng: 'How much money is there on your bank account?',
+    eng: 'How much money is there in your bank account?',
     regEng: ''
   },
   {

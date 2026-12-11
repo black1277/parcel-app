@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Дедушка будет готовить суп на обед, когда бабушка придёт домой',
     eng: 'Grandpa will be making soup for lunch when Grandma comes home',
-    regEng: '/(?:When (?:Grandmother comes, home Grandfather will be (?:cooking|making)|Grandma comes home, Grandpa will be (?:cooking|making)) soup for lunch|(?:Grandfather will be (?:cooking|making) soup for lunch when Grandmother|Grandpa will be (?:cooking|making) soup for lunch when Grandma) comes home)/gm'
+    regEng: '/(?:Grand(?:pa will be (?:making|cooking) soup for lunch when Grandma|father will be (?:making|cooking) soup for lunch when Grandmother) comes home|When Grand(?:ma comes home, Grandpa will be (?:making|cooking)|mother comes home, Grandfather will be (?:making|cooking)) soup for lunch)/gm'
   },
   {
     rus: 'Я смотрел на свою дочь, когда она танцевала',

@@ -7,7 +7,7 @@ const data = [
   {
     rus: 'Мы не поедем туда с нашими коллегами через месяц',
     eng: 'We will not go there with our colleagues in a month',
-    regEng: '/(?:We (?:will not|won’t) go there with our colleagues in a month)|(?:In a month we (?:will not|won’t) go there with our colleagues in a month)/gm'
+    regEng: '/(?:We (?:will not|won’t) go there with our colleagues in a month)|(?:In a month we (?:will not|won’t) go there with our colleagues)/gm'
   },
   {
     rus: 'Поедем ли мы туда с нашими коллегами через месяц?',

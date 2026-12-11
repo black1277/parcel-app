@@ -17,7 +17,7 @@ const data = [
   },
   {
     rus: 'Будет ли в комнате кресло?',
-    eng: 'Will there be an armchair in the room',
+    eng: 'Will there be an armchair in the room?',
     regEng: ''
   },
   {

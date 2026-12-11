@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'Джейн часто заболевает зимой. Так что ей полезно носить тёплую одежду и принимать витамин С',
     eng: 'Jane often gets sick in winter. So it`s useful for her to wear warm clothes and take vitamin C',
-    regEng: '/Jane often (?:fall ill|gets) sick in winter\\. So it(?: is|[`’\']s) useful for her to wear warm clothes and take vitamin C/gm'
+    regEng: '/Jane often (?:falls ill|gets sick) in winter\\. So it(?: is|[`’\']s) useful for her to wear warm clothes and take vitamin C/gm'
   },
   {
     rus: 'У этого студента трудности со многими предметами. Ему необходимо не пропускать никаких лекций',

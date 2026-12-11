@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Прошлой осенью она поехала в школу на велосипеде',
     eng: 'Last autumn she went to school by bicycle',
-    regEng: '/(?:Last autumn she went to school by bicycle)|(?:She went to school by bicycle last autumn)/gm'    
+    regEng: '/(?:Last autumn she went to school by bicycle)|(?:She went to school by bicycle last autumn)/gm'
   },
   {
     rus: 'Следующей осенью она поедет в школу на трамвае',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Весной вы всегда ездите в университет на поезде',
     eng: 'In spring you always go to university by train',
-    regEng: '/(?:In spring you always go to university by train)|(?:You always go to university by train In spring)/gm'
+    regEng: '/(?:In spring you always go to university by train)|(?:You always go to university by train in spring)/gm'
   },
   {
     rus: 'Прошлой весной вы пошли в университет пешком',

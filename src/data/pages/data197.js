@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'На кого я смотрю?',
     eng: 'Who am I looking at?',
-    regEng: '/(?:(?:Whom am I looling|Who am I looking) at\\?|At whom am I looking\\?)/gm'
+    regEng: '/(?:(?:Whom|Who) am I looking at\\?|At whom am I looking\\?)/gm'
   }
 ]
 export default data

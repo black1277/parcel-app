@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Вчера мой сын сдал все свои экзамены, и сегодня он празднует',
     eng: 'Yesterday my son passed all his exams and today he`s celebrating',
-    regEng: '/Yesterday my son passed all his exams (?:yesterday and today he is|and today he[`’\']s) celebrating/gm'
+    regEng: '/(?:Yesterday my son passed all his exams and today he[`’\']s|My son passed all his exams yesterday and today he is) celebrating/gm'
   },
   {
     rus: 'Что ты обычно делаешь после работы? Я обычно иду домой, чтобы поужинать со своей семьёй',

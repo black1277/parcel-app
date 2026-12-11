@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Добрый день! Замечательно поговорить с тобой опять! Как ты? Я превосходно. А у тебя как дела?',
     eng: 'Good afternoon! It`s great to talk to you again! How are you? I`m fine. And how are you doing?',
-    regEng: '/Good afternoon! (?:(?:It is great (?:to (?:speak (?:with you again! How are you doing\\? I(?: am doing|[`’\']m doing| am|[`’\']m)|to you again! How are you(?: doing)?\\? I(?: am doing|[`’\']m doing| am|[`’\']m))|talk (?:with you again! How are you doing\\? I(?: am doing|[`’\']m doing| am|[`’\']m)|to you again! How are you(?: doing)?\\? I(?: am doing|[`’\']m doing| am|[`’\']m)))|with (?:speak to you again! How are you\\? I am(?: doing)?|talk to you again! How are you\\? I(?: am doing|[`’\']m doing| am|[`’\']m)))|It[`’\']s great to (?:speak (?:with|to)|talk (?:with|to)) you again! How are you(?: doing)?\\? I(?: am doing|[`’\']m doing| am|[`’\']m)|Great to (?:speak (?:with|to)|talk (?:with|to)) you again! How are you(?: doing)?\\? I(?: am doing|[`’\']m doing| am|[`’\']m)) fine\\. And how are you doing\\?|(?:It(?: is|[`’\']s) great|Great) to (?:speak (?:with|to)|talk (?:with|to)) you again! How are you doing\\? I(?: am doing|[`’\']m doing| am|[`’\']m) fine\\. And how are you\\?)/gm'
+    regEng: '/Good afternoon! (?!It is great to speak with you again! How are you\\? I[`’\']m (?:doing )?fine\\. And how are you doing\\?)(?:It[`’\\\']s great|It is great|Great) to (?:talk|speak) (?:to|with) you again! (?:How are you(?: doing)?\\? I(?:[`’\\\']m| am)(?: doing)? fine\\. And how are you doing\\?|How are you doing\\? I(?:[`’\\\']m| am)(?: doing)? fine\\. And how are you\\?)/gm'
   },
   {
     rus: 'Он сильнее тебя, но ты умнее его',

@@ -7,8 +7,8 @@ const data = [
   },
   {
     rus: 'Он обычно объясняет нам такие сложные темы более досконально, чем его коллеги',
-    eng: 'He usually explains us such complicated topics more thoroughly than his colleagues do',
-    regEng: '/He usually explains us such (?:complicated|difficult) topics more thoroughly than his colleagues(?: do)?/gm'
+    eng: 'He usually explains such complicated topics to us more thoroughly than his colleagues do',
+    regEng: '/He usually explains such (?:complicated|difficult) topics to us more thoroughly than his colleagues(?: do)?/gm'
   },
   {
     rus: 'Я держусь крепче, чем ты. Вот почему я не упаду. Следуй моему примеру, пожалуйста',
@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'В прошлом году она сдала экзамены более успешно, чем он. В этот раз ему нужно стараться усерднее',
     eng: 'Last year she passed the exams more successfully than he did. This time he needs to try harder',
-    regEng: '/Last year she passed (?:(?:(?:the|her) exams more successfully than (?:he did\\.|him\\.|he\\.) This time he|her exams more successfully than him\\. He) needs to try harder|(?:the exams more successfully than (?:he did\\.|him\\.|he\\.)|her exams more successfully than (?:he did\\.|he\\.)) He needs to try harder this time)/gm'
+    regEng: '/Last year she passed (?:the|her) exams more successfully than (?:he(?: did)?|him)\\. (?:This time he needs to try harder|He needs to try harder this time)/gm'
   }
 ]
 export default data

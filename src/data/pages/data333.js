@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Моя дочь проходит важный экзамен во вторник. Она очень нервничает по этому поводу. Я хочу поддержать её. Поэтому я буду ждать её, пока она будет проходить экзамен',
     eng: 'My daughter is taking an important exam on Tuesday. She`s very nervous about it. I want to support her. So I`ll be waiting for her while she`s taking the exam',
-    regEng: '/My daughter(?: is|[`’\']s) taking an important exam on Tuesday\\. She(?:[`’\']s very nervous about (?:(?:it|that|this)\\. I want to support her\\. So I(?:[`’\']ll|[`’\']m going to| will)|it(?:\\. I want| (?:that|this) I want) to support her\\. So I am going to) be waiting for her while she[`’\']s| is very nervous about (?:it|that|this)\\. I want to support her\\. So I(?:(?:[`’\']ll|[`’\']m going to) be waiting for her while she[`’\']s|(?: will| am going to) be waiting for her while she is)) taking the exam/gm'
+    regEng: '/My daughter(?: is|[`’\']s) taking an important exam on Tuesday\\. She(?:[`’\']s very nervous about (?:it|that|this)\\. I want to support her\\. So I(?:[`’\']ll|[`’\']m going to| will| am going to) be waiting for her while she[`’\']s| is very nervous about (?:it|that|this)\\. I want to support her\\. So I(?:(?:[`’\']ll|[`’\']m going to) be waiting for her while she[`’\']s|(?: will| am going to) be waiting for her while she is)) taking the exam/gm'
   },
   {
     rus: 'Ты делаешь слишком много разных дел сразу же. Вот почему тебе так сложно сосредоточиться и выполнить задачу',

@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Нам важно быть более терпеливыми и заботливыми друг с другом, потому что мы семья',
     eng: 'It`s important for us to be more patient and caring with each other because we`re a family',
-    regEng: '/(?:It[`’\'] is important for us to be more patient and caring with each other because we[`’\']re a family|It is important for us to be more patient and caring with each other because we are a family|It[`’\']s important for us to be more patient and caring with each other because we(?: are|[`’\']re) a family)/gm'
+    regEng: '/It(?: is|[`’\']s) important for us to be more patient and caring with each other because we(?: are|[`’\']re) a family/gm'
   },
   {
     rus: 'В этой книге много ценной информации. Так что им полезно её прочитать',

@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Её сын не готовится к своим экзаменам. Он провалит, конечно же',
     eng: 'Her son isn`t getting ready for his exams. He`s going to fail of course',
-    regEng: '/(?:Her son(?: is not getting ready| isn[`’\']t getting ready|[`’\']s not getting ready| is not preparing| isn[`’\']t preparing|[`’\']s not preparing) for his exams\\. Of course (?:He is|he[`’\']s) going to fail|Her son(?: is not getting ready| isn[`’\']t getting ready|[`’\']s not getting ready| is not preparing| isn[`’\']t preparing|[`’\']s not preparing) for his exams\\. He(?: is|[`’\']s) going to fail of course)/gm'
+    regEng: '/Her son(?: is not getting ready| isn[`’\']t getting ready|[`’\']s not getting ready| is not preparing| isn[`’\']t preparing|[`’\']s not preparing) for his exams\\. (?:Of course (?:he is|he[`’\']s) going to fail|He(?: is|[`’\']s) going to fail of course)/gm'
   },
   {
     rus: 'Какие твои любимые предметы в школе? Мои любимые предметы – математика, физика, химия и история',

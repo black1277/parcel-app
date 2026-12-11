@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Как я выгляжу в этом платье? Ты выглядишь просто фантастически! Это платье подходит тебе по размеру, и идёт тебе также',
     eng: 'How do I look in this dress? You look just fantastic! This dress fits you and suits you as well',
-    regEng: '/How (?:am I looking in this dress\\? You(?:[`’\'] ae|[`’\']re) looking just fantastic! This dress fits you and suits you (?:as well|also|too)|do I look in this dress\\? You look just fantastic! This dress fits you and suits you (?:as well|also|too))/gm'
+    regEng: '/How (?:am I looking in this dress\\? You(?:[`’\']re) looking just fantastic! This dress fits you and suits you (?:as well|also|too)|do I look in this dress\\? You look just fantastic! This dress fits you and suits you (?:as well|also|too))/gm'
   }
 ]
 export default data

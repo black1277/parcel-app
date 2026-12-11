@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Кто принёс эти документы в понедельник? Я не знаю. Спроси Мэри. Она была здесь в понедельник',
     eng: 'Who brought these documents on Monday? I don`t know. Ask Mary. She was here on Monday',
-    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know\\. Ask Mary\\. She was here on Monday|(?:do not|don[`’\']t) know\\. Ask Mary\\. On Monday She was here)/gm'
+    regEng: '/Who brought these documents on Monday\\? I (?:do not|don[`’\']t) know\\. Ask Mary\\. (?:She was here on Monday|On Monday she was here)/gm'
   }
 ]
 export default data

@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Она уже виделась со своим братом сегодня',
     eng: 'She`s already seen her brother today',
-    regEng: '/(?:She(?: has|[`’\']s) already seen her brother today|Today She(?: has|[`’\']s) already seen her brother)/gm'
+    regEng: '/(?:She(?: has|[`’\']s) already seen her brother today|Today she(?: has|[`’\']s) already seen her brother)/gm'
   },
   {
     rus: 'Она ещё не виделась со своим братом сегодня',

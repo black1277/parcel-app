@@ -26,7 +26,7 @@ const data = [
   {
     rus: 'Вы не опоздали в понедельник',
     eng: 'You were not late on Monday',
-    regEng: '/(?:You (?:were not|weren’t) late on Monday)|(?:On Monday You (?:were not|weren’t) late)/gm'
+    regEng: '/(?:You (?:were not|weren’t) late on Monday)|(?:On Monday you (?:were not|weren’t) late)/gm'
   },
   {
     rus: 'Опоздали ли вы в понедельник?',

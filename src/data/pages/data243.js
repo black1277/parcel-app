@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Я так сожалею, что опоздал. Всё в порядке. Давайте просто начнём прямо сразу',
     eng: 'I`m so sorry that I`m late. Everything is alright. Let`s just get started right away',
-    regEng: '/I(?: am|[`’\']m) so sorry (?:that I(?: am|[`’\']m)|I am|I[`’\']m) late\\. Everything is (?:all right\\.|alright\\.|okay\\.|OK\\.) Let[`’\']s just (?:get started|start|begin) right away/gm'
+    regEng: '/I(?: am|[`’\']m) so sorry(?: that)? I(?: am|[`’\']m) late\\. Everything is (?:all right|alright|okay|OK)\\. Let[`’\']s just (?:get started|start|begin) right away/gm'
   },
   {
     rus: 'Что вы празднуете? Мы сдали все свои экзамены на прошлой неделе',
@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Она обычно много красится? Она никогда не красится',
     eng: 'Does she usually wear much make-up? She never wears any make-up',
-    regEng: '/Does she usually wear (?:(?:lots of make-up\\? She (?:does not ever wear(?: any)?|doesn[`’\']t ever wear(?: any)?|never wears(?: any)?)|much make-up\\? She (?:does not ever wear(?: any)?|doesn[`’\']t ever wear(?: any)?|never wears(?: any)?)|a lot of make-up\\? She (?:does not ever(?: any)?|doesn[`’\']t ever(?: any)?|never wears(?: any)?)) make-up|(?:a lot of|lots of|much) make-up\\? She wears no make-up ever)/gm'
+    regEng: '/Does she usually wear (?:much|a lot of|lots of) make-up\\? She (?:(?:(?:does not ever|doesn[`’\']t ever) wear|never wears)(?: any)? make-up|wears no make-up ever)/gm'
   },
   {
     rus: 'Мне нужно, чтобы ты позвонил мне прямо сейчас. У меня есть кое-какие ценные идеи, чтобы обсудить с тобой',

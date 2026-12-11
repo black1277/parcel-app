@@ -23,8 +23,7 @@ const data = [
   {
     rus: 'Пожалуйста, одолжи мне чуть-чуть денег. Мне нужно всего несколько долларов. Они здесь принимают только наличные, а меня не осталось никаких наличных',
     eng: 'Please lend me a little money. I need just a few dollars. They only accept cash here and I don`t have any cash left',
-    regEng: '/(?:(?:(?:(?:Lend me (?:a little money, please,|some money,) please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They only accept|(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They accept only) cash here and I do not|(?:(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They only accept|(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They accept only) cash here and I don[`’\']t) have any|(?:(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They only accept|(?:Lend me (?:a little|some) money, please\\.|Please lend me (?:a little|some) money\\.) I need just a few dollars\\. They accept only) cash here and I have no) cash left/gm'
-  },
+    regEng: '/(?:Please lend me (?:a little|some) money\\.|Lend me (?:a little|some) money, please\\.) I need just a few dollars\\. They (?:only accept|accept only) cash here and I (?:do(?:n[`’\']t| not) have any|have no) cash left/gm'  },
   {
     rus: 'Поспеши! У нас не много времени осталось, а нам всё ещё нужно сделать много дел на завтра',
     eng: 'Hurry up! We don`t have much time left and we still need to do a lot of things for tomorrow',
@@ -38,7 +37,7 @@ const data = [
   {
     rus: 'Как я выгляжу в этом платье? Ты выглядишь просто фантастически! Это платье подходит тебе по размеру, и идёт тебе также',
     eng: 'How do I look in this dress? You look just fantastic! This dress fits you and suits you as well',
-    regEng: '/How (?:am I looking in this dress\\? You(?:[`’\'] ae|[`’\']re) looking just fantastic! This dress fits you and suits you (?:as well|also|too)|do I look in this dress\\? You look just fantastic! This dress fits you and suits you (?:as well|also|too))/gm'
+    regEng: '/How (?:am I looking in this dress\\? You(?:[`’\']re) looking just fantastic! This dress fits you and suits you (?:as well|also|too)|do I look in this dress\\? You look just fantastic! This dress fits you and suits you (?:as well|also|too))/gm'
   }
 ]
 export default data

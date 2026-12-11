@@ -23,7 +23,6 @@ const data = [
   {
     rus: 'Есть ли кто-нибудь, с кем тебе нужно встретиться днём? Да, я встречаюсь со своей сестрой',
     eng: 'Is there anybody who you need to meet with in the afternoon? Yes, I`m meeting with my sister',
-    regEng: '/Is there anybody (?:(?:(?:(?:that|whom|who) you need to meet with|with whom? you need to meet) in the afternoon\\? Yes, I am|(?:whom? you need to meet with|with whom? you need to meet) in the afternoon\\? Yes, I[`’\']m) meeting with|whom? you need to meet in the afternoon\\? Yes, I(?: am|[`’\']m) meeting) my sister/gm'
-  }
+    regEng: '/Is there anybody (?:(?:that you need to meet with in the afternoon\\? Yes, I am|(?:whom? you need to meet with|with whom you need to meet) in the afternoon\\? Yes, I(?: a|[`’\'])m) meeting with|whom? you need to meet in the afternoon\\? Yes, I(?: a|[`’\'])m meeting) my sister/gm'  }
 ]
 export default data

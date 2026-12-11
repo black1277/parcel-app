@@ -32,8 +32,8 @@ const data = [
   },
   {
     rus: 'Что она нюхает? Она нюхает твои духи',
-    eng: 'hat is she smelling? She`s smelling your perfume',
-    regEng: '/(?:What is she smelling\\? She is|hat is she smelling\\? She[`’\']s) smelling your perfume/gm'
+    eng: 'What is she smelling? She`s smelling your perfume',
+    regEng: '/(?:What is she smelling\\? She is|What is she smelling\\? She[`’\']s) smelling your perfume/gm'
   },
   {
     rus: 'Как пахнет тот сыр? О, он пахнет ужасно',

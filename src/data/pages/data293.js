@@ -38,7 +38,6 @@ const data = [
   {
     rus: 'Хочет ли она, чтобы кто-нибудь послушал её? Да, но вы вскоре устанете от неё, потому что она слишком разговорчивая',
     eng: 'Does she want anybody to listen to her? Yes, but you`ll soon get tired of her because she`s too talkative',
-    regEng: '/Does she want anybody to listen to her\\? Yes, but (?:(?:(?:soon you(?:(?: will|[`’\']ll)|(?: are|[`’\']re) going to)|you(?:(?: will|[`’\']ll) soon|(?: are|[`’\']re) soon going to)) get tired of her|you(?:[`’\']ll|(?: are|[`’\']re) going to) get tired of her soon) because she(?: is|[`’\']s)|you will get tired of (?:soon her because she is|her soon because she[`’\']s)) too talkative/gm'
-  }
+    regEng: '/Does she want anybody to listen to her\\? Yes, but (?:soon you(?:(?: wi|[`’\'])ll|(?: a|[`’\'])re going to) get tired of her|you(?:(?: wi|[`’\'])ll soon|(?: a|[`’\'])re soon going to) get tired of her|you(?:(?: wi|[`’\'])ll|(?: a|[`’\'])re going to) get tired of her soon) because she(?: i|[`’\'])s too talkative/gm'  }
 ]
 export default data

@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Готовилась ли она к экзамену в девять часов утра вчера?',
     eng: 'Was she getting ready for an exam at nine o`clock in the morning yesterday?',
-    regEng: '/Was she getting ready for (?:(?:the|an) exam at nine o[`’\']clock in the morning yesterday\\?|(?:the|an) yesterday at nine o[`’\']clock in the morning\\?)/gm'
+    regEng: '/Was she getting ready for (?:the|an) exam (?:at nine o[`’\']clock in the morning yesterday|yesterday at nine o[`’\']clock in the morning)\\?/gm'
   },
   {
     rus: 'Что она делала в девять часов утра вчера?',

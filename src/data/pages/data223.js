@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Подождите нас! Мы идём!',
     eng: 'Wait for us! We`re coming!',
-    regEng: '/Wait for us! We(?:[`’\']re coming!| are coming)/gm'
+    regEng: '/Wait for us! We(?:[`’\']re coming!| are coming!)/gm'
   },
   {
     rus: 'Давайте поможем ей. Она пытается открыть дверь',

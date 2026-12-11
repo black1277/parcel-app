@@ -2,18 +2,18 @@
 const data = [
   {
     rus: 'Час назад мы поговорили о погоде',
-    eng: 'An hour ago we talked about weather',
-    regEng: '/(?:An hour ago we (?:talked|spoke) about weather)|(?:We (?:talked|spoke) about weather an hour ago)/gm'
+    eng: 'An hour ago we talked about the weather',
+    regEng: '/(?:An hour ago we (?:talked|spoke) about the weather)|(?:We (?:talked|spoke) about the weather an hour ago)/gm'
   },
   {
     rus: 'Час назад мы не поговорили о погоде',
-    eng: 'An hour ago we did not talk about weather',
-    regEng: '/(?:An hour ago we (?:did not|didn’t) (?:talk|speak) about weather)|(?:We (?:did not|didn’t) (?:talk|speak) about weather an hour ago)/gm'
+    eng: 'An hour ago we did not talk about the weather',
+    regEng: '/(?:An hour ago we (?:did not|didn’t) (?:talk|speak) about the weather)|(?:We (?:did not|didn’t) (?:talk|speak) about the weather an hour ago)/gm'
   },
   {
     rus: 'Поговорили ли мы о погоде час назад?',
-    eng: 'Did we talk about weather an hour ago?',
-    regEng: '/(?:Did we (?:talk|speak) about weather an hour ago\\?)/gm'
+    eng: 'Did we talk about the weather an hour ago?',
+    regEng: '/(?:Did we (?:talk|speak) about the weather an hour ago\\?)/gm'
   },
   {
     rus: 'О чём мы поговорили час назад?',

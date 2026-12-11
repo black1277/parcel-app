@@ -1,9 +1,9 @@
-// 15-16 > 15.6 > 6
+              // 15-16 > 15.6 > 6
 const data = [
   {
     rus: 'С кем он разговаривает прямо сейчас? Он разговаривает со своей девушкой',
     eng: 'Who is he talking to right now? He`s talking to his girlfriend',
-    regEng: '/(?:(?:(?:(?:(?:Whom? is he speaking with|To whom is he speaking) right now\\? He is|(?:Whom? is he speaking with|To whom is he speaking) right now\\? He[`’\']s) speaking|(?:(?:Whom? is he talking with|To whom is he talking) right now\\? He is|(?:Whom? is he talking with|To whom is he talking) right now\\? He[`’\']s) talking) with|(?:(?:To whom|Whom?) is he speaking to right now\\? He(?: is|[`’\']s) speaking|(?:(?:Whom? is he talking to|To whom is he talking) right now\\? He is|(?:Whom? is he talking to|To whom is he talking) right now\\? He[`’\']s) talking) to) his girlfriend|(?:(?:(?:(?:Whom? is he speaking with|To whom is he speaking) right now\\? He is|(?:Whom? is he speaking with|To whom is he speaking) right now\\? He[`’\']s) speaking|(?:(?:Whom? is he talking with|To whom is he talking) right now\\? He is|(?:Whom? is he talking with|To whom is he talking) right now\\? He[`’\']s) talking) with|(?:(?:To whom|Whom?) is he speaking to right now\\? He(?: is|[`’\']s) speaking|(?:(?:Whom? is he talking to|To whom is he talking) right now\\? He is|(?:Whom? is he talking to|To whom is he talking) right now\\? He[`’\']s) talking) to) his girl)/gm'
+    regEng: '/(?:(?:Who|Whom) is he (?:talking|speaking) (?:to|with)|To whom is he (?:talking|speaking)) right now\\? He(?: is|[`’\']s) (?:talking|speaking) (?:to|with) his (?:girlfriend|girl)/gm'
   },
   {
     rus: 'Его жена очень мало красится, потому что у неё удивительная естественная красота',
@@ -17,8 +17,8 @@ const data = [
   },
   {
     rus: 'Мой парень более активный, чем я, но я более терпеливая, чем он',
-    eng: 'My boyfriend is more active than I am but I`m more patient than he is',
-    regEng: '/(?:My boyfriend(?: is|[`’\']s) more active than I am but I(?: am|[`’\']m) more patient than he is|My boyfriend(?:[`’\']s more active than I me but I am|[`’\']s more active than I me but I[`’\']m| is more active than me but I am| is more active than me but I[`’\']m) more patient than him|My boyfriend(?: is|[`’\']s) more active than I but I(?: am|[`’\']m) more patient than he)/gm'
+    eng: 'My boyfriend is more active than I am, but I`m more patient than he is',
+    regEng: '/My boyfriend(?: is|[`’\']s) more active than (?:(?:I am|me), but I(?: am|[`’\']m) more patient than he is|I, but I(?: am|[`’\']m) more patient than he|me, but I(?: am|[`’\']m) more patient than him)/gm'
   },
   {
     rus: 'Кто чинит твою машину в данный момент? Мой брат этим занимается',

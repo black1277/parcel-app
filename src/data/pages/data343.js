@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'У меня только одна печенька осталась. Так что я не собираюсь делиться ей с тобой. Эй, ты почему такой эгоистичный? Давай мне эту печеньку прямо сейчас',
     eng: 'I have only one cookie left. So I`m not going to share it with you. - Hey, why are you being so selfish? Give me that cookie right now!',
-    regEng: '/I (?:have (?:(?:(?:only|just) one (?:biscuit|cookie) left\\. So I(?: am|[`’\']m) not going to share it with you\\.|only one cookie left\\. So I[`’\']m not going to share it with you\\. -) Hey, why are you being so selfish\\? Give me that|(?:only|just) one (?:biscuit|cookie) left\\. So I(?: am|[`’\']m) not going to share it with you\\. Hey, why are you being so selfish\\? Give me this|(?:(?:(?:only|just) one (?:biscuit|cookie) left\\. So I am|(?:(?:only|just) one biscuit|just one cookie) left\\. So I[`’\']m) not going to share it with you\\. Hey, why|only one cookie left\\. So I[`’\']m not going to share it with you\\. Hey,) are you being so selfish\\? Give me the)|only have one (?:biscuit|cookie) left\\. So I(?: am|[`’\']m) not going to share it with you\\. Hey, why are you being so selfish\\? Give me (?:that|this|the)) cookie right now!/gm'
+    regEng: '/I (?:have only one cookie left\\. So I[`’\']m not going to share it with you\\. - Hey, why are you being so selfish\\? Give me that|(?:have (?:only|just) one|only have one) (?:cookie|biscuit) left\\. So I(?:[`’\']m| am) not going to share it with you\\. Hey, why are you being so selfish\\? Give me (?:that|this|the)) cookie right now!/gm'
   },
   {
     rus: 'Я кого-то вижу вон там. Кто это? Кажется, как будто это моя знакомая. Давай проверим',

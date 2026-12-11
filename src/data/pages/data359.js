@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Моя цель – сбросить вес. Вот почему мне необходимо не есть никаких сладостей',
     eng: 'My goal is to lose weight. That`s why it`s necessary for me not to eat any sweets',
-    regEng: '/My goal is to lose weight\\. That(?: is why it is necessary for me not to eat any| is why it is necessary for me to not eat any| is why it[`’\']s necessary for me not to eat any| is why it[`’\']s necessary for me to not eat any|[`’\']s why it[`’\']s necessary for me not to eat any|[`’\']s why it[`’\']s necessary for me to not eat any|[`’\']s why is necessary for me not to eat any|[`’\']s why is necessary for me to not eat any| is why it is necessary for me not to eat| is why it is necessary for me to not eat| is why it[`’\']s necessary for me not to eat| is why it[`’\']s necessary for me to not eat|[`’\']s why it is necessary for me to not eat| is why it is necessary for me to eat no|[`’\']s why it[`’\']s necessary for me not to eat|[`’\']s why it[`’\']s necessary for me to not eat| is why it[`’\']s necessary for me to eat no|[`’\']s why it is necessary for me to eat no|[`’\']s why it[`’\']s necessary for me to eat no|[`’\']s why is necessary for me not to eat) sweets/gm'
+    regEng: '/My goal is to lose weight\\. That(?: i|[`’\'])s why it(?: i|[`’\'])s necessary for me (?:(?:not to|to not) eat(?: any)?|to eat no) sweets/gm'
   },
   {
     rus: 'Есть ли что-то неисправное с этим устройством? Ну, кажется, что батарея села. Тебе просто нужно его зарядить',

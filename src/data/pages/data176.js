@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Не имеется много вещей, которые ему нужно сделать',
     eng: 'There aren`t many things that he needs to do',
-    regEng: '/There (?:are not (?:a lot of|lots of|many) things(?: that)? they are afraid of|aren[`’\']t (?:a lot of|lots of|many) things(?: that)? he needs to do)/gm'
+    regEng: '/There (?:are not|aren[`’\']t) (?:a lot of|lots of|many) things(?: that)? he needs to do/gm'
   }
 ]
 export default data

@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Тебе нужно убрать квартиру на этой неделе. Это твоя обязанность. Я не собираюсь делать это за тебя',
     eng: 'You need to clean the flat this week. It`s your duty. I`m not going to do it for you',
-    regEng: '/(?:It(?:[`’\']s| is) necessary (?:for you (?:to clean the (?:apartment this week\\. It(?: is your (?:responsibility\\. I(?:[`’\']m not going to do (?:it|that|this)| am not going to do (?:it|that))|duty\\. I(?: am not going to do (?:it|that|this)|[`’\']m not going to do (?:it|this)))|[`’\']s your (?:duty|responsibility)\\. I(?:[`’\']m| am) not going to do (?:it|that|this))|flat this week\\. It(?:[`’\']s| is) your (?:duty|responsibility)\\. I(?:[`’\']m| am) not going to do (?:it|that|this))|It[`’\']s necessary for you to clean the apartment this week\\. It is your duty\\. I[`’\']m not going to do that)|to clean the apartment this week\\. It is your responsibility\\. I am not going to do this)|You need to clean the (?:apartment|flat) this week\\. It(?:[`’\']s| is) your (?:duty|responsibility)\\. I(?:[`’\']m| am) not going to do (?:it|that|this)) for you/gm'
+    regEng: '/(?:You need|It(?: i|[`’\'])s necessary for you) to clean the (?:apartment|flat) this week\\. It(?: i|[`’\'])s your (?:duty|responsibility)\\. I(?: a|[`’\'])m not going to do (?:it|th(?:at|is)) for you/gm'
   },
   {
     rus: 'Я встречаюсь со своим старым другом днём. Мы последний раз видели друг друга три года назад. Мы будем говорить часами',

@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Я буду принимать душ, когда они придут',
     eng: 'I`ll be having a shower when they come',
-    regEng: '/(?:When they (?:came, I will|come, I[`’\']ll) be having a shower|I will be having a shower when they came|I[`’\']ll be having a shower when they come)/gm'
+    regEng: '/(?:When they (?:come, I will|come, I[`’\']ll) be having a shower|I will be having a shower when they come|I[`’\']ll be having a shower when they come)/gm'
   },
   {
     rus: 'Он спал, когда она позвонила',

@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Её сын не готовится к своим экзаменам. Он провалит, конечно же',
     eng: 'Her son isn`t getting ready for his exams. He`s going to fail of course',
-    regEng: '/Her son(?: (?:isn[`’\']t|is not)|[`’\']s not) (?:getting ready|preparing) for his exams\\. (?:Of course (?:he[`’\']s|He is) going to fail|He(?:[`’\']s| is) going to fail of course)/gm'
+    regEng: '/Her son(?: (?:isn[`’\']t|is not)|[`’\']s not) (?:getting ready|preparing) for his exams\\. (?:Of course (?:he[`’\']s|he is) going to fail|He(?:[`’\']s| is) going to fail of course)/gm'
   }
 ]
 export default data

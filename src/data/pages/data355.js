@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Кто-то звонит тебе. Проверь свой телефон. Хмм, кто это? У меня нет этого номера в контактах',
     eng: 'Somebody`s calling you. Check your phone. Hmm, who is that? I don`t have this number in my contacts',
-    regEng: '/(?:(?:Somebody is calling you\\. Check your (?:(?:telephone\\.|phone\\.) Hmm, who(?: is that| is this|[`’\']s that|[`’\']s this| is it)\\? I do not|(?:telephone\\.|phone\\.) Hmm, who[`’\']s (?:that|this)\\? I don[`’\']t)|Someone is calling you\\. Check your (?:(?:telephone\\.|phone\\.) Hmm, who(?: is that| is this|[`’\']s that|[`’\']s this| is it)\\? I do not|(?:telephone\\.|phone\\.) Hmm, who[`’\']s (?:that|this)\\? I don[`’\']t)|Somebody[`’\']s calling you\\. Check your (?:(?:telephone\\. Hmm, who(?: is that\\?| is this\\?|[`’\']s that\\?|[`’\']s this\\?| is it\\?)|phone\\. Hmm, who is (?:that|this|it)\\?) I don[`’\']t|(?:telephone\\.|phone\\.) Hmm, who[`’\']s (?:that|this)\\? I do not)|Someone[`’\']s calling you\\. Check your (?:(?:telephone\\.|phone\\.) Hmm, who(?: is that| is this|[`’\']s that|[`’\']s this| is it)\\? I don[`’\']t|(?:telephone\\.|phone\\.) Hmm, who[`’\']s (?:that|this)\\? I do not)) have this number|(?:Somebody|Someone) is calling you\\. Check your (?:telephone\\.|phone\\.) Hmm, who is (?:that|this|it)\\? I don[`’\']t have this mumber) in my contacts/gm'
+    regEng: '/(?:Somebody|Someone) is calling you\\. Check your (?:phone|telephone)\\. Hmm, (?:who is (?:that|this|it)|who[`’\']s (?:that|this))\\? I (?:do not|don[`’\']t) have this number in my contacts|(?:Somebody|Someone)[`’\']s calling you\\. Check your (?:phone|telephone)\\. Hmm, who[`’\']s (?:that|this)\\? I do not have this number in my contacts|Somebody[`’\']s calling you\\. Check your phone\\. Hmm, who is (?:that|this|it)\\? I don[`’\']t have this number in my contacts|(?:Somebody[`’\']s calling you\\. Check your telephone|Someone[`’\']s calling you\\. Check your (?:phone|telephone))\\. Hmm, (?:who is (?:that|this|it)|who[`’\']s (?:that|this))\\? I don[`’\']t have this number in my contacts/gm'
   },
   {
     rus: 'Я думаю, что я тоньше, чем он, но толще, чем она',
@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Не забудь взять свои солнечные очки с собой. Солнце слишком яркое сегодня',
     eng: 'Don`t forget to take your sunglasses with you. The sun is too bright today',
-    regEng: '/(?:(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. The sun(?: is|[`’\']s) too bright today|(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. Today The sun(?: is|[`’\']s) too bright)/gm'
+    regEng: '/(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. (?:The sun(?: is|[`’\']s) too bright today|Today the sun(?: is|[`’\']s) too bright)/gm'
   },
   {
     rus: 'Когда прибывает самолёт? Я не знаю. Я проверю расписание. Минутку',

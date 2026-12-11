@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Мне не нужно ничего покупать поесть, потому что у меня много еды с собой',
     eng: 'I don`t need to buy anything to eat because I have a lot of food with me',
-    regEng: '/I (?:don[`’\']t need to buy anything to eat because I(?: have a lot| have lots|[`’\']ve a lot|[`’\']ve lots) of|do not need to buy anything to eat because I(?: have a lot| have lots|[`’\']ve a lot|[`’\']ve lots)|need to buy nothing to eat because I(?: have a lot| have lots|[`’\']ve a lot|[`’\']ve lots) of) food with me/gm'
+    regEng: '/I (?:do(?:n[`’\']t| not) need to buy anything|need to buy nothing) to eat because I(?: ha|[`’\'])ve(?: a lot| lots) of food with me/gm'
   },
   {
     rus: 'Мы будем готовиться пойти в школу, пока бабушка будет делать бутерброды для нас',

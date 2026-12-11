@@ -23,8 +23,7 @@ const data = [
   {
     rus: 'Ей полезно поговорить с кем-то из той компании, потому что у них есть ценная информация, чтобы поделиться',
     eng: 'It`s useful for her to talk to somebody from that company because they have some valuable information to share',
-    regEng: '/(?:It[`’\']s useful for her to (?:speak (?:(?:to someone ebody|(?:with|to) somebody|with someone) from that company because they have some|(?:to|with) (?:somebody|someone) from that company because they have)|talk (?:to|with) (?:somebody|someone) from that company because they have(?: some)?) valuable information to share|It is useful for her to (?:speak|talk) (?:to|with) (?:somebody|someone) from that company because they have(?: some)? valuable information to share)/gm'
-  },
+    regEng: '/It(?: i|[`’\'])s useful for her to (?:speak|talk) (?:to|with) some(?:body|one) from that company because they have(?: some)? valuable information to share/gm'  },
   {
     rus: 'Ей не полезно ни с кем разговаривать сегодня вечером, потому что она будет слишком уставшей после работы',
     eng: 'It`s not useful for her to talk to anybody tonight because she`ll be too tired after work',

@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Не беспокойтесь! Я уже делаю обед',
     eng: 'Don`t worry! I`m already making lunch',
-    regEng: '/(?:Don not (?:be worried|worry)! I am|Don[`’\']t (?:be worried|worry)! I(?: am|[`’\']m)|Do not (?:be worried|worry)! I[`’\']m) already making lunch/gm'
+    regEng: '/(?:Do not (?:be worried|worry)! I am|Don[`’\']t (?:be worried|worry)! I(?: am|[`’\']m)|Do not (?:be worried|worry)! I[`’\']m) already making lunch/gm'
   }
 ]
 export default data

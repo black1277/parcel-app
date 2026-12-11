@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Нет никого, с кем я хочу говорить об этих вещах. Они слишком личные',
     eng: 'There`s nobody who I want to talk to about these things. They`re too personal',
-    regEng: '/(?:There(?: is(?: not|n[`’\']t)|[`’\']s not) anybody(?!(?: that | to whom I want talk to| whom I want to talk to ))|There(?: is|[`’\']s) nobody)(?: (?:(?:who|whom|that) I want to (?:speak|talk) (?:to|with)|(?:with|to) whom I want to speak|with whom I want to talk)| to whom I want talk to) about these things\\. They(?: are|[`’\']re) too personal/gm'
+    regEng: '/(?!(?:There[`’\']s nobody to whom I want to talk about these things\\. They[`’\']re))(?:(?:There(?: is(?: not|n[`’\']t)|[`’\']s not) anybody(?!(?: that | to whom I want to talk | whom I want to talk to ))|There(?: is|[`’\']s) nobody)(?: (?:(?:who|whom|that) I want to (?:speak|talk) (?:to|with)|(?:with|to) whom I want to speak|with whom I want to talk)| to whom I want to talk) about these things\\. They(?: are|[`’\']re) too personal)/gm'
   }
 ]
 export default data

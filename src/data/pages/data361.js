@@ -12,8 +12,8 @@ const data = [
   },
   {
     rus: 'В моём кошельке осталось мало наличных, но на моём банковском счёте много денег',
-    eng: 'There`s little cash left in my wallet but there`s a lot of money on my bank account',
-    regEng: '/(?:There is little cash left in my wallet but there is (?:a lot|lots) of money on my bank account|There[`’\']s little cash left in my wallet but there(?: is a lot|[`’\']s a lot| is lots|[`’\']s lots) of money on my bank account)/gm'
+    eng: 'There`s little cash left in my wallet but there`s a lot of money in my bank account',
+    regEng: '/(?:There[`’\']s little cash left in my wallet but (?:there is|there[`’\']s)|There is little cash left in my wallet but there is) (?:a lot|lots) of money in my bank account/gm'
   },
   {
     rus: 'Они в очень сложных отношениях. Для них почти невозможно понять друг друга',
@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Джейн часто заболевает зимой. Так что ей полезно носить тёплую одежду и принимать витамин С',
     eng: 'Jane often gets sick in winter. So it`s useful for her to wear warm clothes and take vitamin C',
-    regEng: '/Jane often (?:fall ill|gets) sick in winter\\. So it(?: is|[`’\']s) useful for her to wear warm clothes and(?: to)? take vitamin C/gm'
+    regEng: '/Jane often (?:gets sick|falls ill) in winter\\. So it(?: is|[`’\']s) useful for her to wear warm clothes and(?: to)? take vitamin C/gm'
   }
 ]
 export default data

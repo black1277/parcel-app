@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Добрый день! Замечательно поговорить с тобой опять! Как ты? Я превосходно. А у тебя как дела?',
     eng: 'Good afternoon! It`s great to talk to you again! How are you? I`m fine. And how are you doing?',
-    regEng: '/Good afternoon! (?:(?:It(?: is great (?:to (?:speak|talk) (?:to you again! How are you(?: doing\\?|\\?)|with you again! How are you doing\\?) I(?:[`’\']m| am)|with (?:talk to you again! How are you\\? I(?:[`’\']m| am)|speak to you again! How are you\\? I am))|[`’\']s great to (?:speak|talk) (?:to|with) you again! How are you(?: doing\\?|\\?) I(?:[`’\']m| am))|Great to (?:speak|talk) (?:to|with) you again! How are you(?: doing\\?|\\?) I(?:[`’\']m| am))(?: doing)? fine\\. And how are you doing\\?|(?:It(?: is|[`’\']s) great|Great) to (?:speak|talk) (?:to|with) you again! How are you doing\\? I(?:[`’\']m| am)(?: doing)? fine\\. And how are you\\?)/gm'
+    regEng: '/Good afternoon! (?:It(?: is|[`’\']s) great|Great) to (?:talk|speak) (?:to|with) you again! (?:How are you\\? I(?:[`’\']m| am)(?: doing)? fine\\. And how are you doing\\?|How are you doing\\? I(?:[`’\']m| am)(?: doing)? fine\\. And how are you(?: doing)?\\?)/gm'
   },
   {
     rus: 'Невозможно выучить английский, если не повторяешь предложения вслух много раз',

@@ -18,12 +18,12 @@ const data = [
   {
     rus: 'Вы не опоздали в понедельник',
     eng: 'You were not late on Monday',
-    regEng: '/(?:You (?:were not|weren’t) late on Monday)|(?:On Monday You (?:were not|weren’t) late)/gm'
+    regEng: '/(?:You (?:were not|weren’t) late on Monday)|(?:On Monday you (?:were not|weren’t) late)/gm'
   },
   {
     rus: 'Я хочу, чтобы мы пошли в это место вместе в четверг',
     eng: 'I want us to go to this place together on Thursday',
-    regEng: '/(?:I want us to go to this place together on Thursday)|(?:On Thursday I want is to go to this place together)/gm'
+    regEng: '/(?:I want us to go to this place together on Thursday)|(?:On Thursday I want us to go to this place together)/gm'
   }
 ]
 export default data

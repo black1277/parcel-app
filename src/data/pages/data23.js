@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Мы играли в теннис в прошлую среду',
     eng: 'We played tennis last Wednesday',
-    regEng: '/(?:We played tennis last Wednesday)|(?:Last Wednesday We played tennis)/gm'
+    regEng: '/(?:We played tennis last Wednesday)|(?:Last Wednesday we played tennis)/gm'
   },
   {
     rus: 'Мы поиграем в теннис в следующую среду',

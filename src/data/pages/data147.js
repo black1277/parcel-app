@@ -28,7 +28,7 @@ const data = [
   {
     rus: 'В холодильнике не будет никакой еды',
     eng: 'There will be no food in the fridge',
-    regEng: '/(?:There will be no food in the (?:refrigerator|fridge)|There[`’\']ll be no food the (?:refrigerator|fridge))/gm'
+    regEng: '/(?:There will be no food in the (?:refrigerator|fridge)|There[`’\']ll be no food in the (?:refrigerator|fridge))/gm'
   },
   {
     rus: 'В холодильнике не будет никакой еды',

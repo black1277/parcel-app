@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Моя цель – сбросить вес. Вот почему мне необходимо не есть никаких сладостей',
     eng: 'My goal is to lose weight. That`s why it`s necessary for me not to eat any sweets',
-    regEng: '/My goal is to lose weight\\. That(?:[`’\']s why (?:it(?:[`’\']s necessary for me (?:to (?:not eat(?: any)?|eat no)|not to eat(?: any)?)| is necessary for me to (?:not eat|eat no))|is necessary for me (?:not to eat(?: any)?|to not eat any))| is why it(?:[`’\']s| is) necessary for me (?:to (?:not eat(?: any)?|eat no)|not to eat(?: any)?)) sweets/gm'
+    regEng: '/My goal is to lose weight\\. That(?: i|[`’\'])s why it(?: i|[`’\'])s necessary for me (?:(?:not to|to not) eat(?: any)?|to eat no) sweets/gm'
   },
   {
     rus: 'Джейн очень больна. Поэтому ей лучше не идти никуда сегодня',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Кто-то звонит тебе. Проверь свой телефон. Хмм, кто это? У меня нет этого номера в контактах',
     eng: 'Somebody`s calling you. Check your phone. Hmm, who is that? I don`t have this number in my contacts',
-    regEng: '/(?:(?:Somebody is calling you\\. Check your (?:phone|telephone)\\. Hmm, who(?:[`’\']s (?:that|this)\\? I (?:don[`’\']t|do not)| is (?:it|that|this)\\? I do not)|Someone is calling you\\. Check your (?:phone|telephone)\\. Hmm, who(?:[`’\']s (?:that|this)\\? I (?:don[`’\']t|do not)| is (?:it|that|this)\\? I do not)|Somebody[`’\']s calling you\\. Check your (?:(?:telephone\\. Hmm, who(?: is (?:it|that|this)|[`’\']s (?:that|this))|phone\\. Hmm, who is (?:it|that|this))\\? I don[`’\']t|(?:phone|telephone)\\. Hmm, who[`’\']s (?:that|this)\\? I do not)|Someone[`’\']s calling you\\. Check your (?:phone|telephone)\\. Hmm, who(?:[`’\']s (?:that|this)\\? I (?:don[`’\']t|do not)| is (?:it|that|this)\\? I don[`’\']t)) have this number|(?:Somebody|Someone) is calling you\\. Check your (?:phone|telephone)\\. Hmm, who is (?:it|that|this)\\? I don[`’\']t have this mumber) in my contacts/gm'
+    regEng: '/(?:(?:Somebody|Someone) is calling you\\. Check your (?:phone|telephone)\\. Hmm, who(?:[`’\']s (?:that|this)\\? I (?:don[`’\']t|do not)| is (?:it|that|this)\\? I (?:don[`’\']t|do not))|Somebody[`’\']s calling you\\. Check your (?:(?:telephone\\. Hmm, who(?: is (?:it|that|this)|[`’\']s (?:that|this))|phone\\. Hmm, who is (?:it|that|this))\\? I don[`’\']t|(?:phone|telephone)\\. Hmm, who[`’\']s (?:that|this)\\? I do not)|Someone[`’\']s calling you\\. Check your (?:phone|telephone)\\. Hmm, who(?:[`’\']s (?:that|this)\\? I (?:don[`’\']t|do not)| is (?:it|that|this)\\? I don[`’\']t)) have this number in my contacts/gm'
   },
   {
     rus: 'Где Мэри? Я не знаю. Она пошла куда-то несколько минут назад',

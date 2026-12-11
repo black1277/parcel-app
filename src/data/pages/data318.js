@@ -7,8 +7,8 @@ const data = [
   },
   {
     rus: 'Мой парень более активный, чем я, но я более терпеливая, чем он',
-    eng: 'My boyfriend is more active than I am but I`m more patient than he is',
-    regEng: '/(?:My boyfriend(?: is|[`’\']s) more active than I am but I(?: am|[`’\']m) more patient than he is|My boyfriend(?:[`’\']s more active than I me but I am|[`’\']s more active than I me but I[`’\']m| is more active than me but I am| is more active than me but I[`’\']m) more patient than him|My boyfriend(?: is|[`’\']s) more active than I but I(?: am|[`’\']m) more patient than he)/gm'
+    eng: 'My boyfriend is more active than I am, but I`m more patient than he is',
+    regEng: '/My boyfriend(?: is|[`’\']s) more active than (?:(?:I am|me), but I(?: am|[`’\']m) more patient than he is|I, but I(?: am|[`’\']m) more patient than he|me, but I(?: am|[`’\']m) more patient than him)/gm'
   },
   {
     rus: 'Эй! Ты идёшь? Мы ждём тебя. Завтрак готов и мы очень голодные',

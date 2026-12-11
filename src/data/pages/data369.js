@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Я знаю, что твоя сестра встречается с парнем из университета. Кажется, как будто он очень приятный человек',
     eng: 'I know that your sister is seeing a guy from university. It seems like he`s a very nice person',
-    regEng: '/I know (?:that your|your) sister is seeing a guy from university\\. It seems like he(?:[`’\']s a very (?:good|nice) person| is a very nice (?:good|person))/gm'
+    regEng: '/I know (?:that )?your sister is seeing a guy from university\\. It seems like he(?:[`’\']s| is) a very (?:nice|good) person/gm'
   },
   {
     rus: 'Она весит девяносто килограмм, но она совсем не выглядит толстой. Это просто потому, что у неё кости тяжёлые',

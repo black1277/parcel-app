@@ -47,8 +47,8 @@ const data = [
   },
   {
     rus: 'Единственный способ научиться чему-то – это делать это. Невозможно научиться чему-либо, если ты просто читаешь или слушаешь об этом',
-    eng: 'The only way to learn something is to do it. It`s impossible to learn anything if you just read or listen about it',
-    regEng: '/The only way to learn something is to do it\\. It(?: is not possible|[`’\']s not possible| is impossible|[`’\']s impossible) to learn anything if you just read or listen about it/gm'
+    eng: 'The only way to learn something is to do it. It’s impossible to learn anything if you just read about it or listen to it',
+    regEng: '/The only way to learn something is to do it\\. It(?: is|[`’\']s) (?:impossible|not possible) to learn anything if you just read about it or listen to it/gm'
   }
 ]
 export default data

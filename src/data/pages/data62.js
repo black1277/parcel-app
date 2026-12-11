@@ -15,7 +15,7 @@ const data = [
   {
     rus: 'Я хочу, чтобы мы пошли в это место вместе в четверг',
     eng: 'I want us to go to this place together on Thursday',
-    regEng: '/(?:I want us to go to this place together on Thursday)|(?:On Thursday I want is to go to this place together)/gm'
+    regEng: '/(?:I want us to go to this place together on Thursday)|(?:On Thursday I want us to go to this place together)/gm'
   },
   {
     rus: 'У этого мужчины такой огромный нос',

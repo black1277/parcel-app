@@ -3,17 +3,17 @@ const data = [
   {
     rus: 'Я буду учиться, пока ты будешь спать. Мне много слов учить для теста завтра',
     eng: 'I`ll be studying while you`re sleeping. I have a lot of words to learn for the test tomorrow',
-    regEng: '/(?:(?:(?:(?:While you(?: are sleeping, I will|[`’\']re sleeping, I[`’\']ll) be studying, because|I will be studying while you(?: are sleeping, because|[`’\']re sleeping\\.)|I[`’\']ll be studying while you[`’\']re sleeping, because) I have lots|(?:While you(?: are sleeping, I will|[`’\']re sleeping, I[`’\']ll) be studying\\.|I(?: will be studying while you are|[`’\']ll be studying while you[`’\']re) sleeping\\.) I have a lot) of|(?:While you(?: are sleeping, I will|[`’\']re sleeping, I[`’\']ll) be studying,|I(?: will be studying while you are|[`’\']ll be studying while you[`’\']re) sleeping,) because I have many) words to learn for the|(?:(?:(?:While you(?:[`’\']re sleeping, I will| are sleeping, I[`’\']ll) be studying, because|I(?: will be studying while you[`’\']re|[`’\']ll be studying while you) sleeping\\.) I have a lot|(?:While you(?:[`’\']re sleeping, I will| sleeping, I[`’\']ll) be studying,|I(?: will be studying while you[`’\']re|[`’\']ll be studying while you are) sleeping,) because I have lots) of|(?:While you(?:[`’\']re sleeping, I will| are sleeping, I[`’\']ll) be studying,|I(?: will be studying while you[`’\']re|[`’\']ll be studying while you are) sleeping,) because I have many) words to learn for a) test tomorrow/gm'
+    regEng: '/(?:(?:(?:I(?:[`’\']ll be studying while you[`’\']re| will be studying while you are) sleeping|While you(?:[`’\']re sleeping, I[`’\']ll| are sleeping, I will) be studying)(?:\\. I have a lot of|, because I have lots of)|(?:I(?:[`’\']ll be studying while you[`’\']re| will be studying while you are) sleeping|While you[`’\']re sleeping, I[`’\']ll be studying|While you are sleeping, I will be studying), because I have many|I will be studying while you[`’\']re sleeping\\. I have lots of) words to learn for the|(?:(?:I(?:[`’\']ll be studying while you are| will be studying while you[`’\']re) sleeping)(?:\\. I have a lot of|, because I have (?:lots of|many))|While you(?: are sleeping, I[`’\']ll|[`’\']re sleeping, I will) be studying, because I have (?:a lot of|lots of|many)|While you are sleeping, I will be studying, because I have many) words to learn for a) test tomorrow/gm'
   },
   {
     rus: 'Кто принёс эти документы в понедельник? Я не знаю. Спроси Мэри. Она была здесь в понедельник',
     eng: 'Who brought these documents on Monday? I don`t know. Ask Mary. She was here on Monday',
-    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know\\. Ask Mary\\. She was here on Monday|(?:do not|don[`’\']t) know\\. Ask Mary\\. On Monday She was here)/gm'
+    regEng: '/Who brought these documents on Monday\\? I (?:(?:do not|don[`’\']t) know\\. Ask Mary\\. She was here on Monday|(?:do not|don[`’\']t) know\\. Ask Mary\\. On Monday she was here)/gm'
   },
   {
     rus: 'Не забудь взять свои солнечные очки с собой. Солнце слишком яркое сегодня',
     eng: 'Don`t forget to take your sunglasses with you. The sun is too bright today',
-    regEng: '/(?:(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. The sun(?: is|[`’\']s) too bright today|(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. Today The sun(?: is|[`’\']s) too bright)/gm'
+    regEng: '/(?:(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. The sun(?: is|[`’\']s) too bright today|(?:Do not|Don[`’\']t) forget to take your sunglasses with you\\. Today the sun(?: is|[`’\']s) too bright)/gm'
   },
   {
     rus: 'Чьи то игрушки? То игрушки моих детей. Я купила их вчера',

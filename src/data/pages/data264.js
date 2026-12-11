@@ -17,8 +17,8 @@ const data = [
   },
   {
     rus: 'У меня осталось мало наличных, но на моём банковском счёте много денег',
-    eng: 'I have little cash left but there`s a lot of money on my bank account',
-    regEng: '/I have little cash left but there(?: is a lot|[`’\']s a lot| is lots|[`’\']s lots) of money on my bank account/gm'
+    eng: 'I have little cash left but there`s a lot of money in my bank account',
+    regEng: '/I have little cash left but there(?: is a lot|[`’\']s a lot| is lots|[`’\']s lots) of money in my bank account/gm'
   },
   {
     rus: 'Что ты будешь делать, пока я буду спать? Я буду работать. Мне много важных вещей делать',

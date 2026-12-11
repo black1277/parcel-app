@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Мы чистили свои зубы, когда бабуля делала завтрак',
     eng: 'We were brushing our teeth when Grandma was making breakfast',
-    regEng: '/(?:(?:Grandmother|Grandma) was making breakfast, we were brushing our teeth when|We were brushing our teeth when (?:Grandmother|Grandma) was making breakfast)/gm'
+    regEng: '/(?:Grandma|Grandmother) was making breakfast when we were brushing our teeth|We were brushing our teeth when (?:Grandma|Grandmother) was making breakfast/gm'
   },
   {
     rus: 'Она будет ждать меня, пока я буду принимать душ',

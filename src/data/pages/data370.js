@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Она уже прислала тебе информацию? Да, она прислала мне информацию прямо после того, как ты попросил её об этом',
     eng: 'Has she already sent you the information? Yes, she sent me the information right after you`d asked her about it',
-    regEng: '/Has she (?:already sent you the information\\? Yes, she sent me the information right after you(?: (?:you[`’\']d asked her about (?:that|this)|had asked her about (?:it|that|this))|[`’\']d asked her about it)|sent you the information yet\\? Yes, she sent me the information right after you (?:you[`’\']d|had) asked her about (?:this|that|it))/gm'
+    regEng: '/Has she (?:already sent you the information|sent you the information yet)\\? Yes, she sent me the information right after you(?: had|[`’\']d) asked her about (?:it|this|that)/gm'
   },
   {
     rus: 'Он когда-нибудь бывал в Испании? Нет, он никогда не бывал в Испании, но он бывал в Италии несколько раз',

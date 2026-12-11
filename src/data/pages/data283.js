@@ -13,7 +13,7 @@ const data = [
   {
     rus: 'Нет никого, с кем я хочу говорить об этих вещах. Они слишком личные',
     eng: 'There`s nobody who I want to talk to about these things. They`re too personal',
-    regEng: '/(?:There is nobody (?:(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things\\. They are|(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things\\. They[`’\']re) too personal|There[`’\']s nobody (?:(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things\\. They are|(?:(?:whom|that|who) I want to (?:speak|talk) with|(?:with|to) whom I want to speak|with whom I want to talk|(?:(?:whom|that|who) I want to speak|(?:(?:whom|that|who) I want to|to whom I want) talk) to) about these things\\. They[`’\']re) too personal)/gm'
+    regEng: '/(?:There(?: is|[`’\']s) nobody (?:(?:who|that|whom) I want to (?:talk|speak) (?:to|with)|(?:to|with) whom I want to (?:talk|speak)) about these things\\. They(?: are|[`’\']re) too personal)/gm'
   },
   {
     rus: 'Есть ли кто-нибудь, с кем тебе нужно встретиться днём? Да, я встречаюсь со своей сестрой',

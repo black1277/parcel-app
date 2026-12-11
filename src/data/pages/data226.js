@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Папа чинил компьютер, в то время как мама убирала квартиру',
     eng: 'Dad was fixing the computer while Mom was cleaning the flat',
-    regEng: '/(?:While (?:Mother was cleaning the (?:apartment|flat), (?:Father|Daddy|Dad)|Mum was cleaning the (?:apartment, (?:Daddy ad|Dad)|flat, (?:Daddy|Dad))|Mom was cleaning the (?:apartment|flat), (?:Father|Daddy|Dad)) was fixing the computer|Father was fixing the computer while (?:Mother|Mom) was cleaning the (?:apartment|flat)|Daddy (?:was fixing the computer while (?:(?:Mother|Mom) was cleaning the apartment|(?:Mother|Mom|Mum) was cleaning the flat)|ad was fixing the computer while Mum was cleaning the apartment)|Dad was fixing the computer while (?:Mother|Mom|Mum) was cleaning the (?:apartment|flat))/gm'
+    regEng: '/(?:While (?:Mother|Mom|Mum) was cleaning the (?:apartment|flat), (?:Father|Daddy|Dad) was fixing the computer|(?:Father|Daddy|Dad) was fixing the computer while (?:Mother|Mom|Mum) was cleaning the (?:apartment|flat))/gm'
   },
   {
     rus: 'Папа будет чинить компьютер, в то время как мама будет убирать квартиру',

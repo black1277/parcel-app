@@ -3,7 +3,7 @@ const data = [
   {
     rus: 'Почему моя спина часто болит, когда я тренируюсь? Ну, я не уверен, но я думаю, что у тебя не очень серьёзная проблема',
     eng: 'Why does my back often ache when I exercise? Well, I`m not sure but I think that you don`t have a very serious problem',
-    regEng: '/Why does my back often (?:ahurt che when I exercise\\? Well, I[`’\']m not sure but I think that you do not|ache when I (?:exercise|practice|train)\\? Well, I(?: am|[`’\']m) not sure but I think(?: that)? you (?:do not|don[`’\']t)|hurt when I (?:exercise|practice|train)\\? Well, I(?: am|[`’\']m) not sure but I think(?: that)? you (?:do not|don[`’\']t)) have a very serious problem/gm'
+    regEng: '/Why does my back often (?:ache|hurt) when I (?:exercise|practice|train)\\? Well, I(?: a|[`’\'])m not sure but I think(?: that)? you do(?: not|n[`’\']t) have a very serious problem/gm'
   },
   {
     rus: 'Они кажутся такими взволнованными. О чём они говорят? Они обсуждают свою следующую поездку',
@@ -33,7 +33,7 @@ const data = [
   {
     rus: 'Почему ты выглядишь таким расстроенным? Ты чувствуешь себя нормально? Нет, моя голова болит. У тебя есть какие-нибудь обезболивающие?',
     eng: 'Why are you looking so upset? Are you feeling alright? No, my head is hurting. Do you have any painkillers?',
-    regEng: '/Why (?:are you looking so upset\\? (?:Are you feeling (?:alright\\? No, my head (?:(?:(?:is hurting\\.|is aching\\.|hurts\\.|aches\\.) Do you|is aching\\. Do) have any|(?:is hurting\\.|hurts\\.|aches\\.) Do you have)|okay\\? No, my head (?:is hurting\\.|is aching\\.|hurts\\.|aches\\.) Do you have(?: any)?|OK\\? No, my head (?:is hurting\\.|is aching\\.|hurts\\.|aches\\.) Do you have(?: any)?)|Do you feel (?:alright|okay|OK)\\? No, my head (?:is hurting\\.|is aching\\.|hurts\\.|aches\\.) Do you have(?: any)?)|do you look so upset\\? (?:Are you feeling (?:alright|okay|OK)\\? No, my head (?:is hurting\\.|is aching\\.|hurts\\.|aches\\.) Do you have(?: any)?|Do you feel (?:alright|okay|OK)\\? No, my head (?:is hurting\\.|is aching\\.|hurts\\.|aches\\.) Do you have(?: any)?)) painkillers\\?/gm'
+    regEng: '/Why (?:are you looking|do you look) so upset\\? (?:Are you feeling|Do you feel) (?:alright|okay|OK)\\? No, my head (?:is (?:hurt|ach)ing|hurts|aches)\\. Do you have(?: any)? painkillers\\?/gm'
   },
   {
     rus: 'Есть кое-какие удивительные новости, которыми я хочу поделиться с тобой. Звучит захватывающе! Я вся внимание!',

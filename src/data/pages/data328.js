@@ -8,7 +8,7 @@ const data = [
   {
     rus: 'Бабуля каждый день смотрит это шоу. Она будет смотреть его завтра снова',
     eng: 'Grandma watches this show every day. She`ll watch it tomorrow again',
-    regEng: '/(?:(?:(?:Grandmother|Grandma) watches this show every day\\. She(?: will|[`’\']ll) watch it tomorrow|(?:Grandmother|Grandma) watches this show every day\\. Tomorrow She(?: will|[`’\']ll) watch it) again|(?:Grandmother|Grandma) watches this show every day\\. She(?: will|[`’\']ll) watch it again tomorrow)/gm'
+    regEng: '/(?:Grandmother|Grandma) watches this show every day\\. (?:She(?: will|[`’\']ll) watch it (?:tomorrow again|again tomorrow)|Tomorrow she(?: will|[`’\']ll) watch it again)/gm'
   },
   {
     rus: 'Я такой сонный. Мне нужна энергия. Я попью кофе',

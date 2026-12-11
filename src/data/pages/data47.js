@@ -22,7 +22,7 @@ const data = [
   {
     rus: 'Вы послушали эту песню неделю назад',
     eng: 'You listened to this song a week ago',
-    regEng: '/(?:You listened to this song a week ago)|(?:A week ago You listened to this song)/gm'
+    regEng: '/(?:You listened to this song a week ago)|(?:A week ago you listened to this song)/gm'
   },
   {
     rus: 'Вы не послушали эту песню неделю назад',

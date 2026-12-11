@@ -38,7 +38,7 @@ const data = [
   {
     rus: 'Какими темами он интересуется? О, легче сказать, какими темами он не интересуется. Он очень широких взглядов',
     eng: 'What topics is he interested in? Oh, it`s easier to say what topics he isn`t interested in. He`s very open-minded',
-    regEng: '/What topics is he interested in\\? Oh, it(?: is easier to say what topics he(?: (?:isn[`’\']t|is not)|[`’\']s not)|[`’\']s easier to say what topics he isn[`’\']t) interested in\\. He(?:[`’\']s| is) very open-minded(?: person)?/gm'
+    regEng: '/What topics is he interested in\\? Oh, it(?: is easier to say what topics he(?: isn[`’\']t| is not|[`’\']s not)|[`’\']s easier to say what topics he isn[`’\']t) interested in\\. He(?:[`’\']s| is) (?:very open-minded|a very open-minded person)/gm'
   }
 ]
 export default data

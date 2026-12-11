@@ -8,8 +8,7 @@ const data = [
   {
     rus: 'Есть ли кто-нибудь, с кем тебе нужно встретиться днём? Да, я встречаюсь со своей сестрой',
     eng: 'Is there anybody who you need to meet with in the afternoon? Yes, I`m meeting with my sister',
-    regEng: '/Is there anybody (?:(?:(?:(?:that|whom|who) you need to meet with|with whom? you need to meet) in the afternoon\\? Yes, I am|(?:whom? you need to meet with|with whom? you need to meet) in the afternoon\\? Yes, I[`’\']m) meeting with|whom? you need to meet in the afternoon\\? Yes, I(?: am|[`’\']m) meeting) my sister/gm'
-  },
+    regEng: '/Is there anybody (?:(?:that you need to meet with in the afternoon\\? Yes, I am|(?:whom? you need to meet with|with whom you need to meet) in the afternoon\\? Yes, I(?: a|[`’\'])m) meeting with|whom? you need to meet in the afternoon\\? Yes, I(?: a|[`’\'])m meeting) my sister/gm'  },
   {
     rus: 'Это платье подходит ей по размеру и идёт тоже. Оно идеально для неё. Она выглядит в нём безупречно!',
     eng: 'This dress fits her and suits her too. It`s perfect for her. She looks impeccable in it!',
@@ -18,7 +17,7 @@ const data = [
   {
     rus: 'Она обычно много красится? Она никогда не красится',
     eng: 'Does she usually wear much make-up? She never wears any make-up',
-    regEng: '/Does she usually wear (?:(?:lots of make-up\\? She (?:does not ever wear(?: any)?|doesn[`’\']t ever wear(?: any)?|never wears(?: any)?)|much make-up\\? She (?:does not ever wear(?: any)?|doesn[`’\']t ever wear(?: any)?|never wears(?: any)?)|a lot of make-up\\? She (?:does not ever(?: any)?|doesn[`’\']t ever(?: any)?|never wears(?: any)?)) make-up|(?:a lot of|lots of|much) make-up\\? She wears no make-up ever)/gm'
+    regEng: '/Does she usually wear (?:much|a lot of|lots of) make-up\\? She (?:(?:(?:does not ever|doesn[`’\']t ever) wear|never wears)(?: any)? make-up|wears no make-up ever)/gm'
   },
   {
     rus: 'Я очень благодарен своим бабушке с дедушкой за их советы и поддержку. Они всегда говорят мне, что нормально делать ошибки и невозможно научиться ничему без них',

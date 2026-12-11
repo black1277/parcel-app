@@ -18,7 +18,7 @@ const data = [
   {
     rus: 'Она встречалась со своими родственниками сегодня',
     eng: 'She`s met with her relatives today',
-    regEng: '/(?:She has (?:seen|met)|She[`’\']s (?:seen|met)) with her relatives today/gm'
+    regEng: '/(?:She has|She[`’\']s) (?:met with|seen) her relatives today/gm'
   },
   {
     rus: 'Ты когда-нибудь слышал об этом факте? Нет, я никогда о нём не слышал',

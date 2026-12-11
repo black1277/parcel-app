@@ -23,7 +23,7 @@ const data = [
   {
     rus: 'Чьи то туфли? Они моей матери',
     eng: 'Whose shoes are those? They are my mother`s',
-    regEng: '/Whose shoes are those\\? (?:They(?:`re)?|Those) are my (?:mother|mom|mum)`s/gm'
+    regEng: '/Whose shoes are those\\? (?:They(?: are|[`’\']re)|Those are) my (?:mother|mom|mum)[`’\']s/gm'
   },
   {
     rus: 'Эти часы не мои, они моего отца',

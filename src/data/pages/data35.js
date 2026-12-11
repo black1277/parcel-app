@@ -23,12 +23,12 @@ const data35 = [
   {
     rus: 'В прошлый декабрь они поехали на работу на самолете',
     eng: 'Last December they went to work by plane',
-    regEng: '/(?:Last December they went to work by (?:air)?plane)|(?:They went to work by (?:air)?plane Last December)/gm'
+    regEng: '/(?:Last December they went to work by (?:air)?plane)|(?:They went to work by (?:air)?plane last December)/gm'
   },
   {
     rus: 'В следующий декабрь они поедут на работу на лодке',
     eng: 'Next December they will go to work by boat',
-    regEng: '/(?:Next December (?:they will|they’ll) go to work by boat)|(?:(?:They will|They’ll) go to work by boat Next December)/gm'
+    regEng: '/(?:Next December (?:they will|they’ll) go to work by boat)|(?:(?:They will|They’ll) go to work by boat next December)/gm'
   },
   {
     rus: 'Летом она всегда ходит в колледж пешком',
