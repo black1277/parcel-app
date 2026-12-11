@@ -922,7 +922,7 @@
       },
       {
         "rus": "Мы играли в теннис в прошлую среду",
-        "variants": ["We played tennis last Wednesday", "Last Wednesday We played tennis"]
+        "variants": ["We played tennis last Wednesday", "Last Wednesday we played tennis"]
       },
       {
         "rus": "Мы поиграем в теннис в следующую среду",
@@ -1240,7 +1240,7 @@
         "rus": "Весной вы всегда ездите в университет на поезде",
         "variants": [
           "In spring you always go to university by train",
-          "You always go to university by train In spring"
+          "You always go to university by train in spring"
         ]
       },
       {
@@ -1475,9 +1475,9 @@
         "rus": "В прошлый декабрь они поехали на работу на самолете",
         "variants": [
           "Last December they went to work by plane",
-          "They went to work by plane Last December",
+          "They went to work by plane last December",
           "Last December they went to work by airplane",
-          "They went to work by airplane Last December"
+          "They went to work by airplane last December"
         ]
       },
       {
@@ -1485,8 +1485,8 @@
         "variants": [
           "Next December they will go to work by boat",
           "Next December they’ll go to work by boat",
-          "They will go to work by boat Next December",
-          "They’ll go to work by boat Next December"
+          "They will go to work by boat next December",
+          "They’ll go to work by boat next December"
         ]
       },
       {
@@ -2151,7 +2151,7 @@
       },
       {
         "rus": "Вы послушали эту песню неделю назад",
-        "variants": ["You listened to this song a week ago", "A week ago You listened to this song"]
+        "variants": ["You listened to this song a week ago", "A week ago you listened to this song"]
       },
       {
         "rus": "Вы не послушали эту песню неделю назад",
@@ -2421,30 +2421,30 @@
       {
         "rus": "Час назад мы поговорили о погоде",
         "variants": [
-          "An hour ago we talked about weather",
-          "We talked about weather an hour ago",
-          "An hour ago we spoke about weather",
-          "We spoke about weather an hour ago"
+          "An hour ago we talked about the weather",
+          "We talked about the weather an hour ago",
+          "An hour ago we spoke about the weather",
+          "We spoke about the weather an hour ago"
         ]
       },
       {
         "rus": "Час назад мы не поговорили о погоде",
         "variants": [
-          "An hour ago we did not talk about weather",
-          "An hour ago we didn’t talk about weather",
-          "We did not talk about weather an hour ago",
-          "We didn’t talk about weather an hour ago",
-          "An hour ago we did not speak about weather",
-          "An hour ago we didn’t speak about weather",
-          "We did not speak about weather an hour ago",
-          "We didn’t speak about weather an hour ago"
+          "An hour ago we did not talk about the weather",
+          "An hour ago we didn’t talk about the weather",
+          "We did not talk about the weather an hour ago",
+          "We didn’t talk about the weather an hour ago",
+          "An hour ago we did not speak about the weather",
+          "An hour ago we didn’t speak about the weather",
+          "We did not speak about the weather an hour ago",
+          "We didn’t speak about the weather an hour ago"
         ]
       },
       {
         "rus": "Поговорили ли мы о погоде час назад?",
         "variants": [
-          "Did we talk about weather an hour ago?",
-          "Did we speak about weather an hour ago?"
+          "Did we talk about the weather an hour ago?",
+          "Did we speak about the weather an hour ago?"
         ]
       },
       {
@@ -2575,8 +2575,8 @@
         "variants": [
           "We will not go there with our colleagues in a month",
           "We won’t go there with our colleagues in a month",
-          "In a month we will not go there with our colleagues in a month",
-          "In a month we won’t go there with our colleagues in a month"
+          "In a month we will not go there with our colleagues",
+          "In a month we won’t go there with our colleagues"
         ]
       },
       {
@@ -2881,8 +2881,8 @@
         "variants": [
           "You were not late on Monday",
           "You weren’t late on Monday",
-          "On Monday You were not late",
-          "On Monday You weren’t late"
+          "On Monday you were not late",
+          "On Monday you weren’t late"
         ]
       },
       {
@@ -3034,7 +3034,7 @@
         "rus": "Я хочу, чтобы мы пошли в это место вместе в четверг",
         "variants": [
           "I want us to go to this place together on Thursday",
-          "On Thursday I want is to go to this place together"
+          "On Thursday I want us to go to this place together"
         ]
       },
       {
@@ -4983,7 +4983,7 @@
       },
       {
         "rus": "Будет ли в комнате кресло?",
-        "variants": ["Will there be an armchair in the room"]
+        "variants": ["Will there be an armchair in the room?"]
       },
       {
         "rus": "На полу лежит ковёр",
@@ -5781,15 +5781,15 @@
         "variants": [
           "You were not late on Monday",
           "You weren’t late on Monday",
-          "On Monday You were not late",
-          "On Monday You weren’t late"
+          "On Monday you were not late",
+          "On Monday you weren’t late"
         ]
       },
       {
         "rus": "Я хочу, чтобы мы пошли в это место вместе в четверг",
         "variants": [
           "I want us to go to this place together on Thursday",
-          "On Thursday I want is to go to this place together"
+          "On Thursday I want us to go to this place together"
         ]
       }
     ]
@@ -5976,13 +5976,13 @@
         "rus": "Чьи то туфли? Они моей матери",
         "variants": [
           "Whose shoes are those? They are my mother’s",
-          "Whose shoes are those? They’re are my mother’s",
+          "Whose shoes are those? They’re my mother’s",
           "Whose shoes are those? Those are my mother’s",
           "Whose shoes are those? They are my mom’s",
-          "Whose shoes are those? They’re are my mom’s",
+          "Whose shoes are those? They’re my mom’s",
           "Whose shoes are those? Those are my mom’s",
           "Whose shoes are those? They are my mum’s",
-          "Whose shoes are those? They’re are my mum’s",
+          "Whose shoes are those? They’re my mum’s",
           "Whose shoes are those? Those are my mum’s"
         ]
       },
@@ -6888,9 +6888,9 @@
         "rus": "В холодильнике не будет никакой еды",
         "variants": [
           "There will be no food in the fridge",
-          "There’ll be no food the fridge",
+          "There’ll be no food in the fridge",
           "There will be no food in the refrigerator",
-          "There’ll be no food the refrigerator"
+          "There’ll be no food in the refrigerator"
         ]
       },
       {
@@ -8233,12 +8233,12 @@
           "There aren’t many things he needs to do",
           "There aren’t a lot of things he needs to do",
           "There aren’t lots of things he needs to do",
-          "There are not many things that they are afraid of",
-          "There are not many things they are afraid of",
-          "There are not a lot of things that they are afraid of",
-          "There are not a lot of things they are afraid of",
-          "There are not lots of things that they are afraid of",
-          "There are not lots of things they are afraid of"
+          "There are not many things that he needs to do",
+          "There are not many things he needs to do",
+          "There are not a lot of things that he needs to do",
+          "There are not a lot of things he needs to do",
+          "There are not lots of things that he needs to do",
+          "There are not lots of things he needs to do"
         ]
       }
     ]
@@ -8429,7 +8429,7 @@
       },
       {
         "rus": "Сколько денег на вашем банковском счёте?",
-        "variants": ["How much money is there on your bank account?"]
+        "variants": ["How much money is there in your bank account?"]
       }
     ]
   },
@@ -9370,8 +9370,8 @@
           "Tomorrow at four o’clock in the afternoon she’ll not be washing her car",
           "Tomorrow at four o’clock in the afternoon she will not be washing her car",
           "Tomorrow she won’t be washing her car at four o’clock in the afternoon",
-          "Tomorrow she’ll not be washing her carat four o’clock in the afternoon",
-          "Tomorrow she will not be washing her carat four o’clock in the afternoon",
+          "Tomorrow she’ll not be washing her car at four o’clock in the afternoon",
+          "Tomorrow she will not be washing her car at four o’clock in the afternoon",
           "At four o’clock in the afternoon tomorrow she won’t be washing her car",
           "At four o’clock in the afternoon tomorrow she’ll not be washing her car",
           "At four o’clock in the afternoon tomorrow she will not be washing her car",
@@ -9744,7 +9744,7 @@
       },
       {
         "rus": "На кого я смотрю?",
-        "variants": ["Who am I looking at?", "Whom am I looling at?", "At whom am I looking?"]
+        "variants": ["Who am I looking at?", "Whom am I looking at?", "At whom am I looking?"]
       }
     ]
   },
@@ -10800,9 +10800,9 @@
         "rus": "Готовилась ли она к экзамену в девять часов утра вчера?",
         "variants": [
           "Was she getting ready for an exam at nine o’clock in the morning yesterday?",
-          "Was she getting ready for an yesterday at nine o’clock in the morning?",
+          "Was she getting ready for an exam yesterday at nine o’clock in the morning?",
           "Was she getting ready for the exam at nine o’clock in the morning yesterday?",
-          "Was she getting ready for the yesterday at nine o’clock in the morning?"
+          "Was she getting ready for the exam yesterday at nine o’clock in the morning?"
         ]
       },
       {
@@ -10936,7 +10936,7 @@
         "rus": "Вчера мой сын сдал все свои экзамены, и сегодня он празднует",
         "variants": [
           "Yesterday my son passed all his exams and today he’s celebrating",
-          "Yesterday my son passed all his exams yesterday and today he is celebrating"
+          "My son passed all his exams yesterday and today he is celebrating"
         ]
       },
       {
@@ -11050,7 +11050,7 @@
       },
       {
         "rus": "Подождите нас! Мы идём!",
-        "variants": ["Wait for us! We’re coming!", "Wait for us! We are coming"]
+        "variants": ["Wait for us! We’re coming!", "Wait for us! We are coming!"]
       },
       {
         "rus": "Давайте поможем ей. Она пытается открыть дверь",
@@ -11221,13 +11221,13 @@
         "rus": "Я буду принимать душ, когда они придут",
         "variants": [
           "I’ll be having a shower when they come",
-          "I will be having a shower when they came",
+          "I will be having a shower when they come",
           "When they come, I’ll be having a shower",
-          "When they came, I will be having a shower",
+          "When they come, I will be having a shower",
           "I’ll be taking a shower when they come",
-          "I will be taking a shower when they came",
+          "I will be taking a shower when they come",
           "When they come, I’ll be taking a shower",
-          "When they came, I will be taking a shower"
+          "When they come, I will be taking a shower"
         ]
       },
       {
@@ -11336,7 +11336,7 @@
           "Daddy was fixing the computer while Mom was cleaning the flat",
           "Daddy was fixing the computer while Mom was cleaning the apartment",
           "Daddy was fixing the computer while Mum was cleaning the flat",
-          "Daddy ad was fixing the computer while Mum was cleaning the apartment",
+          "Daddy was fixing the computer while Mum was cleaning the apartment",
           "Father was fixing the computer while Mom was cleaning the flat",
           "Father was fixing the computer while Mom was cleaning the apartment",
           "Dad was fixing the computer while Mother was cleaning the flat",
@@ -11352,7 +11352,7 @@
           "While Mom was cleaning the flat, Daddy was fixing the computer",
           "While Mom was cleaning the apartment, Daddy was fixing the computer",
           "While Mum was cleaning the flat, Daddy was fixing the computer",
-          "While Mum was cleaning the apartment, Daddy ad was fixing the computer",
+          "While Mum was cleaning the apartment, Daddy was fixing the computer",
           "While Mom was cleaning the flat, Father was fixing the computer",
           "While Mom was cleaning the apartment, Father was fixing the computer",
           "While Mother was cleaning the flat, Dad was fixing the computer",
@@ -11886,8 +11886,8 @@
         "variants": [
           "We were brushing our teeth when Grandma was making breakfast",
           "We were brushing our teeth when Grandmother was making breakfast",
-          "Grandma was making breakfast, we were brushing our teeth when",
-          "Grandmother was making breakfast, we were brushing our teeth when"
+          "Grandma was making breakfast when we were brushing our teeth",
+          "Grandmother was making breakfast when we were brushing our teeth"
         ]
       },
       {
@@ -12118,7 +12118,7 @@
       {
         "rus": "Что она нюхает? Она нюхает твои духи",
         "variants": [
-          "hat is she smelling? She’s smelling your perfume",
+          "What is she smelling? She’s smelling your perfume",
           "What is she smelling? She is smelling your perfume"
         ]
       },
@@ -12202,11 +12202,11 @@
           "Don’t worry! I’m already making lunch",
           "Don’t worry! I am already making lunch",
           "Do not worry! I’m already making lunch",
-          "Don not worry! I am already making lunch",
+          "Do not worry! I am already making lunch",
           "Don’t be worried! I’m already making lunch",
           "Don’t be worried! I am already making lunch",
           "Do not be worried! I’m already making lunch",
-          "Don not be worried! I am already making lunch"
+          "Do not be worried! I am already making lunch"
         ]
       }
     ]
@@ -12404,8 +12404,8 @@
           "Grandfather will be cooking soup for lunch when Grandmother comes home",
           "When Grandma comes home, Grandpa will be making soup for lunch",
           "When Grandma comes home, Grandpa will be cooking soup for lunch",
-          "When Grandmother comes, home Grandfather will be making soup for lunch",
-          "When Grandmother comes, home Grandfather will be cooking soup for lunch"
+          "When Grandmother comes home, Grandfather will be making soup for lunch",
+          "When Grandmother comes home, Grandfather will be cooking soup for lunch"
         ]
       },
       {
@@ -12944,17 +12944,17 @@
           "Does she usually wear much make-up? She never wears any make-up",
           "Does she usually wear a lot of make-up? She never wears any make-up",
           "Does she usually wear much make-up? She doesn’t ever wear any make-up",
-          "Does she usually wear a lot of make-up? She doesn’t ever any make-up",
+          "Does she usually wear a lot of make-up? She doesn’t ever wear any make-up",
           "Does she usually wear much make-up? She does not ever wear any make-up",
-          "Does she usually wear a lot of make-up? She does not ever any make-up",
+          "Does she usually wear a lot of make-up? She does not ever wear any make-up",
           "Does she usually wear much make-up? She wears no make-up ever",
           "Does she usually wear a lot of make-up? She wears no make-up ever",
           "Does she usually wear much make-up? She never wears make-up",
           "Does she usually wear a lot of make-up? She never wears make-up",
           "Does she usually wear much make-up? She doesn’t ever wear make-up",
-          "Does she usually wear a lot of make-up? She doesn’t ever make-up",
+          "Does she usually wear a lot of make-up? She doesn’t ever wear make-up",
           "Does she usually wear much make-up? She does not ever wear make-up",
-          "Does she usually wear a lot of make-up? She does not ever make-up",
+          "Does she usually wear a lot of make-up? She does not ever wear make-up",
           "Does she usually wear lots of make-up? She never wears any make-up",
           "Does she usually wear lots of make-up? She doesn’t ever wear any make-up",
           "Does she usually wear lots of make-up? She does not ever wear any make-up",
@@ -13250,9 +13250,9 @@
         "rus": "Я буду принимать душ, когда они придут",
         "variants": [
           "I’ll be having a shower when they come",
-          "I will be having a shower when they came",
+          "I will be having a shower when they come",
           "When they come, I’ll be having a shower",
-          "When they came, I will be having a shower"
+          "When they come, I will be having a shower"
         ]
       },
       {
@@ -14055,10 +14055,10 @@
       {
         "rus": "У меня осталось мало наличных, но на моём банковском счёте много денег",
         "variants": [
-          "I have little cash left but there’s a lot of money on my bank account",
-          "I have little cash left but there is a lot of money on my bank account",
-          "I have little cash left but there’s lots of money on my bank account",
-          "I have little cash left but there is lots of money on my bank account"
+          "I have little cash left but there’s a lot of money in my bank account",
+          "I have little cash left but there is a lot of money in my bank account",
+          "I have little cash left but there’s lots of money in my bank account",
+          "I have little cash left but there is lots of money in my bank account"
         ]
       },
       {
@@ -14211,8 +14211,8 @@
         "variants": [
           "Is this your bag? No, mine is bigger and heavier",
           "Is this your bag? No, mine’s bigger and heavier",
-          "Is this your bag? No, mine is bigger and more heavy",
-          "Is this your bag? No, mine’s bigger and more heavy"
+          "Is this your bag? No, mine is bigger and heavier",
+          "Is this your bag? No, mine’s bigger and heavier"
         ]
       },
       {
@@ -14359,8 +14359,8 @@
           "Who is he speaking to right now? He is speaking to his girlfriend",
           "Whom is he speaking to right now? He’s speaking to his girlfriend",
           "Whom is he speaking to right now? He is speaking to his girlfriend",
-          "To whom is he speaking to right now? He’s speaking to his girlfriend",
-          "To whom is he speaking to right now? He is speaking to his girlfriend",
+          "To whom is he speaking right now? He’s speaking to his girlfriend",
+          "To whom is he speaking right now? He is speaking to his girlfriend",
           "Who is he talking with right now? He’s talking with his girlfriend",
           "Who is he talking with right now? He is talking with his girlfriend",
           "Whom is he talking with right now? He’s talking with his girlfriend",
@@ -14370,7 +14370,7 @@
           "Who is he speaking with right now? He’s speaking with his girlfriend",
           "Who is he speaking with right now? He is speaking with his girlfriend",
           "Whom is he speaking with right now? He’s speaking with his girlfriend",
-          "Whom is he speaking with right now? He is speaking with his girlfriend",
+          "Whom is he speaking with right now? He is talking with his girlfriend",
           "To whom is he speaking right now? He’s speaking with his girlfriend",
           "To whom is he speaking right now? He is speaking with his girlfriend",
           "Who is he talking to right now? He’s talking to his girl",
@@ -14382,9 +14382,9 @@
           "Who is he speaking to right now? He’s speaking to his girl",
           "Who is he speaking to right now? He is speaking to his girl",
           "Whom is he speaking to right now? He’s speaking to his girl",
-          "Whom is he speaking to right now? He is speaking to his girl",
-          "To whom is he speaking to right now? He’s speaking to his girl",
-          "To whom is he speaking to right now? He is speaking to his girl",
+          "Whom is he speaking to right now? He is talking to his girl",
+          "To whom is he talking right now? He’s talking to his girl",
+          "To whom is he talking right now? He is talking to his girl",
           "Who is he talking with right now? He’s talking with his girl",
           "Who is he talking with right now? He is talking with his girl",
           "Whom is he talking with right now? He’s talking with his girl",
@@ -14394,7 +14394,7 @@
           "Who is he speaking with right now? He’s speaking with his girl",
           "Who is he speaking with right now? He is speaking with his girl",
           "Whom is he speaking with right now? He’s speaking with his girl",
-          "Whom is he speaking with right now? He is speaking with his girl",
+          "Whom is he speaking with right now? He is talking with his girl",
           "To whom is he speaking right now? He’s speaking with his girl",
           "To whom is he speaking right now? He is speaking with his girl"
         ]
@@ -14414,18 +14414,18 @@
       {
         "rus": "Мой парень более активный, чем я, но я более терпеливая, чем он",
         "variants": [
-          "My boyfriend is more active than I am but I’m more patient than he is",
-          "My boyfriend’s more active than I am but I’m more patient than he is",
-          "My boyfriend is more active than I but I’m more patient than he",
-          "My boyfriend’s more active than I but I’m more patient than he",
-          "My boyfriend is more active than me but I’m more patient than him",
-          "My boyfriend’s more active than I me but I’m more patient than him",
-          "My boyfriend is more active than I am but I am more patient than he is",
-          "My boyfriend’s more active than I am but I am more patient than he is",
-          "My boyfriend is more active than I but I am more patient than he",
-          "My boyfriend’s more active than I but I am more patient than he",
-          "My boyfriend is more active than me but I am more patient than him",
-          "My boyfriend’s more active than I me but I am more patient than him"
+          "My boyfriend is more active than I am, but I’m more patient than he is",
+          "My boyfriend’s more active than I am, but I’m more patient than he is",
+          "My boyfriend is more active than I, but I’m more patient than he",
+          "My boyfriend’s more active than I, but I’m more patient than he",
+          "My boyfriend is more active than me, but I’m more patient than him",
+          "My boyfriend’s more active than me, but I’m more patient than him",
+          "My boyfriend is more active than I am, but I am more patient than he is",
+          "My boyfriend’s more active than I am, but I am more patient than he is",
+          "My boyfriend is more active than I, but I am more patient than he",
+          "My boyfriend’s more active than I, but I am more patient than he",
+          "My boyfriend is more active than me, but I am more patient than him",
+          "My boyfriend’s more active than me, but I am more patient than he is"
         ]
       },
       {
@@ -15346,9 +15346,9 @@
         "rus": "Мне не нужно ничего покупать поесть, потому что у меня много еды с собой",
         "variants": [
           "I don’t need to buy anything to eat because I have a lot of food with me",
-          "I do not need to buy anything to eat because I have a lot food with me",
+          "I do not need to buy anything to eat because I have a lot of food with me",
           "I don’t need to buy anything to eat because I have lots of food with me",
-          "I do not need to buy anything to eat because I have lots food with me"
+          "I do not need to buy anything to eat because I have lots of food with me"
         ]
       },
       {
@@ -15419,8 +15419,8 @@
           "Good afternoon! It’s great to talk with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I’m fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I am fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I’m fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I am fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I’m fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you doing? I’m fine. And how are you?",
           "Good afternoon! Great to talk with you again! How are you doing? I am fine. And how are you?",
           "Good afternoon! It’s great to talk with you again! How are you doing? I’m fine. And how are you?",
@@ -15455,7 +15455,7 @@
           "Good afternoon! It’s great to speak with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I’m fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I am fine. And how are you doing?",
-          "Good afternoon! It is great with speak to you again! How are you? I am fine. And how are you doing?",
+          "Good afternoon! It is great to speak with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you doing? I’m fine. And how are you?",
           "Good afternoon! Great to speak with you again! How are you doing? I am fine. And how are you?",
           "Good afternoon! It’s great to speak with you again! How are you doing? I’m fine. And how are you?",
@@ -15490,8 +15490,8 @@
           "Good afternoon! It’s great to talk with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I’m doing fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I am doing fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I’m doing fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I am doing fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I’m doing fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you doing? I’m doing fine. And how are you?",
           "Good afternoon! Great to talk with you again! How are you doing? I am doing fine. And how are you?",
           "Good afternoon! It’s great to talk with you again! How are you doing? I’m doing fine. And how are you?",
@@ -15526,7 +15526,7 @@
           "Good afternoon! It’s great to speak with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I’m doing fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I am doing fine. And how are you doing?",
-          "Good afternoon! It is great with speak to you again! How are you? I am doing fine. And how are you doing?",
+          "Good afternoon! It is great to speak with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you doing? I’m doing fine. And how are you?",
           "Good afternoon! Great to speak with you again! How are you doing? I am doing fine. And how are you?",
           "Good afternoon! It’s great to speak with you again! How are you doing? I’m doing fine. And how are you?",
@@ -15838,7 +15838,6 @@
           "Why does my back often hurt when I exercise? Well, I’m not sure but I think that you don’t have a very serious problem",
           "Why does my back often hurt when I exercise? Well, I am not sure but I think that you don’t have a very serious problem",
           "Why does my back often hurt when I exercise? Well, I’m not sure but I think that you do not have a very serious problem",
-          "Why does my back often ahurt che when I exercise? Well, I’m not sure but I think that you do not have a very serious problem",
           "Why does my back often hurt when I exercise? Well, I am not sure but I think that you do not have a very serious problem",
           "Why does my back often hurt when I exercise? Well, I’m not sure but I think you don’t have a very serious problem",
           "Why does my back often hurt when I exercise? Well, I am not sure but I think you don’t have a very serious problem",
@@ -16055,7 +16054,7 @@
           "Why do you look so upset? Are you feeling okay? No, my head hurts. Do you have painkillers?",
           "Why are you looking so upset? Do you feel okay? No, my head is hurting. Do you have painkillers?",
           "Why do you look so upset? Are you feeling okay? No, my head is hurting. Do you have painkillers?",
-          "Why are you looking so upset? Are you feeling alright? No, my head is aching. Do have any painkillers?",
+          "Why are you looking so upset? Are you feeling alright? No, my head is aching. Do you have any painkillers?",
           "Why do you look so upset? Do you feel alright? No, my head aches. Do you have painkillers?",
           "Why are you looking so upset? Are you feeling alright? No, my head aches. Do you have painkillers?",
           "Why do you look so upset? Do you feel alright? No, my head is aching. Do you have painkillers?",
@@ -16354,7 +16353,7 @@
           "There’s nobody whom I want to talk with about these things. They’re too personal",
           "There’s nobody whom I want to speak to about these things. They’re too personal",
           "There’s nobody whom I want to speak with about these things. They’re too personal",
-          "There’s nobody to whom I want talk to about these things. They’re too personal",
+          "There’s nobody to whom I want to talk about these things. They’re too personal",
           "There’s nobody with whom I want to talk about these things. They’re too personal",
           "There’s nobody to whom I want to speak about these things. They’re too personal",
           "There’s nobody with whom I want to speak about these things. They’re too personal",
@@ -16370,7 +16369,7 @@
           "There’s nobody whom I want to talk with about these things. They are too personal",
           "There’s nobody whom I want to speak to about these things. They are too personal",
           "There’s nobody whom I want to speak with about these things. They are too personal",
-          "There’s nobody to whom I want talk to about these things. They are too personal",
+          "There’s nobody to whom I want to talk about these things. They are too personal",
           "There’s nobody with whom I want to talk about these things. They are too personal",
           "There’s nobody to whom I want to speak about these things. They are too personal",
           "There’s nobody with whom I want to speak about these things. They are too personal",
@@ -16386,7 +16385,7 @@
           "There is nobody whom I want to talk with about these things. They’re too personal",
           "There is nobody whom I want to speak to about these things. They’re too personal",
           "There is nobody whom I want to speak with about these things. They’re too personal",
-          "There is nobody to whom I want talk to about these things. They’re too personal",
+          "There is nobody to whom I want to talk about these things. They’re too personal",
           "There is nobody with whom I want to talk about these things. They’re too personal",
           "There is nobody to whom I want to speak about these things. They’re too personal",
           "There is nobody with whom I want to speak about these things. They’re too personal",
@@ -16402,7 +16401,7 @@
           "There is nobody whom I want to talk with about these things. They are too personal",
           "There is nobody whom I want to speak to about these things. They are too personal",
           "There is nobody whom I want to speak with about these things. They are too personal",
-          "There is nobody to whom I want talk to about these things. They are too personal",
+          "There is nobody to whom I want to talk about these things. They are too personal",
           "There is nobody with whom I want to talk about these things. They are too personal",
           "There is nobody to whom I want to speak about these things. They are too personal",
           "There is nobody with whom I want to speak about these things. They are too personal"
@@ -16471,7 +16470,7 @@
         "variants": [
           "I’ll be studying while you’re sleeping. I have a lot of words to learn for the test tomorrow",
           "I will be studying while you are sleeping. I have a lot of words to learn for the test tomorrow",
-          "I’ll be studying while you sleeping. I have a lot of words to learn for a test tomorrow",
+          "I’ll be studying while you are sleeping. I have a lot of words to learn for a test tomorrow",
           "I will be studying while you’re sleeping. I have a lot of words to learn for a test tomorrow",
           "While you’re sleeping, I’ll be studying. I have a lot of words to learn for the test tomorrow",
           "While you are sleeping, I will be studying. I have a lot of words to learn for the test tomorrow",
@@ -16483,7 +16482,7 @@
           "I will be studying while you’re sleeping, because I have lots of words to learn for a test tomorrow",
           "While you’re sleeping, I’ll be studying, because I have lots of words to learn for the test tomorrow",
           "While you are sleeping, I will be studying, because I have lots of words to learn for the test tomorrow",
-          "While you sleeping, I’ll be studying, because I have lots of words to learn for a test tomorrow",
+          "While you are sleeping, I’ll be studying, because I have lots of words to learn for a test tomorrow",
           "While you’re sleeping, I will be studying, because I have lots of words to learn for a test tomorrow",
           "I’ll be studying while you’re sleeping, because I have many words to learn for the test tomorrow",
           "I will be studying while you are sleeping, because I have many words to learn for the test tomorrow",
@@ -16501,8 +16500,8 @@
         "variants": [
           "Who brought these documents on Monday? I don’t know. Ask Mary. She was here on Monday",
           "Who brought these documents on Monday? I do not know. Ask Mary. She was here on Monday",
-          "Who brought these documents on Monday? I don’t know. Ask Mary. On Monday She was here",
-          "Who brought these documents on Monday? I do not know. Ask Mary. On Monday She was here"
+          "Who brought these documents on Monday? I don’t know. Ask Mary. On Monday she was here",
+          "Who brought these documents on Monday? I do not know. Ask Mary. On Monday she was here"
         ]
       },
       {
@@ -16510,12 +16509,12 @@
         "variants": [
           "Don’t forget to take your sunglasses with you. The sun is too bright today",
           "Do not forget to take your sunglasses with you. The sun is too bright today",
-          "Don’t forget to take your sunglasses with you. Today The sun is too bright",
-          "Do not forget to take your sunglasses with you. Today The sun is too bright",
+          "Don’t forget to take your sunglasses with you. Today the sun is too bright",
+          "Do not forget to take your sunglasses with you. Today the sun is too bright",
           "Don’t forget to take your sunglasses with you. The sun’s too bright today",
           "Do not forget to take your sunglasses with you. The sun’s too bright today",
-          "Don’t forget to take your sunglasses with you. Today The sun’s too bright",
-          "Do not forget to take your sunglasses with you. Today The sun’s too bright"
+          "Don’t forget to take your sunglasses with you. Today the sun’s too bright",
+          "Do not forget to take your sunglasses with you. Today the sun’s too bright"
         ]
       },
       {
@@ -17293,7 +17292,7 @@
           "It is useful for her to talk to someone from that company because they have some valuable information to share",
           "It’s useful for her to talk with someone from that company because they have some valuable information to share",
           "It is useful for her to talk with someone from that company because they have some valuable information to share",
-          "It’s useful for her to speak to someone ebody from that company because they have some valuable information to share",
+          "It’s useful for her to speak to someone from that company because they have some valuable information to share",
           "It is useful for her to speak to someone from that company because they have some valuable information to share",
           "It’s useful for her to speak with someone from that company because they have some valuable information to share",
           "It is useful for her to speak with someone from that company because they have some valuable information to share",
@@ -17730,9 +17729,9 @@
           "Her son isn’t getting ready for his exams. Of course he’s going to fail",
           "Her son is not getting ready for his exams. Of course he’s going to fail",
           "Her son’s not getting ready for his exams. Of course he’s going to fail",
-          "Her son isn’t getting ready for his exams. Of course He is going to fail",
-          "Her son is not getting ready for his exams. Of course He is going to fail",
-          "Her son’s not getting ready for his exams. Of course He is going to fail",
+          "Her son isn’t getting ready for his exams. Of course he is going to fail",
+          "Her son is not getting ready for his exams. Of course he is going to fail",
+          "Her son’s not getting ready for his exams. Of course he is going to fail",
           "Her son isn’t preparing for his exams. He’s going to fail of course",
           "Her son is not preparing for his exams. He’s going to fail of course",
           "Her son’s not preparing for his exams. He’s going to fail of course",
@@ -17742,9 +17741,9 @@
           "Her son isn’t preparing for his exams. Of course he’s going to fail",
           "Her son is not preparing for his exams. Of course he’s going to fail",
           "Her son’s not preparing for his exams. Of course he’s going to fail",
-          "Her son isn’t preparing for his exams. Of course He is going to fail",
-          "Her son is not preparing for his exams. Of course He is going to fail",
-          "Her son’s not preparing for his exams. Of course He is going to fail"
+          "Her son isn’t preparing for his exams. Of course he is going to fail",
+          "Her son is not preparing for his exams. Of course he is going to fail",
+          "Her son’s not preparing for his exams. Of course he is going to fail"
         ]
       }
     ]
@@ -19306,9 +19305,9 @@
         "rus": "Джейн часто заболевает зимой. Так что ей полезно носить тёплую одежду и принимать витамин С",
         "variants": [
           "Jane often gets sick in winter. So it’s useful for her to wear warm clothes and take vitamin C",
-          "Jane often fall ill sick in winter. So it’s useful for her to wear warm clothes and take vitamin C",
+          "Jane often falls ill in winter. So it’s useful for her to wear warm clothes and take vitamin C",
           "Jane often gets sick in winter. So it is useful for her to wear warm clothes and take vitamin C",
-          "Jane often fall ill sick in winter. So it is useful for her to wear warm clothes and take vitamin C"
+          "Jane often falls ill in winter. So it is useful for her to wear warm clothes and take vitamin C"
         ]
       },
       {
@@ -19370,7 +19369,7 @@
           "There’s not anything wrong with this device. First it’s just necessary to install the software",
           "There’s not anything wrong with this device. First it is just necessary to install the software",
           "There is not anything wrong with this device. First it’s just necessary to install the software",
-          "There is not anything wrong with this device. First it is just necessary to first install the software"
+          "There is not anything wrong with this device. First it is just necessary to install the software"
         ]
       },
       {
@@ -19411,7 +19410,7 @@
           "She doesn’t want anybody to listen to her because she doesn’t have anything important to tell",
           "She doesn’t want anybody to listen to her because she does not have anything important to tell",
           "She does not want anybody to listen to her because she does not have anything important to tell",
-          "She wants nobody to tell to her because she doesn’t have anything important to tell",
+          "She wants nobody to listen to her because she doesn’t have anything important to tell",
           "She wants nobody to listen to her because she does not have anything important to tell",
           "She wants nobody to listen to her because she doesn’t have anything important to tell"
         ]
@@ -19451,7 +19450,7 @@
           "Does she want anybody to listen to her? Yes, but you’ll get tired of her soon because she’s too talkative",
           "Does she want anybody to listen to her? Yes, but you will get tired of her soon because she’s too talkative",
           "Does she want anybody to listen to her? Yes, but you’ll get tired of her soon because she is too talkative",
-          "Does she want anybody to listen to her? Yes, but you will get tired of soon her because she is too talkative",
+          "Does she want anybody to listen to her? Yes, but you will get tired of her soon because she is too talkative",
           "Does she want anybody to listen to her? Yes, but you’re going to get tired of her soon because she’s too talkative",
           "Does she want anybody to listen to her? Yes, but you are going to get tired of her soon because she’s too talkative",
           "Does she want anybody to listen to her? Yes, but you’re going to get tired of her soon because she is too talkative",
@@ -19640,7 +19639,7 @@
           "It’s necessary for you to clean the flat this week. It is your responsibility. I’m not going to do this for you",
           "It’s necessary for you to clean the apartment this week. It’s your responsibility. I’m not going to do this for you",
           "It’s necessary for you to clean the apartment this week. It’s your responsibility. I am not going to do this for you",
-          "It’s necessary to clean the apartment this week. It is your responsibility. I am not going to do this for you",
+          "It’s necessary for you to clean the apartment this week. It is your responsibility. I am not going to do this for you",
           "It’s necessary for you to clean the apartment this week. It is your responsibility. I’m not going to do this for you",
           "It’s necessary for you to clean the flat this week. It’s your duty. I’m not going to do that for you",
           "It’s necessary for you to clean the flat this week. It’s your duty. I am not going to do that for you",
@@ -19649,7 +19648,7 @@
           "It’s necessary for you to clean the apartment this week. It’s your duty. I’m not going to do that for you",
           "It’s necessary for you to clean the apartment this week. It’s your duty. I am not going to do that for you",
           "It’s necessary for you to clean the apartment this week. It is your duty. I am not going to do that for you",
-          "It’s necessary for you It’s necessary for you to clean the apartment this week. It is your duty. I’m not going to do that for you",
+          "It’s necessary for you to clean the apartment this week. It is your duty. I’m not going to do that for you",
           "It’s necessary for you to clean the flat this week. It’s your responsibility. I’m not going to do that for you",
           "It’s necessary for you to clean the flat this week. It’s your responsibility. I am not going to do that for you",
           "It’s necessary for you to clean the flat this week. It is your responsibility. I am not going to do that for you",
@@ -19688,7 +19687,7 @@
           "It is necessary for you to clean the flat this week. It is your responsibility. I’m not going to do this for you",
           "It is necessary for you to clean the apartment this week. It’s your responsibility. I’m not going to do this for you",
           "It is necessary for you to clean the apartment this week. It’s your responsibility. I am not going to do this for you",
-          "It is necessary to clean the apartment this week. It is your responsibility. I am not going to do this for you",
+          "It is necessary for you to clean the apartment this week. It is your responsibility. I am not going to do this for you",
           "It is necessary for you to clean the apartment this week. It is your responsibility. I’m not going to do this for you",
           "It is necessary for you to clean the flat this week. It’s your duty. I’m not going to do that for you",
           "It is necessary for you to clean the flat this week. It’s your duty. I am not going to do that for you",
@@ -19697,7 +19696,7 @@
           "It is necessary for you to clean the apartment this week. It’s your duty. I’m not going to do that for you",
           "It is necessary for you to clean the apartment this week. It’s your duty. I am not going to do that for you",
           "It is necessary for you to clean the apartment this week. It is your duty. I am not going to do that for you",
-          "It is necessary for you It’s necessary for you to clean the apartment this week. It is your duty. I’m not going to do that for you",
+          "It is necessary for you to clean the apartment this week. It is your duty. I’m not going to do that for you",
           "It is necessary for you to clean the flat this week. It’s your responsibility. I’m not going to do that for you",
           "It is necessary for you to clean the flat this week. It’s your responsibility. I am not going to do that for you",
           "It is necessary for you to clean the flat this week. It is your responsibility. I am not going to do that for you",
@@ -20199,7 +20198,7 @@
           "Lend me some money, please. I need just a few dollars. They only accept cash here and I don’t have any cash left",
           "Lend me a little money, please. I need just a few dollars. They accept only cash here and I don’t have any cash left",
           "Lend me some money, please. I need just a few dollars. They accept only cash here and I don’t have any cash left",
-          "Lend me a little money, please, please. I need just a few dollars. They only accept cash here and I do not have any cash left",
+          "Lend me a little money, please. I need just a few dollars. They only accept cash here and I do not have any cash left",
           "Lend me some money, please. I need just a few dollars. They only accept cash here and I do not have any cash left",
           "Lend me a little money, please. I need just a few dollars. They accept only cash here and I do not have any cash left",
           "Lend me some money, please. I need just a few dollars. They accept only cash here and I do not have any cash left",
@@ -20243,13 +20242,13 @@
         "variants": [
           "How do I look in this dress? You look just fantastic! This dress fits you and suits you as well",
           "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you as well",
-          "How am I looking in this dress? You’ ae looking just fantastic! This dress fits you and suits you as well",
+          "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you as well",
           "How do I look in this dress? You look just fantastic! This dress fits you and suits you too",
           "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you too",
-          "How am I looking in this dress? You’ ae looking just fantastic! This dress fits you and suits you too",
+          "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you too",
           "How do I look in this dress? You look just fantastic! This dress fits you and suits you also",
           "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you also",
-          "How am I looking in this dress? You’ ae looking just fantastic! This dress fits you and suits you also"
+          "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you also"
         ]
       }
     ]
@@ -20435,8 +20434,8 @@
           "Good afternoon! It’s great to talk with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I’m fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I am fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I’m fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I am fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I’m fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you doing? I’m fine. And how are you?",
           "Good afternoon! Great to talk with you again! How are you doing? I am fine. And how are you?",
           "Good afternoon! It’s great to talk with you again! How are you doing? I’m fine. And how are you?",
@@ -20471,7 +20470,7 @@
           "Good afternoon! It’s great to speak with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I’m fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I am fine. And how are you doing?",
-          "Good afternoon! It is great with speak to you again! How are you? I am fine. And how are you doing?",
+          "Good afternoon! It is great to speak with you again! How are you? I am fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you doing? I’m fine. And how are you?",
           "Good afternoon! Great to speak with you again! How are you doing? I am fine. And how are you?",
           "Good afternoon! It’s great to speak with you again! How are you doing? I’m fine. And how are you?",
@@ -20506,8 +20505,8 @@
           "Good afternoon! It’s great to talk with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I’m doing fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you? I am doing fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I’m doing fine. And how are you doing?",
-          "Good afternoon! It is great with talk to you again! How are you? I am doing fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I’m doing fine. And how are you doing?",
+          "Good afternoon! It is great to talk with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to talk with you again! How are you doing? I’m doing fine. And how are you?",
           "Good afternoon! Great to talk with you again! How are you doing? I am doing fine. And how are you?",
           "Good afternoon! It’s great to talk with you again! How are you doing? I’m doing fine. And how are you?",
@@ -20542,7 +20541,7 @@
           "Good afternoon! It’s great to speak with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I’m doing fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you? I am doing fine. And how are you doing?",
-          "Good afternoon! It is great with speak to you again! How are you? I am doing fine. And how are you doing?",
+          "Good afternoon! It is great to speak with you again! How are you? I am doing fine. And how are you doing?",
           "Good afternoon! Great to speak with you again! How are you doing? I’m doing fine. And how are you?",
           "Good afternoon! Great to speak with you again! How are you doing? I am doing fine. And how are you?",
           "Good afternoon! It’s great to speak with you again! How are you doing? I’m doing fine. And how are you?",
@@ -20728,7 +20727,7 @@
         "variants": [
           "I’ll be studying while you’re sleeping. I have a lot of words to learn for the test tomorrow",
           "I will be studying while you are sleeping. I have a lot of words to learn for the test tomorrow",
-          "I’ll be studying while you sleeping. I have a lot of words to learn for a test tomorrow",
+          "I’ll be studying while you are sleeping. I have a lot of words to learn for a test tomorrow",
           "I will be studying while you’re sleeping. I have a lot of words to learn for a test tomorrow",
           "While you’re sleeping, I’ll be studying. I have a lot of words to learn for the test tomorrow",
           "While you are sleeping, I will be studying. I have a lot of words to learn for the test tomorrow",
@@ -20740,7 +20739,7 @@
           "I will be studying while you’re sleeping, because I have lots of words to learn for a test tomorrow",
           "While you’re sleeping, I’ll be studying, because I have lots of words to learn for the test tomorrow",
           "While you are sleeping, I will be studying, because I have lots of words to learn for the test tomorrow",
-          "While you sleeping, I’ll be studying, because I have lots of words to learn for a test tomorrow",
+          "While you are sleeping, I’ll be studying, because I have lots of words to learn for a test tomorrow",
           "While you’re sleeping, I will be studying, because I have lots of words to learn for a test tomorrow",
           "I’ll be studying while you’re sleeping, because I have many words to learn for the test tomorrow",
           "I will be studying while you are sleeping, because I have many words to learn for the test tomorrow",
@@ -20757,12 +20756,12 @@
         "variants": [
           "Don’t forget to take your sunglasses with you. The sun is too bright today",
           "Do not forget to take your sunglasses with you. The sun is too bright today",
-          "Don’t forget to take your sunglasses with you. Today The sun is too bright",
-          "Do not forget to take your sunglasses with you. Today The sun is too bright",
+          "Don’t forget to take your sunglasses with you. Today the sun is too bright",
+          "Do not forget to take your sunglasses with you. Today the sun is too bright",
           "Don’t forget to take your sunglasses with you. The sun’s too bright today",
           "Do not forget to take your sunglasses with you. The sun’s too bright today",
-          "Don’t forget to take your sunglasses with you. Today The sun’s too bright",
-          "Do not forget to take your sunglasses with you. Today The sun’s too bright"
+          "Don’t forget to take your sunglasses with you. Today the sun’s too bright",
+          "Do not forget to take your sunglasses with you. Today the sun’s too bright"
         ]
       }
     ]
@@ -21525,13 +21524,13 @@
         "rus": "Мне не нужно ничего покупать поесть, потому что у меня много еды с собой",
         "variants": [
           "I don’t need to buy anything to eat because I have a lot of food with me",
-          "I do not need to buy anything to eat because I have a lot food with me",
+          "I do not need to buy anything to eat because I have a lot of food with me",
           "I don’t need to buy anything to eat because I have lots of food with me",
-          "I do not need to buy anything to eat because I have lots food with me",
+          "I do not need to buy anything to eat because I have lots of food with me",
           "I don’t need to buy anything to eat because I’ve a lot of food with me",
-          "I do not need to buy anything to eat because I’ve a lot food with me",
+          "I do not need to buy anything to eat because I’ve a lot of food with me",
           "I don’t need to buy anything to eat because I’ve lots of food with me",
-          "I do not need to buy anything to eat because I’ve lots food with me",
+          "I do not need to buy anything to eat because I’ve lots of food with me",
           "I need to buy nothing to eat because I have a lot of food with me",
           "I need to buy nothing to eat because I have lots of food with me",
           "I need to buy nothing to eat because I’ve a lot of food with me",
@@ -21794,7 +21793,7 @@
           "There’s nobody whom I want to talk with about these things. They are too personal",
           "There’s nobody whom I want to speak to about these things. They are too personal",
           "There’s nobody whom I want to speak with about these things. They are too personal",
-          "There’s nobody to whom I want talk to about these things. They are too personal",
+          "There’s nobody to whom I want to talk about these things. They are too personal",
           "There’s nobody with whom I want to talk about these things. They are too personal",
           "There’s nobody to whom I want to speak about these things. They are too personal",
           "There’s nobody with whom I want to speak about these things. They are too personal",
@@ -21810,7 +21809,7 @@
           "There is nobody whom I want to talk with about these things. They’re too personal",
           "There is nobody whom I want to speak to about these things. They’re too personal",
           "There is nobody whom I want to speak with about these things. They’re too personal",
-          "There is nobody to whom I want talk to about these things. They’re too personal",
+          "There is nobody to whom I want to talk about these things. They’re too personal",
           "There is nobody with whom I want to talk about these things. They’re too personal",
           "There is nobody to whom I want to speak about these things. They’re too personal",
           "There is nobody with whom I want to speak about these things. They’re too personal",
@@ -21826,7 +21825,7 @@
           "There is nobody whom I want to talk with about these things. They are too personal",
           "There is nobody whom I want to speak to about these things. They are too personal",
           "There is nobody whom I want to speak with about these things. They are too personal",
-          "There is nobody to whom I want talk to about these things. They are too personal",
+          "There is nobody to whom I want to talk about these things. They are too personal",
           "There is nobody with whom I want to talk about these things. They are too personal",
           "There is nobody to whom I want to speak about these things. They are too personal",
           "There is nobody with whom I want to speak about these things. They are too personal",
@@ -22251,12 +22250,12 @@
         "variants": [
           "Is there anybody who you need to meet with in the afternoon? Yes, I’m meeting with my sister",
           "Is there anybody whom you need to meet with in the afternoon? Yes, I’m meeting with my sister",
-          "Is there anybody with who you need to meet in the afternoon? Yes, I’m meeting with my sister",
+          "Is there anybody with whom you need to meet in the afternoon? Yes, I’m meeting with my sister",
           "Is there anybody with whom you need to meet in the afternoon? Yes, I’m meeting with my sister",
           "Is there anybody that you need to meet with in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody who you need to meet with in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody whom you need to meet with in the afternoon? Yes, I am meeting with my sister",
-          "Is there anybody with who you need to meet in the afternoon? Yes, I am meeting with my sister",
+          "Is there anybody with whom you need to meet in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody with whom you need to meet in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody who you need to meet in the afternoon? Yes, I’m meeting my sister",
           "Is there anybody whom you need to meet in the afternoon? Yes, I’m meeting my sister",
@@ -22274,8 +22273,8 @@
         "variants": [
           "Who brought these documents on Monday? I don’t know. Ask Mary. She was here on Monday",
           "Who brought these documents on Monday? I do not know. Ask Mary. She was here on Monday",
-          "Who brought these documents on Monday? I don’t know. Ask Mary. On Monday She was here",
-          "Who brought these documents on Monday? I do not know. Ask Mary. On Monday She was here"
+          "Who brought these documents on Monday? I don’t know. Ask Mary. On Monday she was here",
+          "Who brought these documents on Monday? I do not know. Ask Mary. On Monday she was here"
         ]
       },
       {
@@ -22349,18 +22348,18 @@
       {
         "rus": "Мой парень более активный, чем я, но я более терпеливая, чем он",
         "variants": [
-          "My boyfriend is more active than I am but I’m more patient than he is",
-          "My boyfriend’s more active than I am but I’m more patient than he is",
-          "My boyfriend is more active than I but I’m more patient than he",
-          "My boyfriend’s more active than I but I’m more patient than he",
-          "My boyfriend is more active than me but I’m more patient than him",
-          "My boyfriend’s more active than I me but I’m more patient than him",
-          "My boyfriend is more active than I am but I am more patient than he is",
-          "My boyfriend’s more active than I am but I am more patient than he is",
-          "My boyfriend is more active than I but I am more patient than he",
-          "My boyfriend’s more active than I but I am more patient than he",
-          "My boyfriend is more active than me but I am more patient than him",
-          "My boyfriend’s more active than I me but I am more patient than him"
+          "My boyfriend is more active than I am, but I’m more patient than he is",
+          "My boyfriend’s more active than I am, but I’m more patient than he is",
+          "My boyfriend is more active than I, but I’m more patient than he",
+          "My boyfriend’s more active than I, but I’m more patient than he",
+          "My boyfriend is more active than me, but I’m more patient than him",
+          "My boyfriend’s more active than me, but I’m more patient than him",
+          "My boyfriend is more active than I am, but I am more patient than he is",
+          "My boyfriend’s more active than I am, but I am more patient than he is",
+          "My boyfriend is more active than I, but I am more patient than he",
+          "My boyfriend’s more active than I, but I am more patient than he",
+          "My boyfriend is more active than me, but I am more patient than him",
+          "My boyfriend’s more active than me, but I am more patient than him"
         ]
       },
       {
@@ -22614,15 +22613,15 @@
           "My goal is to lose weight. That’s why it’s necessary for me not to eat any sweets",
           "My goal is to lose weight. That is why it is necessary for me not to eat any sweets",
           "My goal is to lose weight. That is why it’s necessary for me not to eat any sweets",
-          "My goal is to lose weight. That’s why is necessary for me not to eat any sweets",
+          "My goal is to lose weight. That’s why it’s necessary for me not to eat any sweets",
           "My goal is to lose weight. That’s why it’s necessary for me not to eat sweets",
           "My goal is to lose weight. That is why it is necessary for me not to eat sweets",
           "My goal is to lose weight. That is why it’s necessary for me not to eat sweets",
-          "My goal is to lose weight. That’s why is necessary for me not to eat sweets",
+          "My goal is to lose weight. That’s why it’s necessary for me not to eat sweets",
           "My goal is to lose weight. That’s why it’s necessary for me to not eat any sweets",
           "My goal is to lose weight. That is why it is necessary for me to not eat any sweets",
           "My goal is to lose weight. That is why it’s necessary for me to not eat any sweets",
-          "My goal is to lose weight. That’s why is necessary for me to not eat any sweets",
+          "My goal is to lose weight. That’s why it’s necessary for me to not eat any sweets",
           "My goal is to lose weight. That’s why it’s necessary for me to not eat sweets",
           "My goal is to lose weight. That is why it is necessary for me to not eat sweets",
           "My goal is to lose weight. That is why it’s necessary for me to not eat sweets",
@@ -22694,67 +22693,67 @@
           "Somebody’s calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s that? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
-          "Somebody is calling you. Check your phone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your phone. Hmm, who is that? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who is that? I do not have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
-          "Somebody is calling you. Check your telephone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who is that? I do not have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
-          "Someone is calling you. Check your phone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your phone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who is that? I do not have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
-          "Someone is calling you. Check your telephone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who is this? I do not have this number in my contacts",
           "Somebody’s calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
-          "Somebody is calling you. Check your phone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who is this? I do not have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
-          "Somebody is calling you. Check your telephone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who is this? I do not have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
-          "Someone is calling you. Check your phone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who is this? I do not have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
-          "Someone is calling you. Check your telephone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who is it? I do not have this number in my contacts",
-          "Somebody is calling you. Check your phone. Hmm, who is it? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who is it? I do not have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts",
-          "Somebody is calling you. Check your telephone. Hmm, who is it? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who is it? I do not have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
-          "Someone is calling you. Check your phone. Hmm, who is it? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who is it? I do not have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts",
-          "Someone is calling you. Check your telephone. Hmm, who is it? I don’t have this mumber in my contacts"
+          "Someone is calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts"
         ]
       },
       {
@@ -23806,7 +23805,7 @@
           "What does it feel like to be a mother? Well, it’s stressful sometimes, but most of the time it’s just amazing!",
           "What does it feel like to be a mother? Well, it is stressful sometimes, but most of the time it is just amazing!",
           "What does it feel like to be a mother? Well, it’s stressful sometimes, but most of the time it is just amazing!",
-          "What does it feel like to be a mother? Well, it is stressful, but most of the time it’s just amazing!",
+          "What does it feel like to be a mother? Well, it is stressful sometimes, but most of the time it’s just amazing!",
           "What’s it like to be a mother? Well, it’s stressful sometimes, but most of the time it’s just amazing!",
           "What’s it like to be a mother? Well, it is stressful sometimes, but most of the time it is just amazing!",
           "What’s it like to be a mother? Well, it’s stressful sometimes, but most of the time it is just amazing!",
@@ -24461,7 +24460,7 @@
         "rus": "Нам важно быть более терпеливыми и заботливыми друг с другом, потому что мы семья",
         "variants": [
           "It’s important for us to be more patient and caring with each other because we’re a family",
-          "It’ is important for us to be more patient and caring with each other because we’re a family",
+          "It is important for us to be more patient and caring with each other because we’re a family",
           "It’s important for us to be more patient and caring with each other because we are a family",
           "It is important for us to be more patient and caring with each other because we are a family"
         ]
@@ -24706,7 +24705,7 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have lots of experience in this field",
-          "I’m so confused! Do you know how to use this device? I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this area",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have lots of experience in this field",
@@ -24808,7 +24807,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have lots of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this field",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! Take it easy, I have a lot of experience in this area",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything will be all right! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything will be all right! I have lots of experience in this field",
@@ -25160,10 +25159,10 @@
           "Grandma watches this show every day. She will watch it again tomorrow",
           "Grandmother watches this show every day. She’ll watch it again tomorrow",
           "Grandmother watches this show every day. She will watch it again tomorrow",
-          "Grandma watches this show every day. Tomorrow She’ll watch it again",
-          "Grandma watches this show every day. Tomorrow She will watch it again",
-          "Grandmother watches this show every day. Tomorrow She’ll watch it again",
-          "Grandmother watches this show every day. Tomorrow She will watch it again"
+          "Grandma watches this show every day. Tomorrow she’ll watch it again",
+          "Grandma watches this show every day. Tomorrow she will watch it again",
+          "Grandmother watches this show every day. Tomorrow she’ll watch it again",
+          "Grandmother watches this show every day. Tomorrow she will watch it again"
         ]
       },
       {
@@ -25186,10 +25185,10 @@
           "Our relatives are coming to visit us this month. We saw them last time four years ago. We are going to have so much fun together!",
           "This month our relatives are coming to visit us. We saw them last time four years ago. We’re going to have so much fun together!",
           "This month our relatives are coming to visit us. We saw them last time four years ago. We are going to have so much fun together!",
-          "Our relatives are coming to visit us this month. We last time saw them four years ago. We’re going to have so much fun together!",
-          "Our relatives are coming to visit us this month. We last time saw them four years ago. We are going to have so much fun together!",
-          "This month our relatives are coming to visit us. We last time saw them four years ago. We’re going to have so much fun together!",
-          "This month our relatives are coming to visit us. We last time saw them four years ago. We are going to have so much fun together!"
+          "Our relatives are coming to visit us this month. We last saw them four years ago. We’re going to have so much fun together!",
+          "Our relatives are coming to visit us this month. We last saw them four years ago. We are going to have so much fun together!",
+          "This month our relatives are coming to visit us. We last saw them four years ago. We’re going to have so much fun together!",
+          "This month our relatives are coming to visit us. We last saw them four years ago. We are going to have so much fun together!"
         ]
       },
       {
@@ -25710,7 +25709,7 @@
           "When did you talk to him last? I talked to him last on Wednesday and he seemed upset. How is he doing?",
           "When did you talk to him last time? Last time I talked to him on Wednesday and he seemed upset. How is he doing?",
           "When did you talk to him last time? I talked to him last time on Wednesday and he seemed upset. How is he doing?",
-          "When did you last talk to him? I last talked to him on Wednesday he seemed upset. How is he?",
+          "When did you last talk to him? I last talked to him on Wednesday and he seemed upset. How is he?",
           "When did you talk to him last? I last talked to him on Wednesday and he seemed upset. How is he?",
           "When did you talk to him last? I talked to him last on Wednesday and he seemed upset. How is he?",
           "When did you talk to him last time? Last time I talked to him on Wednesday and he seemed upset. How is he?",
@@ -25720,7 +25719,7 @@
           "When did you speak to him last? I spoke to him last on Wednesday and he seemed upset. How is he doing?",
           "When did you speak to him last time? Last time I spoke to him on Wednesday and he seemed upset. How is he doing?",
           "When did you speak to him last time? I spoke to him last time on Wednesday and he seemed upset. How is he doing?",
-          "When did you last speak to him? I last spoke to him on Wednesday he seemed upset. How is he?",
+          "When did you last speak to him? I last spoke to him on Wednesday and he seemed upset. How is he?",
           "When did you speak to him last? I last spoke to him on Wednesday and he seemed upset. How is he?",
           "When did you speak to him last? I spoke to him last on Wednesday and he seemed upset. How is he?",
           "When did you speak to him last time? Last time I spoke to him on Wednesday and he seemed upset. How is he?",
@@ -25730,7 +25729,7 @@
           "When did you talk with him last? I talked with him last on Wednesday and he seemed upset. How is he doing?",
           "When did you talk with him last time? Last time I talked with him on Wednesday and he seemed upset. How is he doing?",
           "When did you talk with him last time? I talked with him last time on Wednesday and he seemed upset. How is he doing?",
-          "When did you last talk with him? I last talked with him on Wednesday he seemed upset. How is he?",
+          "When did you last talk with him? I last talked with him on Wednesday and he seemed upset. How is he?",
           "When did you talk with him last? I last talked with him on Wednesday and he seemed upset. How is he?",
           "When did you talk with him last? I talked with him last on Wednesday and he seemed upset. How is he?",
           "When did you talk with him last time? Last time I talked with him on Wednesday and he seemed upset. How is he?",
@@ -25787,50 +25786,50 @@
         "variants": [
           "My daughter is taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
-          "My daughter is taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’ll be waiting for her while she’s taking the exam",
-          "My daughter is taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I will be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I am going to be waiting for her while she’s taking the exam",
+          "My daughter is taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’ll be waiting for her while she’s taking the exam",
+          "My daughter is taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I will be waiting for her while she is taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I am going to be waiting for her while she is taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
+          "My daughter is taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I will be waiting for her while she’s taking the exam",
+          "My daughter is taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
-          "My daughter is taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I will be waiting for her while she’s taking the exam",
-          "My daughter is taking an important exam on Tuesday. She’s very nervous about it that I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I will be waiting for her while she is taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I am going to be waiting for her while she is taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
+          "My daughter is taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I will be waiting for her while she’s taking the exam",
+          "My daughter is taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
-          "My daughter is taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I will be waiting for her while she’s taking the exam",
-          "My daughter is taking an important exam on Tuesday. She’s very nervous about it this I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I will be waiting for her while she is taking the exam",
           "My daughter is taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I am going to be waiting for her while she is taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
-          "My daughter’s taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’ll be waiting for her while she’s taking the exam",
-          "My daughter’s taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I will be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about it. I want to support her. So I am going to be waiting for her while she’s taking the exam",
+          "My daughter’s taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’ll be waiting for her while she’s taking the exam",
+          "My daughter’s taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I will be waiting for her while she is taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about it. I want to support her. So I am going to be waiting for her while she is taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
+          "My daughter’s taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I will be waiting for her while she’s taking the exam",
+          "My daughter’s taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
-          "My daughter’s taking an important exam on Tuesday. She’s very nervous about that. I want to support her. So I will be waiting for her while she’s taking the exam",
-          "My daughter’s taking an important exam on Tuesday. She’s very nervous about it that I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I will be waiting for her while she is taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about that. I want to support her. So I am going to be waiting for her while she is taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
+          "My daughter’s taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I will be waiting for her while she’s taking the exam",
+          "My daughter’s taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I’ll be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I’m going to be waiting for her while she’s taking the exam",
-          "My daughter’s taking an important exam on Tuesday. She’s very nervous about this. I want to support her. So I will be waiting for her while she’s taking the exam",
-          "My daughter’s taking an important exam on Tuesday. She’s very nervous about it this I want to support her. So I am going to be waiting for her while she’s taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I will be waiting for her while she is taking the exam",
           "My daughter’s taking an important exam on Tuesday. She is very nervous about this. I want to support her. So I am going to be waiting for her while she is taking the exam"
         ]
@@ -26621,14 +26620,14 @@
           "What topics is he interested in? Oh, it is easier to say what topics he isn’t interested in. He is very open-minded",
           "What topics is he interested in? Oh, it is easier to say what topics he is not interested in. He is very open-minded",
           "What topics is he interested in? Oh, it is easier to say what topics he’s not interested in. He is very open-minded",
-          "What topics is he interested in? Oh, it’s easier to say what topics he isn’t interested in. He’s very open-minded person",
-          "What topics is he interested in? Oh, it is easier to say what topics he isn’t interested in. He’s very open-minded person",
-          "What topics is he interested in? Oh, it is easier to say what topics he is not interested in. He’s very open-minded person",
-          "What topics is he interested in? Oh, it is easier to say what topics he’s not interested in. He’s very open-minded person",
-          "What topics is he interested in? Oh, it’s easier to say what topics he isn’t interested in. He is very open-minded person",
-          "What topics is he interested in? Oh, it is easier to say what topics he isn’t interested in. He is very open-minded person",
-          "What topics is he interested in? Oh, it is easier to say what topics he is not interested in. He is very open-minded person",
-          "What topics is he interested in? Oh, it is easier to say what topics he’s not interested in. He is very open-minded person"
+          "What topics is he interested in? Oh, it’s easier to say what topics he isn’t interested in. He’s a very open-minded person",
+          "What topics is he interested in? Oh, it is easier to say what topics he isn’t interested in. He’s a very open-minded person",
+          "What topics is he interested in? Oh, it is easier to say what topics he is not interested in. He’s a very open-minded person",
+          "What topics is he interested in? Oh, it is easier to say what topics he’s not interested in. He’s a very open-minded person",
+          "What topics is he interested in? Oh, it’s easier to say what topics he isn’t interested in. He is a very open-minded person",
+          "What topics is he interested in? Oh, it is easier to say what topics he isn’t interested in. He is a very open-minded person",
+          "What topics is he interested in? Oh, it is easier to say what topics he is not interested in. He is a very open-minded person",
+          "What topics is he interested in? Oh, it is easier to say what topics he’s not interested in. He is a very open-minded person"
         ]
       }
     ]
@@ -27636,10 +27635,10 @@
       {
         "rus": "Он обычно объясняет нам такие сложные темы более досконально, чем его коллеги",
         "variants": [
-          "He usually explains us such complicated topics more thoroughly than his colleagues do",
-          "He usually explains us such complicated topics more thoroughly than his colleagues",
-          "He usually explains us such difficult topics more thoroughly than his colleagues do",
-          "He usually explains us such difficult topics more thoroughly than his colleagues"
+          "He usually explains such complicated topics to us more thoroughly than his colleagues do",
+          "He usually explains such complicated topics to us more thoroughly than his colleagues",
+          "He usually explains such difficult topics to us more thoroughly than his colleagues do",
+          "He usually explains such difficult topics to us more thoroughly than his colleagues"
         ]
       },
       {
@@ -27749,7 +27748,7 @@
           "Last year she passed the exams more successfully than him. He needs to try harder this time",
           "Last year she passed her exams more successfully than he did. He needs to try harder this time",
           "Last year she passed her exams more successfully than he. He needs to try harder this time",
-          "Last year she passed her exams more successfully than him. He needs to try harder"
+          "Last year she passed her exams more successfully than him. He needs to try harder this time"
         ]
       }
     ]
@@ -27900,7 +27899,7 @@
           "I only have one cookie left. So I am not going to share it with you. Hey, why are you being so selfish? Give me this cookie right now!",
           "I only have one biscuit left. So I’m not going to share it with you. Hey, why are you being so selfish? Give me this cookie right now!",
           "I only have one biscuit left. So I am not going to share it with you. Hey, why are you being so selfish? Give me this cookie right now!",
-          "I have only one cookie left. So I’m not going to share it with you. Hey, are you being so selfish? Give me the cookie right now!",
+          "I have only one cookie left. So I’m not going to share it with you. Hey, why are you being so selfish? Give me the cookie right now!",
           "I have only one cookie left. So I am not going to share it with you. Hey, why are you being so selfish? Give me the cookie right now!",
           "I have only one biscuit left. So I’m not going to share it with you. Hey, why are you being so selfish? Give me the cookie right now!",
           "I have only one biscuit left. So I am not going to share it with you. Hey, why are you being so selfish? Give me the cookie right now!",
@@ -27950,8 +27949,8 @@
         "variants": [
           "She’s already seen her brother today",
           "She has already seen her brother today",
-          "Today She’s already seen her brother",
-          "Today She has already seen her brother"
+          "Today she’s already seen her brother",
+          "Today she has already seen her brother"
         ]
       },
       {
@@ -28396,8 +28395,8 @@
         "variants": [
           "Who brought these documents on Monday? I don’t know. Ask Mary. She was here on Monday",
           "Who brought these documents on Monday? I do not know. Ask Mary. She was here on Monday",
-          "Who brought these documents on Monday? I don’t know. Ask Mary. On Monday She was here",
-          "Who brought these documents on Monday? I do not know. Ask Mary. On Monday She was here"
+          "Who brought these documents on Monday? I don’t know. Ask Mary. On Monday she was here",
+          "Who brought these documents on Monday? I do not know. Ask Mary. On Monday she was here"
         ]
       }
     ]
@@ -29005,12 +29004,12 @@
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’ll be fine! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have a lot of experience in this field",
-          "I’m so confused Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this field",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything will be fine! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have lots of experience in this field",
-          "I’m so confused! Do you know how to use this device? I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this area",
+          "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have a lot of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything’s going to be okay! I have lots of experience in this area",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have a lot of experience in this field",
           "I’m so confused! Do you know how to use this device? Take it easy, I’ll help you in a few minutes. Everything is going to be okay! I have lots of experience in this field",
@@ -29112,7 +29111,7 @@
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything is going to be all right! I have lots of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this field",
-          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! Take it easy, I have a lot of experience in this area",
+          "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have a lot of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything’ll be all right! I have lots of experience in this area",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything will be all right! I have a lot of experience in this field",
           "I am so confused! Do you know how to use this device? Take it easy, I will help you in a few minutes. Everything will be all right! I have lots of experience in this field",
@@ -29557,67 +29556,67 @@
           "Somebody’s calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s that? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
-          "Somebody is calling you. Check your phone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your phone. Hmm, who is that? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who is that? I do not have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
-          "Somebody is calling you. Check your telephone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who is that? I do not have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s that? I do not have this number in my contacts",
-          "Someone is calling you. Check your phone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your phone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who is that? I do not have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s that? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s that? I do not have this number in my contacts",
-          "Someone is calling you. Check your telephone. Hmm, who is that? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your telephone. Hmm, who is that? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who is this? I do not have this number in my contacts",
           "Somebody’s calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
-          "Somebody is calling you. Check your phone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who is this? I do not have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
-          "Somebody is calling you. Check your telephone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who is this? I do not have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who’s this? I do not have this number in my contacts",
-          "Someone is calling you. Check your phone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your phone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who is this? I do not have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s this? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who’s this? I do not have this number in my contacts",
-          "Someone is calling you. Check your telephone. Hmm, who is this? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your telephone. Hmm, who is this? I don’t have this number in my contacts",
           "Somebody’s calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
           "Somebody is calling you. Check your phone. Hmm, who is it? I do not have this number in my contacts",
-          "Somebody is calling you. Check your phone. Hmm, who is it? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
           "Somebody is calling you. Check your telephone. Hmm, who is it? I do not have this number in my contacts",
           "Somebody’s calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts",
-          "Somebody is calling you. Check your telephone. Hmm, who is it? I don’t have this mumber in my contacts",
+          "Somebody is calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts",
           "Someone is calling you. Check your phone. Hmm, who is it? I do not have this number in my contacts",
           "Someone’s calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
-          "Someone is calling you. Check your phone. Hmm, who is it? I don’t have this mumber in my contacts",
+          "Someone is calling you. Check your phone. Hmm, who is it? I don’t have this number in my contacts",
           "Someone is calling you. Check your telephone. Hmm, who is it? I do not have this number in my contacts",
           "Someone’s calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts",
-          "Someone is calling you. Check your telephone. Hmm, who is it? I don’t have this mumber in my contacts"
+          "Someone is calling you. Check your telephone. Hmm, who is it? I don’t have this number in my contacts"
         ]
       },
       {
@@ -29645,12 +29644,12 @@
         "variants": [
           "Don’t forget to take your sunglasses with you. The sun is too bright today",
           "Do not forget to take your sunglasses with you. The sun is too bright today",
-          "Don’t forget to take your sunglasses with you. Today The sun is too bright",
-          "Do not forget to take your sunglasses with you. Today The sun is too bright",
+          "Don’t forget to take your sunglasses with you. Today the sun is too bright",
+          "Do not forget to take your sunglasses with you. Today the sun is too bright",
           "Don’t forget to take your sunglasses with you. The sun’s too bright today",
           "Do not forget to take your sunglasses with you. The sun’s too bright today",
-          "Don’t forget to take your sunglasses with you. Today The sun’s too bright",
-          "Do not forget to take your sunglasses with you. Today The sun’s too bright"
+          "Don’t forget to take your sunglasses with you. Today the sun’s too bright",
+          "Do not forget to take your sunglasses with you. Today the sun’s too bright"
         ]
       },
       {
@@ -29691,9 +29690,9 @@
           "Her son isn’t getting ready for his exams. Of course he’s going to fail",
           "Her son is not getting ready for his exams. Of course he’s going to fail",
           "Her son’s not getting ready for his exams. Of course he’s going to fail",
-          "Her son isn’t getting ready for his exams. Of course He is going to fail",
-          "Her son is not getting ready for his exams. Of course He is going to fail",
-          "Her son’s not getting ready for his exams. Of course He is going to fail",
+          "Her son isn’t getting ready for his exams. Of course he is going to fail",
+          "Her son is not getting ready for his exams. Of course he is going to fail",
+          "Her son’s not getting ready for his exams. Of course he is going to fail",
           "Her son isn’t preparing for his exams. He’s going to fail of course",
           "Her son is not preparing for his exams. He’s going to fail of course",
           "Her son’s not preparing for his exams. He’s going to fail of course",
@@ -29703,9 +29702,9 @@
           "Her son isn’t preparing for his exams. Of course he’s going to fail",
           "Her son is not preparing for his exams. Of course he’s going to fail",
           "Her son’s not preparing for his exams. Of course he’s going to fail",
-          "Her son isn’t preparing for his exams. Of course He is going to fail",
-          "Her son is not preparing for his exams. Of course He is going to fail",
-          "Her son’s not preparing for his exams. Of course He is going to fail"
+          "Her son isn’t preparing for his exams. Of course he is going to fail",
+          "Her son is not preparing for his exams. Of course he is going to fail",
+          "Her son’s not preparing for his exams. Of course he is going to fail"
         ]
       },
       {
@@ -29793,12 +29792,12 @@
         "variants": [
           "Is there anybody who you need to meet with in the afternoon? Yes, I’m meeting with my sister",
           "Is there anybody whom you need to meet with in the afternoon? Yes, I’m meeting with my sister",
-          "Is there anybody with who you need to meet in the afternoon? Yes, I’m meeting with my sister",
+          "Is there anybody with whom you need to meet in the afternoon? Yes, I’m meeting with my sister",
           "Is there anybody with whom you need to meet in the afternoon? Yes, I’m meeting with my sister",
           "Is there anybody that you need to meet with in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody who you need to meet with in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody whom you need to meet with in the afternoon? Yes, I am meeting with my sister",
-          "Is there anybody with who you need to meet in the afternoon? Yes, I am meeting with my sister",
+          "Is there anybody with whom you need to meet in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody with whom you need to meet in the afternoon? Yes, I am meeting with my sister",
           "Is there anybody who you need to meet in the afternoon? Yes, I’m meeting my sister",
           "Is there anybody whom you need to meet in the afternoon? Yes, I’m meeting my sister",
@@ -29829,17 +29828,17 @@
           "Does she usually wear much make-up? She never wears any make-up",
           "Does she usually wear a lot of make-up? She never wears any make-up",
           "Does she usually wear much make-up? She doesn’t ever wear any make-up",
-          "Does she usually wear a lot of make-up? She doesn’t ever any make-up",
+          "Does she usually wear a lot of make-up? She doesn’t ever wear any make-up",
           "Does she usually wear much make-up? She does not ever wear any make-up",
-          "Does she usually wear a lot of make-up? She does not ever any make-up",
+          "Does she usually wear a lot of make-up? She does not ever wear any make-up",
           "Does she usually wear much make-up? She wears no make-up ever",
           "Does she usually wear a lot of make-up? She wears no make-up ever",
           "Does she usually wear much make-up? She never wears make-up",
           "Does she usually wear a lot of make-up? She never wears make-up",
           "Does she usually wear much make-up? She doesn’t ever wear make-up",
-          "Does she usually wear a lot of make-up? She doesn’t ever make-up",
+          "Does she usually wear a lot of make-up? She doesn’t ever wear make-up",
           "Does she usually wear much make-up? She does not ever wear make-up",
-          "Does she usually wear a lot of make-up? She does not ever make-up",
+          "Does she usually wear a lot of make-up? She does not ever wear make-up",
           "Does she usually wear lots of make-up? She never wears any make-up",
           "Does she usually wear lots of make-up? She doesn’t ever wear any make-up",
           "Does she usually wear lots of make-up? She does not ever wear any make-up",
@@ -30060,13 +30059,13 @@
         "variants": [
           "How do I look in this dress? You look just fantastic! This dress fits you and suits you as well",
           "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you as well",
-          "How am I looking in this dress? You’ ae looking just fantastic! This dress fits you and suits you as well",
+          "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you as well",
           "How do I look in this dress? You look just fantastic! This dress fits you and suits you too",
           "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you too",
-          "How am I looking in this dress? You’ ae looking just fantastic! This dress fits you and suits you too",
+          "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you too",
           "How do I look in this dress? You look just fantastic! This dress fits you and suits you also",
           "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you also",
-          "How am I looking in this dress? You’ ae looking just fantastic! This dress fits you and suits you also"
+          "How am I looking in this dress? You’re looking just fantastic! This dress fits you and suits you also"
         ]
       }
     ]
@@ -30125,15 +30124,15 @@
           "My goal is to lose weight. That’s why it’s necessary for me not to eat any sweets",
           "My goal is to lose weight. That is why it is necessary for me not to eat any sweets",
           "My goal is to lose weight. That is why it’s necessary for me not to eat any sweets",
-          "My goal is to lose weight. That’s why is necessary for me not to eat any sweets",
+          "My goal is to lose weight. That’s why it’s necessary for me not to eat any sweets",
           "My goal is to lose weight. That’s why it’s necessary for me not to eat sweets",
           "My goal is to lose weight. That is why it is necessary for me not to eat sweets",
           "My goal is to lose weight. That is why it’s necessary for me not to eat sweets",
-          "My goal is to lose weight. That’s why is necessary for me not to eat sweets",
+          "My goal is to lose weight. That’s why it’s necessary for me not to eat sweets",
           "My goal is to lose weight. That’s why it’s necessary for me to not eat any sweets",
           "My goal is to lose weight. That is why it is necessary for me to not eat any sweets",
           "My goal is to lose weight. That is why it’s necessary for me to not eat any sweets",
-          "My goal is to lose weight. That’s why is necessary for me to not eat any sweets",
+          "My goal is to lose weight. That’s why it’s necessary for me to not eat any sweets",
           "My goal is to lose weight. That’s why it’s necessary for me to not eat sweets",
           "My goal is to lose weight. That is why it is necessary for me to not eat sweets",
           "My goal is to lose weight. That is why it’s necessary for me to not eat sweets",
@@ -30403,12 +30402,12 @@
       {
         "rus": "В моём кошельке осталось мало наличных, но на моём банковском счёте много денег",
         "variants": [
-          "There’s little cash left in my wallet but there’s a lot of money on my bank account",
-          "There is little cash left in my wallet but there is a lot of money on my bank account",
-          "There’s little cash left in my wallet but there is a lot of money on my bank account",
-          "There’s little cash left in my wallet but there’s lots of money on my bank account",
-          "There is little cash left in my wallet but there is lots of money on my bank account",
-          "There’s little cash left in my wallet but there is lots of money on my bank account"
+          "There’s little cash left in my wallet but there’s a lot of money in my bank account",
+          "There is little cash left in my wallet but there is a lot of money in my bank account",
+          "There’s little cash left in my wallet but there is a lot of money in my bank account",
+          "There’s little cash left in my wallet but there’s lots of money in my bank account",
+          "There is little cash left in my wallet but there is lots of money in my bank account",
+          "There’s little cash left in my wallet but there is lots of money in my bank account"
         ]
       },
       {
@@ -30435,13 +30434,13 @@
         "rus": "Джейн часто заболевает зимой. Так что ей полезно носить тёплую одежду и принимать витамин С",
         "variants": [
           "Jane often gets sick in winter. So it’s useful for her to wear warm clothes and take vitamin C",
-          "Jane often fall ill sick in winter. So it’s useful for her to wear warm clothes and take vitamin C",
+          "Jane often falls ill in winter. So it’s useful for her to wear warm clothes and take vitamin C",
           "Jane often gets sick in winter. So it is useful for her to wear warm clothes and take vitamin C",
-          "Jane often fall ill sick in winter. So it is useful for her to wear warm clothes and take vitamin C",
+          "Jane often falls ill in winter. So it is useful for her to wear warm clothes and take vitamin C",
           "Jane often gets sick in winter. So it’s useful for her to wear warm clothes and to take vitamin C",
-          "Jane often fall ill sick in winter. So it’s useful for her to wear warm clothes and to take vitamin C",
+          "Jane often falls ill in winter. So it’s useful for her to wear warm clothes and to take vitamin C",
           "Jane often gets sick in winter. So it is useful for her to wear warm clothes and to take vitamin C",
-          "Jane often fall ill sick in winter. So it is useful for her to wear warm clothes and to take vitamin C"
+          "Jane often falls ill in winter. So it is useful for her to wear warm clothes and to take vitamin C"
         ]
       }
     ]
@@ -31001,7 +31000,7 @@
       },
       {
         "rus": "Сколько денег на вашем банковском счёте?",
-        "variants": ["How much money is there on your bank account?"]
+        "variants": ["How much money is there in your bank account?"]
       },
       {
         "rus": "Кто хочет помочь мне сделать салат на обед? Но у нас осталось много салата со вчерашнего дня",
@@ -31142,8 +31141,8 @@
           "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, tomorrow there will not be any snow according to the forecast",
           "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, there won’t be any snow according to the forecast tomorrow",
           "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, there will not be any snow according to the forecast tomorrow",
-          "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, there won’t be any snow to the forecast tomorrow according",
-          "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, there will not be any snow to the forecast tomorrow according",
+          "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, there won’t be any snow tomorrow according to the forecast",
+          "What will the weather be like according to the forecast tomorrow? Will there be any snow? No, there will not be any snow tomorrow according to the forecast",
           "What will the weather be like tomorrow according to the forecast? Will it snow? No, tomorrow it won’t snow according to the forecast",
           "What will the weather be like tomorrow according to the forecast? Will it snow? No, tomorrow it’ll not snow according to the forecast",
           "What will the weather be like tomorrow according to the forecast? Will it snow? No, tomorrow it will not snow according to the forecast",
@@ -31261,11 +31260,11 @@
           "I know that your sister is seeing a guy from university. It seems like he’s a very nice person",
           "I know that your sister is seeing a guy from university. It seems like he is a very nice person",
           "I know that your sister is seeing a guy from university. It seems like he’s a very good person",
-          "I know that your sister is seeing a guy from university. It seems like he is a very nice good",
+          "I know that your sister is seeing a guy from university. It seems like he is a very good person",
           "I know your sister is seeing a guy from university. It seems like he’s a very nice person",
           "I know your sister is seeing a guy from university. It seems like he is a very nice person",
           "I know your sister is seeing a guy from university. It seems like he’s a very good person",
-          "I know your sister is seeing a guy from university. It seems like he is a very nice good"
+          "I know your sister is seeing a guy from university. It seems like he is a very good person"
         ]
       },
       {
@@ -31538,15 +31537,15 @@
         "variants": [
           "Has she already sent you the information? Yes, she sent me the information right after you’d asked her about it",
           "Has she already sent you the information? Yes, she sent me the information right after you had asked her about it",
-          "Has she already sent you the information? Yes, she sent me the information right after you you’d asked her about this",
+          "Has she already sent you the information? Yes, she sent me the information right after you’d asked her about this",
           "Has she already sent you the information? Yes, she sent me the information right after you had asked her about this",
-          "Has she already sent you the information? Yes, she sent me the information right after you you’d asked her about that",
+          "Has she already sent you the information? Yes, she sent me the information right after you’d asked her about that",
           "Has she already sent you the information? Yes, she sent me the information right after you had asked her about that",
-          "Has she sent you the information yet? Yes, she sent me the information right after you you’d asked her about it",
+          "Has she sent you the information yet? Yes, she sent me the information right after you’d asked her about it",
           "Has she sent you the information yet? Yes, she sent me the information right after you had asked her about it",
-          "Has she sent you the information yet? Yes, she sent me the information right after you you’d asked her about this",
+          "Has she sent you the information yet? Yes, she sent me the information right after you’d asked her about this",
           "Has she sent you the information yet? Yes, she sent me the information right after you had asked her about this",
-          "Has she sent you the information yet? Yes, she sent me the information right after you you’d asked her about that",
+          "Has she sent you the information yet? Yes, she sent me the information right after you’d asked her about that",
           "Has she sent you the information yet? Yes, she sent me the information right after you had asked her about that"
         ]
       },
@@ -31745,8 +31744,8 @@
         "variants": [
           "She’s met with her relatives today",
           "She has met with her relatives today",
-          "She’s seen with her relatives today",
-          "She has seen with her relatives today"
+          "She’s seen her relatives today",
+          "She has seen her relatives today"
         ]
       },
       {
@@ -31876,10 +31875,10 @@
       {
         "rus": "Единственный способ научиться чему-то – это делать это. Невозможно научиться чему-либо, если ты просто читаешь или слушаешь об этом",
         "variants": [
-          "The only way to learn something is to do it. It’s impossible to learn anything if you just read or listen about it",
-          "The only way to learn something is to do it. It is impossible to learn anything if you just read or listen about it",
-          "The only way to learn something is to do it. It’s not possible to learn anything if you just read or listen about it",
-          "The only way to learn something is to do it. It is not possible to learn anything if you just read or listen about it"
+          "The only way to learn something is to do it. It’s impossible to learn anything if you just read about it or listen to it",
+          "The only way to learn something is to do it. It is impossible to learn anything if you just read about it or listen to it",
+          "The only way to learn something is to do it. It’s not possible to learn anything if you just read about it or listen to it",
+          "The only way to learn something is to do it. It is not possible to learn anything if you just read about it or listen to it"
         ]
       }
     ]
